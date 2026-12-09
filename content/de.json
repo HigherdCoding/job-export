@@ -129,11 +129,38 @@
           },
           "foot": "Für Arbeitgeber in Deutschland. Technische Rollen in den USA auf Anfrage.",
           "image": {
-            "src": "/static/img/hero-commissioning.png",
-            "alt": "Techniker mit Schutzhelm und Tablet prüft eine Transformatorlieferung am Kran",
-            "width": 320,
-            "height": 169,
-            "caption": "Projektfoto aus dem Higherd-Portfolio"
+            "src": "/static/img/site-team.webp",
+            "alt": "Zwei Fachleute in Warnkleidung vermessen eine Baustelle",
+            "width": 1380,
+            "height": 920
+          },
+          "sheet": {
+            "kicker": "Stellenprofil · Beispiel",
+            "count": "{ok} geprüft · {open} offen",
+            "ok": "Geprüft",
+            "open": "Offen",
+            "aria": "Beispiel eines Stellenprofils: {ok} Anforderungen geprüft, {open} offen",
+            "foot": "Offene Punkte klären wir im Fachgespräch – bevor Sie jemanden kennenlernen.",
+            "role": "Schutztechniker:in (m/w/d)",
+            "meta": "Umspannwerk · Raum Frankfurt · Start in 8 Wochen",
+            "rows": [
+              [
+                "Schutzkonzepte prüfen und parametrieren",
+                "ok"
+              ],
+              [
+                "Inbetriebnahme bis 110 kV",
+                "ok"
+              ],
+              [
+                "Schaltberechtigung",
+                "open"
+              ],
+              [
+                "Deutsch B2 für die Dokumentation",
+                "open"
+              ]
+            ]
           }
         },
         {
@@ -242,10 +269,10 @@
               "tone": "mint",
               "tag": "02 · Mehrere Stellen",
               "image": {
-                "src": "/static/img/site-team.webp",
-                "alt": "Zwei Ingenieure in orangefarbener Warnkleidung vermessen eine Baustelle",
-                "width": 1380,
-                "height": 920
+                "src": "/static/img/gateway-gardens.webp",
+                "alt": "Großbaustelle mit mehreren Gewerken",
+                "width": 1150,
+                "height": 647
               },
               "title": "Mehrere Stellen besetzen",
               "text": "Ihr Projekt braucht mehrere Fachkräfte? Wir klären die Rollen und suchen gezielt für jede Position – mit eigenem Anforderungsprofil, Starttermin und Prüfung.",
@@ -328,10 +355,10 @@
           "title": "Wir suchen aktiv. Und prüfen, bevor wir jemanden empfehlen.",
           "lead": "Bei schwer zu besetzenden Rollen reichen Stellenanzeigen oft nicht. Wir recherchieren relevante Fachleute, sprechen sie persönlich an und klären, ob die Aufgabe überhaupt zu ihnen passt.",
           "image": {
-            "src": "/static/img/site-team.webp",
-            "alt": "Projektteam in Warnkleidung auf einer Bahnbaustelle",
-            "width": 1380,
-            "height": 920
+            "src": "/static/img/rail-specialist.webp",
+            "alt": "Fachkraft in Warnkleidung prüft eine Bahnstrecke",
+            "width": 1024,
+            "height": 576
           },
           "card": {
             "title": "Beispielprofil · Expert A",
@@ -708,12 +735,33 @@
             "href": "/de/so-funktioniert-die-vermittlung/"
           },
           "foot": "Für Arbeitgeber in Deutschland. Technische Rollen in den USA auf Anfrage.",
-          "image": {
-            "src": "/static/img/hero-commissioning.png",
-            "alt": "Techniker mit Schutzhelm und Tablet an einer Transformatorlieferung",
-            "width": 320,
-            "height": 169,
-            "caption": "Projektfoto aus dem Higherd-Portfolio"
+          "sheet": {
+            "kicker": "Stellenprofil · Beispiel",
+            "count": "{ok} geprüft · {open} offen",
+            "ok": "Geprüft",
+            "open": "Offen",
+            "aria": "Beispiel eines Stellenprofils: {ok} Anforderungen geprüft, {open} offen",
+            "foot": "Offene Punkte klären wir im Fachgespräch – bevor Sie jemanden kennenlernen.",
+            "role": "Inbetriebnahme-Ingenieur:in (m/w/d)",
+            "meta": "Netzanbindung Windpark · Norddeutschland · Start im Frühjahr",
+            "rows": [
+              [
+                "Inbetriebnahme von Mittelspannungsanlagen",
+                "ok"
+              ],
+              [
+                "SCADA- und Leittechnik-Erfahrung",
+                "ok"
+              ],
+              [
+                "Reisebereitschaft 80 %",
+                "ok"
+              ],
+              [
+                "Nachweis Elektrofachkraft",
+                "open"
+              ]
+            ]
           }
         },
         {
@@ -894,6 +942,34 @@
             "width": 1380,
             "height": 920,
             "caption": "Projektfoto aus dem Higherd-Portfolio"
+          },
+          "sheet": {
+            "kicker": "Stellenprofil · Beispiel",
+            "count": "{ok} geprüft · {open} offen",
+            "ok": "Geprüft",
+            "open": "Offen",
+            "aria": "Beispiel eines Stellenprofils: {ok} Anforderungen geprüft, {open} offen",
+            "foot": "Offene Punkte klären wir im Fachgespräch – bevor Sie jemanden kennenlernen.",
+            "role": "BIM-Koordinator:in (m/w/d)",
+            "meta": "Bürobau · Frankfurt am Main · Start sofort",
+            "rows": [
+              [
+                "Koordinationsmodelle in Revit und Solibri",
+                "ok"
+              ],
+              [
+                "Hochbau ab 20.000 m²",
+                "ok"
+              ],
+              [
+                "BIM-Abwicklungsplan nach ISO 19650",
+                "open"
+              ],
+              [
+                "Drei Tage pro Woche vor Ort",
+                "ok"
+              ]
+            ]
           }
         },
         {
@@ -1082,6 +1158,34 @@
               "Verfügbarkeit zum Starttermin"
             ],
             "note": "Nicht jede Bewerberin und jeder Bewerber ist bereits anerkannt. Wir sagen klar, was belegt ist."
+          },
+          "sheet": {
+            "kicker": "Stellenprofil · Beispiel",
+            "count": "{ok} geprüft · {open} offen",
+            "ok": "Geprüft",
+            "open": "Offen",
+            "aria": "Beispiel eines Stellenprofils: {ok} Anforderungen geprüft, {open} offen",
+            "foot": "Offene Punkte klären wir im Fachgespräch – bevor Sie jemanden kennenlernen.",
+            "role": "Pflegefachkraft (m/w/d)",
+            "meta": "Intensivstation · Klinikum in Hessen · Start nach Anerkennung",
+            "rows": [
+              [
+                "Abgeschlossene Pflegeausbildung",
+                "ok"
+              ],
+              [
+                "Erfahrung in der Intensivpflege",
+                "ok"
+              ],
+              [
+                "Anerkennung in Deutschland",
+                "open"
+              ],
+              [
+                "Deutsch B2 Pflege",
+                "open"
+              ]
+            ]
           }
         },
         {

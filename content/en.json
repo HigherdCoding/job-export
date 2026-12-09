@@ -129,11 +129,38 @@
           },
           "foot": "For employers in Germany. US technical roles by enquiry.",
           "image": {
-            "src": "/static/img/hero-commissioning.png",
-            "alt": "Technician in a hard hat with a tablet checking a transformer delivery at a crane",
-            "width": 320,
-            "height": 169,
-            "caption": "Photo from the Higherd project portfolio"
+            "src": "/static/img/site-team.webp",
+            "alt": "Two specialists in hi-vis clothing surveying a construction site",
+            "width": 1380,
+            "height": 920
+          },
+          "sheet": {
+            "kicker": "Job profile · example",
+            "count": "{ok} checked · {open} open",
+            "ok": "Checked",
+            "open": "Open",
+            "aria": "Example job profile: {ok} requirements checked, {open} open",
+            "foot": "Open points are settled in a technical interview – before you meet anyone.",
+            "role": "Protection engineer",
+            "meta": "Substation · Frankfurt area · Start in 8 weeks",
+            "rows": [
+              [
+                "Review and set protection schemes",
+                "ok"
+              ],
+              [
+                "Commissioning up to 110 kV",
+                "ok"
+              ],
+              [
+                "Switching authorisation",
+                "open"
+              ],
+              [
+                "German B2 for documentation",
+                "open"
+              ]
+            ]
           }
         },
         {
@@ -242,10 +269,10 @@
               "tone": "mint",
               "tag": "02 · Several roles",
               "image": {
-                "src": "/static/img/site-team.webp",
-                "alt": "Two engineers in orange high-visibility clothing surveying a construction site",
-                "width": 1380,
-                "height": 920
+                "src": "/static/img/gateway-gardens.webp",
+                "alt": "Large construction site with several trades",
+                "width": 1150,
+                "height": 647
               },
               "title": "Fill several roles",
               "text": "Need several people? We clarify each role and search accordingly – each with its own requirements, start date and checks.",
@@ -328,10 +355,10 @@
           "title": "We search directly. And check before recommending anyone.",
           "lead": "For hard-to-fill roles, a job ad may not be enough. We research relevant professionals, approach them individually and find out whether the work actually suits them.",
           "image": {
-            "src": "/static/img/site-team.webp",
-            "alt": "Project team in high-visibility clothing on a railway construction site",
-            "width": 1380,
-            "height": 920
+            "src": "/static/img/rail-specialist.webp",
+            "alt": "Specialist in hi-vis clothing inspecting a railway line",
+            "width": 1024,
+            "height": 576
           },
           "card": {
             "title": "Example profile · Expert A",
@@ -704,12 +731,33 @@
             "href": "/en/how-placement-works/"
           },
           "foot": "For employers in Germany. US technical roles by enquiry.",
-          "image": {
-            "src": "/static/img/hero-commissioning.png",
-            "alt": "Technician in a hard hat with a tablet at a transformer delivery",
-            "width": 320,
-            "height": 169,
-            "caption": "Photo from the Higherd project portfolio"
+          "sheet": {
+            "kicker": "Job profile · example",
+            "count": "{ok} checked · {open} open",
+            "ok": "Checked",
+            "open": "Open",
+            "aria": "Example job profile: {ok} requirements checked, {open} open",
+            "foot": "Open points are settled in a technical interview – before you meet anyone.",
+            "role": "Commissioning engineer",
+            "meta": "Wind farm grid connection · Northern Germany · Start in spring",
+            "rows": [
+              [
+                "Commissioning medium-voltage systems",
+                "ok"
+              ],
+              [
+                "SCADA and control systems",
+                "ok"
+              ],
+              [
+                "80 % travel",
+                "ok"
+              ],
+              [
+                "Qualified electrician certificate",
+                "open"
+              ]
+            ]
           }
         },
         {
@@ -889,6 +937,34 @@
             "width": 1380,
             "height": 920,
             "caption": "Photo from the Higherd project portfolio"
+          },
+          "sheet": {
+            "kicker": "Job profile · example",
+            "count": "{ok} checked · {open} open",
+            "ok": "Checked",
+            "open": "Open",
+            "aria": "Example job profile: {ok} requirements checked, {open} open",
+            "foot": "Open points are settled in a technical interview – before you meet anyone.",
+            "role": "BIM coordinator",
+            "meta": "Office building · Frankfurt am Main · Start now",
+            "rows": [
+              [
+                "Coordination models in Revit and Solibri",
+                "ok"
+              ],
+              [
+                "Buildings from 20,000 m²",
+                "ok"
+              ],
+              [
+                "BIM execution plan to ISO 19650",
+                "open"
+              ],
+              [
+                "Three days a week on site",
+                "ok"
+              ]
+            ]
           }
         },
         {
@@ -1076,6 +1152,34 @@
               "Availability for your start date"
             ],
             "note": "Not every applicant is already recognised in Germany. We state clearly what has evidence."
+          },
+          "sheet": {
+            "kicker": "Job profile · example",
+            "count": "{ok} checked · {open} open",
+            "ok": "Checked",
+            "open": "Open",
+            "aria": "Example job profile: {ok} requirements checked, {open} open",
+            "foot": "Open points are settled in a technical interview – before you meet anyone.",
+            "role": "Registered nurse",
+            "meta": "Intensive care · Hospital in Hesse · Start after recognition",
+            "rows": [
+              [
+                "Completed nursing degree",
+                "ok"
+              ],
+              [
+                "Intensive care experience",
+                "ok"
+              ],
+              [
+                "Recognition in Germany",
+                "open"
+              ],
+              [
+                "German B2 for nursing",
+                "open"
+              ]
+            ]
           }
         },
         {

@@ -209,18 +209,44 @@ def icon(n):
             f'stroke-width="2" stroke-linecap="round" stroke-linejoin="round">{ICONS[n % len(ICONS)]}</svg></span>')
 
 
+def sheet_html(sh):
+    """The signature: a sample job profile whose requirements are marked checked or open.
+    It shows the promise of the site - you see what was checked and what is still open."""
+    rows = sh["rows"]
+    ok = sum(1 for r in rows if r[1] == "ok")
+    meter = "".join(f'<i class="{"is-ok" if r[1] == "ok" else "is-open"}" style="--i:{k}"></i>' for k, r in enumerate(rows))
+    lis = "".join(
+        f'<li class="sheet__row {"is-ok" if st == "ok" else "is-open"}" style="--i:{k}">'
+        f'<span>{txt}</span><em>{sh["ok"] if st == "ok" else sh["open"]}</em></li>'
+        for k, (txt, st) in enumerate(rows))
+    count = sh["count"].format(ok=ok, open=len(rows) - ok)
+    return f'''<figure class="sheet" aria-label="{esc(sh["aria"].format(ok=ok, open=len(rows) - ok))}">
+  <div class="sheet__head"><span class="sheet__kicker">{sh["kicker"]}</span><span class="sheet__count">{count}</span></div>
+  <p class="sheet__role">{sh["role"]}</p>
+  <p class="sheet__meta">{sh["meta"]}</p>
+  <div class="sheet__meter" aria-hidden="true">{meter}</div>
+  <ul class="sheet__rows">{lis}</ul>
+  <figcaption class="sheet__foot">{sh["foot"]}</figcaption>
+</figure>'''
+
+
 def r_hero(s, ctx):
     lines = s["title"] if isinstance(s["title"], list) else [s["title"]]
     h1 = '<h1 class="hero__title">' + "<br>".join(lines) + "</h1>"
     pic = ""
-    if s.get("image"):
+    if s.get("sheet"):
+        photo = ""
+        if s.get("image"):
+            photo = f'<div class="hero__photo">{img(s["image"], "", True)}</div>'
+        pic = f'<div class="hero__visual{" hero__visual--photo" if photo else ""}">{photo}{sheet_html(s["sheet"])}</div>'
+    elif s.get("image"):
         pic = frame(s["image"], "hero__img", chip=s.get("image_label", ctx["ui"].get("photo_label")), eager=True)
     elif s.get("panel"):
         items = "".join(f"<li>{x}</li>" for x in s["panel"]["items"])
         pic = f'''<aside class="hero__panel">{eyebrow(s["panel"]["eyebrow"])}<ul class="ticks">{items}</ul>
   <p class="small">{s["panel"].get("note", "")}</p></aside>'''
     ctas = link(s.get("primary"), "btn btn--primary") + link(s.get("secondary"), "btn btn--soft")
-    inner = f'''{h1}{eyebrow(s.get("eyebrow"), "hero__eyebrow")}
+    inner = f'''{eyebrow(s.get("eyebrow"), "hero__eyebrow")}{h1}
 <div class="hero {'hero--text' if not pic else ''}">
   <div class="hero__copy">
     {f'<p class="strong">{s["note"]}</p>' if s.get("note") else ""}
@@ -310,7 +336,7 @@ def r_chosen(s, ctx):
     <div class="profile-card" aria-label="{esc(card["aria"])}">
       <img class="wow" src="/static/img/wow-drop.png" alt="" aria-hidden="true" width="64" height="64">
       <p class="profile-card__title">{card["title"]}</p>
-      <p class="profile-card__status">{card["status"]}</p>
+      <p class="profile-card__status"><span class="pill pill--open">{card["status"]}</span></p>
     </div>
   </div>
 </div>
