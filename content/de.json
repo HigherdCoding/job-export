@@ -42,15 +42,55 @@
     "f_region": "Region",
     "f_languages": "Sprachen",
     "f_availability": "Verfügbarkeit",
-    "work_model": { "onsite": "vor Ort", "hybrid": "hybrid", "remote": "remote" },
-    "employment": { "FULL_TIME": "Vollzeit", "PART_TIME": "Teilzeit", "CONTRACTOR": "Freiberuflich / Projekt", "TEMPORARY": "Befristet" },
+    "work_model": {
+      "onsite": "vor Ort",
+      "hybrid": "hybrid",
+      "remote": "remote"
+    },
+    "employment": {
+      "FULL_TIME": "Vollzeit",
+      "PART_TIME": "Teilzeit",
+      "CONTRACTOR": "Freiberuflich / Projekt",
+      "TEMPORARY": "Befristet"
+    },
     "talent": "Kompetenzen",
     "anon_profile": "Anonymes Kurzprofil",
     "credentials_checked": "{n} Nachweise geprüft",
     "last_verified": "Zuletzt geprüft",
     "request_intro": "Vorstellung anfragen",
     "talent_privacy": "Anonymes Profil, veröffentlicht mit Einwilligung. Kontaktdaten geben wir nur mit Freigabe der Person weiter.",
-    "review_status": { "self_reported": "Selbstauskunft", "document_checked": "Dokument geprüft", "expert_verified": "Fachlich geprüft" }
+    "review_status": {
+      "self_reported": "Selbstauskunft",
+      "document_checked": "Dokument geprüft",
+      "expert_verified": "Fachlich geprüft"
+    },
+    "photo_label": "Projektfoto",
+    "case_label": "Demo auf hi-gherd.com",
+    "step_of": "Beispiel {i} von {n}",
+    "back": "Zurück",
+    "next": "Weiter",
+    "footer_kicker": "Geprüfte Vorschläge",
+    "footer_band_title": "Sie sehen, was geprüft ist – und was offen ist.",
+    "footer_band_text": "Job Export sucht Fachkräfte für konkrete Aufgaben und stellt nachvollziehbar dar, warum jemand passt.",
+    "footer_chips": [
+      [
+        "ROLLE",
+        "definiert"
+      ],
+      [
+        "SUCHE",
+        "direkt"
+      ],
+      [
+        "PRÜFUNG",
+        "fachlich"
+      ],
+      [
+        "AUSWAHL",
+        "begründet"
+      ]
+    ],
+    "footer_process": "Vermittlung"
   },
   "pages": [
     {
@@ -61,7 +101,10 @@
         "title": "Job Export – Fachkräfte für Industrie, Bau und Pflege finden",
         "description": "Personalvermittlung für konkrete Aufgaben: Wir sprechen passende Fachkräfte persönlich an und klären Qualifikationen, bevor wir ein Profil empfehlen.",
         "primary_phrase": "fachkräfte finden",
-        "secondary_phrases": ["personalvermittlung", "fachkräfte rekrutieren"],
+        "secondary_phrases": [
+          "personalvermittlung",
+          "fachkräfte rekrutieren"
+        ],
         "robots": "index,follow",
         "last_modified": "2026-12-08",
         "owner": "Vitena (Marketing)"
@@ -70,13 +113,65 @@
         {
           "type": "hero",
           "eyebrow": "Job Export / Personalvermittlung",
-          "title": ["Die Stelle ist offen.", "Die Arbeit wartet nicht."],
+          "title": [
+            "Die Stelle ist offen.",
+            "Die Arbeit wartet nicht."
+          ],
           "lead": "Ob Baustelle, Industrieanlage oder Pflegeeinrichtung: Wir suchen Fachkräfte für konkrete Aufgaben. Sie sagen uns, wen Sie brauchen. Wir sprechen passende Menschen persönlich an und klären ihre Qualifikationen, bevor wir ein Profil empfehlen.",
           "note": "Keine endlose CV-Liste. Wir besprechen Ihren Bedarf und stellen nachvollziehbar dar, was eine Fachkraft mitbringt – und was noch geprüft werden muss.",
-          "primary": { "label": "Fachkräfte anfragen", "href": "/de/kontakt/#anfrage" },
-          "secondary": { "label": "So läuft die Suche ab", "href": "/de/so-funktioniert-die-vermittlung/" },
+          "primary": {
+            "label": "Fachkräfte anfragen",
+            "href": "/de/kontakt/#anfrage"
+          },
+          "secondary": {
+            "label": "So läuft die Suche ab",
+            "href": "/de/so-funktioniert-die-vermittlung/"
+          },
           "foot": "Für Arbeitgeber in Deutschland. Technische Rollen in den USA auf Anfrage.",
-          "image": { "src": "/static/img/hero-commissioning.png", "alt": "Techniker mit Schutzhelm und Tablet prüft eine Transformatorlieferung am Kran", "width": 320, "height": 169, "caption": "Projektfoto aus dem Higherd-Portfolio" }
+          "image": {
+            "src": "/static/img/hero-commissioning.png",
+            "alt": "Techniker mit Schutzhelm und Tablet prüft eine Transformatorlieferung am Kran",
+            "width": 320,
+            "height": 169,
+            "caption": "Projektfoto aus dem Higherd-Portfolio"
+          }
+        },
+        {
+          "type": "paths",
+          "id": "zwei-wege",
+          "eyebrow": "Zwei Wege",
+          "title": "Sie brauchen Leute – oder ein digitales Projekt?",
+          "lead": "Job Export besetzt Stellen. Wer sein Projekt digitalisieren will, ist bei Higherd richtig.",
+          "here": {
+            "eyebrow": "Job Export · Fachkräfte",
+            "title": "Sie brauchen schnell die richtigen Leute",
+            "text": "Die Arbeit ist da, die Fachkräfte fehlen. Wir suchen passende Menschen für Ihren konkreten Einsatz – auch kurzfristig.",
+            "items": [
+              "z. B. ein Ingenieur für zwei Wochen",
+              "eine Bauleitung ab dem nächsten Monat",
+              "mehrere Elektriker für eine Inbetriebnahme"
+            ],
+            "link": {
+              "label": "Fachkräfte anfragen",
+              "href": "/de/kontakt/#anfrage"
+            }
+          },
+          "there": {
+            "eyebrow": "Higherd · Digitalisierung",
+            "title": "Sie wollen Ihr Projekt digitalisieren",
+            "text": "Pläne, Freigaben und Teams in einem System steuern – das macht Higherd.",
+            "items": [
+              "Projektsteuerung und Planprüfung",
+              "Workflows und Freigaben automatisieren",
+              "Workforce Intelligence für Teamentscheidungen"
+            ],
+            "link": {
+              "label": "Zu Higherd",
+              "href": "https://www.higherd.de/?utm_source=job-export&utm_medium=referral&utm_campaign=paths",
+              "external": true
+            }
+          },
+          "note": "Kurzfristige und befristete Einsätze: Das passende Vertragsmodell klären wir im ersten Gespräch."
         },
         {
           "type": "cards",
@@ -85,9 +180,39 @@
           "title": "Sie haben eine Stelle offen. Wir kennen die Fragen.",
           "lead": "Ein Anlagenbauer braucht andere Leute als eine Klinik. Darum reden wir zuerst mit denen, die den Einsatz verantworten.",
           "cards": [
-            { "eyebrow": "Energie · Industrie", "title": "Technik- und Inbetriebnahmeleitung", "text": "Die Anlage soll starten, aber Schutztechniker oder Elektriker fehlen. Wir sprechen mit technischer Leitung, Projektleitung und Recruiting über den konkreten Einsatz.", "roles_label": "Typische Rollen", "roles": "Elektrotechnik, Schutz- und Leittechnik, Inbetriebnahme, Qualitätsprüfung", "link": { "label": "Fachkräfte Elektrotechnik", "href": "/de/fachkraefte/elektrotechnik/" } },
-            { "eyebrow": "Bau · Infrastruktur", "title": "Bau- und Projektleitung", "text": "Auf der Baustelle fehlen Bauüberwachung, BIM- oder PMO-Kapazitäten. Wir klären den Bedarf mit Projektleitung, Bereichsleitung oder Geschäftsführung.", "roles_label": "Typische Rollen", "roles": "Bauüberwachung, BIM-Koordination, Projektsteuerung, PMO, Bauleitung", "link": { "label": "Fachkräfte Bau & Ingenieurwesen", "href": "/de/fachkraefte/bau-ingenieurwesen/" } },
-            { "eyebrow": "Pflege · Gesundheit", "title": "Pflegedienstleitung und Kliniken", "text": "Die nächste Schicht ist geplant, die Stelle bleibt offen. Wir klären mit PDL, Klinikleitung und Recruiting Qualifikation, Sprache und Einsatzbereich.", "roles_label": "Typische Rollen", "roles": "Pflegefachkräfte; Qualifikation, Sprache und Anerkennung prüfen", "link": { "label": "Pflegefachkräfte", "href": "/de/fachkraefte/pflege/" } }
+            {
+              "eyebrow": "Energie · Industrie",
+              "title": "Technik- und Inbetriebnahmeleitung",
+              "text": "Die Anlage soll starten, aber Schutztechniker oder Elektriker fehlen. Wir sprechen mit technischer Leitung, Projektleitung und Recruiting über den konkreten Einsatz.",
+              "roles_label": "Typische Rollen",
+              "roles": "Elektrotechnik, Schutz- und Leittechnik, Inbetriebnahme, Qualitätsprüfung",
+              "link": {
+                "label": "Fachkräfte Elektrotechnik",
+                "href": "/de/fachkraefte/elektrotechnik/"
+              }
+            },
+            {
+              "eyebrow": "Bau · Infrastruktur",
+              "title": "Bau- und Projektleitung",
+              "text": "Auf der Baustelle fehlen Bauüberwachung, BIM- oder PMO-Kapazitäten. Wir klären den Bedarf mit Projektleitung, Bereichsleitung oder Geschäftsführung.",
+              "roles_label": "Typische Rollen",
+              "roles": "Bauüberwachung, BIM-Koordination, Projektsteuerung, PMO, Bauleitung",
+              "link": {
+                "label": "Fachkräfte Bau & Ingenieurwesen",
+                "href": "/de/fachkraefte/bau-ingenieurwesen/"
+              }
+            },
+            {
+              "eyebrow": "Pflege · Gesundheit",
+              "title": "Pflegedienstleitung und Kliniken",
+              "text": "Die nächste Schicht ist geplant, die Stelle bleibt offen. Wir klären mit PDL, Klinikleitung und Recruiting Qualifikation, Sprache und Einsatzbereich.",
+              "roles_label": "Typische Rollen",
+              "roles": "Pflegefachkräfte; Qualifikation, Sprache und Anerkennung prüfen",
+              "link": {
+                "label": "Pflegefachkräfte",
+                "href": "/de/fachkraefte/pflege/"
+              }
+            }
           ],
           "note": "USA: Technische Besetzungen auf Anfrage; lokale Voraussetzungen werden vor einem Mandat geprüft. Pflegevermittlung in die USA ist kein aktives Angebot."
         },
@@ -96,8 +221,40 @@
           "eyebrow": "Was brauchen Sie?",
           "title": "Fehlt eine Person – oder gleich mehrere?",
           "cards": [
-            { "tone": "lavender", "tag": "01 · Eine Position", "image": { "src": "/static/img/rail-specialist.webp", "alt": "Fachkraft in Warnweste prüft Oberleitungsmasten an einer Bahnstrecke", "width": 1024, "height": 576 }, "title": "Eine Position besetzen", "text": "Wir suchen eine Fachkraft für eine konkrete Stelle und prüfen die vereinbarten Anforderungen. Zum Beispiel jemanden für Schutz- und Leittechnik: Aufgaben, Muss-Kriterien, Einsatzort und Starttermin.", "result": "Sie bekommen eine Auswahl mit Begründung und offenen Punkten.", "link": { "label": "Einzelbesetzung anfragen", "href": "/de/kontakt/#anfrage" } },
-            { "tone": "mint", "tag": "02 · Mehrere Stellen", "image": { "src": "/static/img/site-team.webp", "alt": "Zwei Ingenieure in orangefarbener Warnkleidung vermessen eine Baustelle", "width": 1380, "height": 920 }, "title": "Mehrere Stellen besetzen", "text": "Ihr Projekt braucht mehrere Fachkräfte? Wir klären die Rollen und suchen gezielt für jede Position – mit eigenem Anforderungsprofil, Starttermin und Prüfung.", "result": "Sie sehen für jede Rolle, wer passt und was noch offen ist.", "link": { "label": "Mehrere Rollen besprechen", "href": "/de/kontakt/#anfrage" } }
+            {
+              "tone": "lavender",
+              "tag": "01 · Eine Position",
+              "image": {
+                "src": "/static/img/rail-specialist.webp",
+                "alt": "Fachkraft in Warnweste prüft Oberleitungsmasten an einer Bahnstrecke",
+                "width": 1024,
+                "height": 576
+              },
+              "title": "Eine Position besetzen",
+              "text": "Wir suchen eine Fachkraft für eine konkrete Stelle und prüfen die vereinbarten Anforderungen. Zum Beispiel jemanden für Schutz- und Leittechnik: Aufgaben, Muss-Kriterien, Einsatzort und Starttermin.",
+              "result": "Sie bekommen eine Auswahl mit Begründung und offenen Punkten.",
+              "link": {
+                "label": "Einzelbesetzung anfragen",
+                "href": "/de/kontakt/#anfrage"
+              }
+            },
+            {
+              "tone": "mint",
+              "tag": "02 · Mehrere Stellen",
+              "image": {
+                "src": "/static/img/site-team.webp",
+                "alt": "Zwei Ingenieure in orangefarbener Warnkleidung vermessen eine Baustelle",
+                "width": 1380,
+                "height": 920
+              },
+              "title": "Mehrere Stellen besetzen",
+              "text": "Ihr Projekt braucht mehrere Fachkräfte? Wir klären die Rollen und suchen gezielt für jede Position – mit eigenem Anforderungsprofil, Starttermin und Prüfung.",
+              "result": "Sie sehen für jede Rolle, wer passt und was noch offen ist.",
+              "link": {
+                "label": "Mehrere Rollen besprechen",
+                "href": "/de/kontakt/#anfrage"
+              }
+            }
           ],
           "note": "Sie möchten ein Projekt komplett steuern lassen statt Stellen zu besetzen? Projektmanagement-Leistungen in der DACH-Region bietet Higherd auf <a href=\"https://www.higherd.de/?utm_source=job-export&amp;utm_medium=referral&amp;utm_campaign=project-delivery\" target=\"_blank\" rel=\"noopener\">higherd.de</a> an."
         },
@@ -107,10 +264,30 @@
           "title": "Von Ihrer Stellenanfrage bis zum ersten Gespräch.",
           "lead": "Sie beschreiben die Aufgabe. Wir suchen. Fachleute prüfen. Sie entscheiden, wen Sie kennenlernen möchten.",
           "items": [
-            { "num": "01 / Stelle", "title": "Sie erklären die Aufgabe", "text": "Was muss erledigt werden? Wo und ab wann? Was ist unverzichtbar?", "result": "Ergebnis: klares Stellenprofil" },
-            { "num": "02 / Suche", "title": "Wir suchen gezielt", "text": "Wir sprechen passende Fachleute direkt an und prüfen ihr Interesse.", "result": "Ergebnis: Rückmeldung aus der Suche" },
-            { "num": "03 / Prüfung", "title": "Fachleute schauen hin", "text": "Dokumente, Erfahrung, Arbeitsweise und technische Aufgaben – je nach Stelle.", "result": "Ergebnis: Nachweise und offene Fragen" },
-            { "num": "04 / Gespräch", "title": "Sie treffen die Auswahl", "text": "Wer erfüllt die Anforderungen? Wer kann starten? Sie entscheiden.", "result": "Ergebnis: Shortlist und Interviews" }
+            {
+              "num": "01 / Stelle",
+              "title": "Sie erklären die Aufgabe",
+              "text": "Was muss erledigt werden? Wo und ab wann? Was ist unverzichtbar?",
+              "result": "Ergebnis: klares Stellenprofil"
+            },
+            {
+              "num": "02 / Suche",
+              "title": "Wir suchen gezielt",
+              "text": "Wir sprechen passende Fachleute direkt an und prüfen ihr Interesse.",
+              "result": "Ergebnis: Rückmeldung aus der Suche"
+            },
+            {
+              "num": "03 / Prüfung",
+              "title": "Fachleute schauen hin",
+              "text": "Dokumente, Erfahrung, Arbeitsweise und technische Aufgaben – je nach Stelle.",
+              "result": "Ergebnis: Nachweise und offene Fragen"
+            },
+            {
+              "num": "04 / Gespräch",
+              "title": "Sie treffen die Auswahl",
+              "text": "Wer erfüllt die Anforderungen? Wer kann starten? Sie entscheiden.",
+              "result": "Ergebnis: Shortlist und Interviews"
+            }
           ],
           "note": "Ein Online-Profil ist noch keine geprüfte Fachkraft. Wir sagen klar, was geprüft wurde – und was noch offen ist."
         },
@@ -118,28 +295,111 @@
           "type": "split",
           "eyebrow": "Was bei Ihnen ankommt",
           "title": "Sie sehen, warum wir jemanden vorschlagen.",
-          "paragraphs": ["Zu jedem Profil gehören die Anforderungen aus Ihrer Stelle, relevante Erfahrung, vorhandene Nachweise und noch offene Fragen. Auch die Verfügbarkeit muss zum Starttermin passen."],
+          "paragraphs": [
+            "Zu jedem Profil gehören die Anforderungen aus Ihrer Stelle, relevante Erfahrung, vorhandene Nachweise und noch offene Fragen. Auch die Verfügbarkeit muss zum Starttermin passen."
+          ],
           "note": "Persönliche Daten geben wir nur mit der erforderlichen Freigabe weiter.",
-          "cta": { "label": "Stellenprofil senden", "href": "/de/kontakt/#anfrage" },
-          "box": { "eyebrow": "Was Sie bekommen", "items": ["Ein klares Stellenprofil", "Prüfung der wichtigen Qualifikationen", "Eine Shortlist mit offenen Fragen", "Unterstützung bis zum Interview"], "note": "Der genaue Umfang wird für jedes Mandat vereinbart." },
-          "band": { "eyebrow": "Sie sind selbst Fachkraft?", "text": "Chosen heißt: Wir finden erfahrene Fachleute, sprechen sie direkt an und prüfen ihre Kenntnisse mit Menschen vom Fach.", "link": { "label": "Chosen Programm entdecken", "href": "/de/fuer-fachkraefte/" } }
+          "cta": {
+            "label": "Stellenprofil senden",
+            "href": "/de/kontakt/#anfrage"
+          },
+          "box": {
+            "eyebrow": "Was Sie bekommen",
+            "items": [
+              "Ein klares Stellenprofil",
+              "Prüfung der wichtigen Qualifikationen",
+              "Eine Shortlist mit offenen Fragen",
+              "Unterstützung bis zum Interview"
+            ],
+            "note": "Der genaue Umfang wird für jedes Mandat vereinbart."
+          },
+          "band": {
+            "eyebrow": "Sie sind selbst Fachkraft?",
+            "text": "Chosen heißt: Wir finden erfahrene Fachleute, sprechen sie direkt an und prüfen ihre Kenntnisse mit Menschen vom Fach.",
+            "link": {
+              "label": "Chosen Programm entdecken",
+              "href": "/de/fuer-fachkraefte/"
+            }
+          }
         },
         {
           "type": "chosen",
           "eyebrow": "Higherd Chosen · Direktsuche",
           "title": "Wir suchen aktiv. Und prüfen, bevor wir jemanden empfehlen.",
           "lead": "Bei schwer zu besetzenden Rollen reichen Stellenanzeigen oft nicht. Wir recherchieren relevante Fachleute, sprechen sie persönlich an und klären, ob die Aufgabe überhaupt zu ihnen passt.",
-          "image": { "src": "/static/img/site-team.webp", "alt": "Projektteam in Warnkleidung auf einer Bahnbaustelle", "width": 1380, "height": 920 },
-          "card": { "title": "Beispielprofil · Expert A", "status": "Fachgespräch ausstehend · nicht verifiziert", "aria": "Illustratives Beispielprofil, keine echte Person" },
+          "image": {
+            "src": "/static/img/site-team.webp",
+            "alt": "Projektteam in Warnkleidung auf einer Bahnbaustelle",
+            "width": 1380,
+            "height": 920
+          },
+          "card": {
+            "title": "Beispielprofil · Expert A",
+            "status": "Fachgespräch ausstehend · nicht verifiziert",
+            "aria": "Illustratives Beispielprofil, keine echte Person"
+          },
           "caption": "Illustrative Projektszene und Musterprofil · keine echten Kandidatendaten",
           "items": [
-            { "title": "01 · Finden", "text": "Berufliche Netzwerke, LinkedIn, Fachverbände und Empfehlungen – bezogen auf Ihre konkrete Stelle." },
-            { "title": "02 · Ansprechen", "text": "Wir fragen persönlich nach Interesse, Einsatzort, Verfügbarkeit und einer möglichen Bewerbung." },
-            { "title": "03 · Prüfen", "text": "Dokumente und Qualifikationen; ein menschliches Ways-of-Working-Gespräch; danach bei Bedarf eine technische Prüfung durch Fachleute." },
-            { "title": "04 · Vorstellen", "text": "Mit der erforderlichen Freigabe erhalten Sie ein Profil mit relevanten Nachweisen und offenen Fragen." }
+            {
+              "title": "01 · Finden",
+              "text": "Berufliche Netzwerke, LinkedIn, Fachverbände und Empfehlungen – bezogen auf Ihre konkrete Stelle."
+            },
+            {
+              "title": "02 · Ansprechen",
+              "text": "Wir fragen persönlich nach Interesse, Einsatzort, Verfügbarkeit und einer möglichen Bewerbung."
+            },
+            {
+              "title": "03 · Prüfen",
+              "text": "Dokumente und Qualifikationen; ein menschliches Ways-of-Working-Gespräch; danach bei Bedarf eine technische Prüfung durch Fachleute."
+            },
+            {
+              "title": "04 · Vorstellen",
+              "text": "Mit der erforderlichen Freigabe erhalten Sie ein Profil mit relevanten Nachweisen und offenen Fragen."
+            }
           ],
           "note": "Ein öffentlicher Profilfund oder ein KI-Matchingwert allein ist keine Verifizierung.",
-          "link": { "label": "Als Arbeitgeber Fachkräfte anfragen", "href": "/de/kontakt/#anfrage" }
+          "link": {
+            "label": "Als Arbeitgeber Fachkräfte anfragen",
+            "href": "/de/kontakt/#anfrage"
+          }
+        },
+        {
+          "type": "ai",
+          "id": "higherd-ai",
+          "badge": "Pilot in Vorbereitung",
+          "title": "Vom Bedarf zur Stellenanzeige.",
+          "title2": "Mit <em>Higherd AI</em>.",
+          "text": "Higherd AI macht aus einer beschriebenen Arbeitssituation prüfbare Rollenanforderungen. Die verantwortliche Person prüft die Vorschläge und entscheidet.",
+          "link": {
+            "label": "Higherd AI im Use Case ansehen",
+            "href": "https://hi-gherd.com/wi-demo-2026-UC07/?lang=de"
+          },
+          "campaign": "uc07-ai",
+          "note": "Die Demo läuft auf hi-gherd.com und öffnet in einem neuen Tab.",
+          "phone": {
+            "kicker": "Workshop-Ergebnisse",
+            "name": "Gerda Maybach",
+            "role": "Projektleiterin · Demo",
+            "heading": "Wo ist das Team überlastet?",
+            "messages": [
+              {
+                "from": "me",
+                "who": "Sie",
+                "text": "Wo ist mein Team überlastet, und wen sollte ich zuerst einstellen?"
+              },
+              {
+                "from": "ai",
+                "who": "Higherd AI",
+                "text": "Das Projekt hat 148 Personen. Zwei Rollen fehlen: Power-Platform-Entwicklung und Aufgabenverfolgung."
+              }
+            ],
+            "actions": [
+              "Warum beide Rollen?",
+              "Stellenanzeigen entwerfen"
+            ],
+            "cta": "Weiter mit Higherd AI",
+            "caption": "Illustrative Demo-Ansicht aus UC07"
+          }
         },
         {
           "type": "cases",
@@ -147,11 +407,68 @@
           "title": "Drei Beispiele. Die ausführlichen Demos liegen bei Higherd.",
           "lead": "So können Anforderungen, offene Rollen und Personalentscheidungen aussehen. Die Beispiele stammen aus der Higherd-Plattform; sie sind keine abgeschlossenen Job-Export-Vermittlungen.",
           "cards": [
-            { "campaign": "uc06", "tag": "UC06 · Protection & Control", "image": { "src": "/static/img/hero-commissioning.png", "alt": "Techniker mit Tablet an einer Transformatorlieferung", "width": 320, "height": 169 }, "title": "Zwei Schutztechniker fehlen. Wer passt?", "text": "Im UC06-Demobeispiel werden zwei Schutztechnik-FTE innerhalb von acht Wochen gebraucht. Welche Qualifikationen sind belegt, und wer könnte starten?", "link": { "label": "UC06 auf hi-gherd.com öffnen", "href": "https://hi-gherd.com/wi-demo-2026/" } },
-            { "campaign": "uc07", "tag": "UC07 · Railway", "image": { "src": "/static/img/rail-specialist.webp", "alt": "Fachkraft an Oberleitungsmasten einer Bahnstrecke", "width": 1024, "height": 576 }, "title": "Die Projektleitung ist weg. Wer gibt frei?", "text": "UC07 trennt Power-Platform-Entwicklung und Unterstützung für die laufende Aufgabenverfolgung – damit Freigaben nicht an einer Person hängen.", "link": { "label": "UC07 auf hi-gherd.com öffnen", "href": "https://hi-gherd.com/wi-demo-2026-UC07/" } },
-            { "campaign": "uc09", "tag": "UC09 · Capacity", "image": { "src": "/static/img/gateway-gardens.webp", "alt": "Luftbild des Stadtquartiers Gateway Gardens mit Baufeldern", "width": 1150, "height": 647 }, "title": "Neue Fachkraft suchen oder intern aufteilen?", "text": "UC09 vergleicht eine neue Projektleitung (39 Std.) mit interner Unterstützung (16 Std.; 23 Std. verbleiben im anderen Projekt). Alles modellierte Werte.", "link": { "label": "UC09 auf hi-gherd.com öffnen", "href": "https://hi-gherd.com/wi-demo-2026-UC09/" } }
+            {
+              "campaign": "uc06",
+              "tag": "UC06 · Protection & Control",
+              "image": {
+                "src": "/static/img/uc06-candidates.webp",
+                "width": 1600,
+                "height": 1085,
+                "alt": "Ansicht aus der UC06-Demo: Kandidatenvergleich nach Qualifikationen"
+              },
+              "title": "Zwei Schutztechniker fehlen. Wer passt?",
+              "text": "Im UC06-Demobeispiel werden zwei Schutztechnik-FTE innerhalb von acht Wochen gebraucht. Welche Qualifikationen sind belegt, und wer könnte starten?",
+              "link": {
+                "label": "UC06 auf hi-gherd.com öffnen",
+                "href": "https://hi-gherd.com/wi-demo-2026/"
+              },
+              "short": "Schutztechnik"
+            },
+            {
+              "campaign": "uc07",
+              "tag": "UC07 · Railway",
+              "image": {
+                "src": "/static/img/rail-specialist.webp",
+                "alt": "Fachkraft an Oberleitungsmasten einer Bahnstrecke",
+                "width": 1024,
+                "height": 576
+              },
+              "title": "Die Projektleitung ist weg. Wer gibt frei?",
+              "text": "UC07 trennt Power-Platform-Entwicklung und Unterstützung für die laufende Aufgabenverfolgung – damit Freigaben nicht an einer Person hängen.",
+              "link": {
+                "label": "UC07 auf hi-gherd.com öffnen",
+                "href": "https://hi-gherd.com/wi-demo-2026-UC07/"
+              },
+              "short": "Bahn"
+            },
+            {
+              "campaign": "uc09",
+              "tag": "UC09 · Capacity",
+              "image": {
+                "src": "/static/img/gateway-gardens.webp",
+                "alt": "Luftbild des Stadtquartiers Gateway Gardens mit Baufeldern",
+                "width": 1150,
+                "height": 647
+              },
+              "title": "Neue Fachkraft suchen oder intern aufteilen?",
+              "text": "UC09 vergleicht eine neue Projektleitung (39 Std.) mit interner Unterstützung (16 Std.; 23 Std. verbleiben im anderen Projekt). Alles modellierte Werte.",
+              "link": {
+                "label": "UC09 auf hi-gherd.com öffnen",
+                "href": "https://hi-gherd.com/wi-demo-2026-UC09/"
+              },
+              "short": "Kapazität"
+            }
           ],
-          "footer": { "label": "Neugierig auf den Matching-Bericht?", "link": { "label": "Matching-Bericht ansehen", "href": "/de/so-funktioniert-die-vermittlung/matching-analytics/" }, "note": "Ihre Stellenanfrage bleibt bei Job Export." }
+          "footer": {
+            "label": "Neugierig auf den Matching-Bericht?",
+            "link": {
+              "label": "Matching-Bericht ansehen",
+              "href": "/de/so-funktioniert-die-vermittlung/matching-analytics/"
+            },
+            "note": "Ihre Stellenanfrage bleibt bei Job Export."
+          },
+          "layout": "gallery",
+          "id": "use-cases"
         },
         {
           "type": "form",
@@ -161,14 +478,50 @@
           "title": "Welche Stelle müssen Sie besetzen?",
           "lead": "Nennen Sie uns die Aufgabe, den Einsatzort, den Starttermin und die wichtigsten Anforderungen. Damit können wir über einen passenden Suchauftrag sprechen.",
           "fields": [
-            { "name": "role", "label": "Gesuchte Rolle", "placeholder": "z. B. Schutz- und Leittechnik, Elektriker, BIM, Pflegefachkraft", "required": true },
-            { "name": "location", "label": "Einsatzort und Land", "placeholder": "z. B. Frankfurt, Deutschland; vor Ort / hybrid", "required": true },
-            { "name": "start_skills", "label": "Starttermin und unverzichtbare Anforderungen", "placeholder": "Start, Muss-Kriterien, Anzahl der Positionen" },
-            { "name": "company", "label": "Firmenname", "placeholder": "Ihr Unternehmen", "required": true, "autocomplete": "organization" },
-            { "name": "email", "label": "Geschäftliche E-Mail", "placeholder": "name@firma.de", "type": "email", "required": true, "autocomplete": "email" }
+            {
+              "name": "role",
+              "label": "Gesuchte Rolle",
+              "placeholder": "z. B. Schutz- und Leittechnik, Elektriker, BIM, Pflegefachkraft",
+              "required": true
+            },
+            {
+              "name": "location",
+              "label": "Einsatzort und Land",
+              "placeholder": "z. B. Frankfurt, Deutschland; vor Ort / hybrid",
+              "required": true
+            },
+            {
+              "name": "start_skills",
+              "label": "Starttermin und unverzichtbare Anforderungen",
+              "placeholder": "Start, Muss-Kriterien, Anzahl der Positionen"
+            },
+            {
+              "name": "company",
+              "label": "Firmenname",
+              "placeholder": "Ihr Unternehmen",
+              "required": true,
+              "autocomplete": "organization"
+            },
+            {
+              "name": "email",
+              "label": "Geschäftliche E-Mail",
+              "placeholder": "name@firma.de",
+              "type": "email",
+              "required": true,
+              "autocomplete": "email"
+            }
           ],
           "submit": "Fachkräfte anfragen",
-          "box": { "eyebrow": "Wie es weitergeht", "title": "Erst klären wir, wen Sie brauchen.", "items": ["Wir besprechen Aufgabe, Ort und Start.", "Wir legen fest, was geprüft werden muss.", "Wir vereinbaren die Suche und den nächsten Schritt."], "note": "Die Verfügbarkeit von Fachkräften wird im Einzelfall geprüft." }
+          "box": {
+            "eyebrow": "Wie es weitergeht",
+            "title": "Erst klären wir, wen Sie brauchen.",
+            "items": [
+              "Wir besprechen Aufgabe, Ort und Start.",
+              "Wir legen fest, was geprüft werden muss.",
+              "Wir vereinbaren die Suche und den nächsten Schritt."
+            ],
+            "note": "Die Verfügbarkeit von Fachkräften wird im Einzelfall geprüft."
+          }
         }
       ]
     },
@@ -181,7 +534,10 @@
         "title": "Fachkräfte rekrutieren für Industrie, Bau und Pflege | Job Export",
         "description": "Fachkräfte rekrutieren mit persönlicher Direktansprache: Elektrotechnik, Bau & Ingenieurwesen und Pflege. Eine Position oder mehrere Stellen.",
         "primary_phrase": "fachkräfte rekrutieren",
-        "secondary_phrases": ["fachkräfte finden", "personalvermittlung fachkräfte"],
+        "secondary_phrases": [
+          "fachkräfte finden",
+          "personalvermittlung fachkräfte"
+        ],
         "robots": "index,follow",
         "last_modified": "2026-12-08",
         "owner": "Vitena (Marketing)"
@@ -192,8 +548,14 @@
           "eyebrow": "Fachkräfte finden",
           "title": "Fachkräfte rekrutieren – für die Arbeit, die wirklich ansteht.",
           "lead": "Wir besetzen Stellen in drei Bereichen: Energie und Industrie, Bau und Ingenieurwesen sowie Pflege. Jede Suche beginnt mit der konkreten Aufgabe – nicht mit einem Jobtitel aus der Datenbank.",
-          "primary": { "label": "Fachkräfte anfragen", "href": "/de/kontakt/#anfrage" },
-          "secondary": { "label": "So läuft die Suche ab", "href": "/de/so-funktioniert-die-vermittlung/" },
+          "primary": {
+            "label": "Fachkräfte anfragen",
+            "href": "/de/kontakt/#anfrage"
+          },
+          "secondary": {
+            "label": "So läuft die Suche ab",
+            "href": "/de/so-funktioniert-die-vermittlung/"
+          },
           "tone": "mist"
         },
         {
@@ -201,9 +563,33 @@
           "eyebrow": "Wählen Sie Ihren Bereich",
           "title": "Drei Bereiche. Drei unterschiedliche Fragen.",
           "cards": [
-            { "eyebrow": "Energie · Industrie", "title": "Elektrotechnik und Inbetriebnahme", "text": "Schutz- und Leittechnik, Elektrofachkräfte, Inbetriebnahme und Qualitätsprüfung für Anlagen, Netze und Industrieprojekte.", "link": { "label": "Zur Elektrotechnik", "href": "/de/fachkraefte/elektrotechnik/" } },
-            { "eyebrow": "Bau · Infrastruktur", "title": "Bau und Ingenieurwesen", "text": "Bauüberwachung, Bauleitung, BIM-Koordination, Projektsteuerung und PMO für Hoch-, Tief- und Infrastrukturbau.", "link": { "label": "Zu Bau & Ingenieurwesen", "href": "/de/fachkraefte/bau-ingenieurwesen/" } },
-            { "eyebrow": "Pflege · Gesundheit", "title": "Pflegefachkräfte", "text": "Pflegefachkräfte für Kliniken und Einrichtungen – mit Klärung von Qualifikation, Sprache und gegebenenfalls Berufsanerkennung.", "link": { "label": "Zur Pflege", "href": "/de/fachkraefte/pflege/" } }
+            {
+              "eyebrow": "Energie · Industrie",
+              "title": "Elektrotechnik und Inbetriebnahme",
+              "text": "Schutz- und Leittechnik, Elektrofachkräfte, Inbetriebnahme und Qualitätsprüfung für Anlagen, Netze und Industrieprojekte.",
+              "link": {
+                "label": "Zur Elektrotechnik",
+                "href": "/de/fachkraefte/elektrotechnik/"
+              }
+            },
+            {
+              "eyebrow": "Bau · Infrastruktur",
+              "title": "Bau und Ingenieurwesen",
+              "text": "Bauüberwachung, Bauleitung, BIM-Koordination, Projektsteuerung und PMO für Hoch-, Tief- und Infrastrukturbau.",
+              "link": {
+                "label": "Zu Bau & Ingenieurwesen",
+                "href": "/de/fachkraefte/bau-ingenieurwesen/"
+              }
+            },
+            {
+              "eyebrow": "Pflege · Gesundheit",
+              "title": "Pflegefachkräfte",
+              "text": "Pflegefachkräfte für Kliniken und Einrichtungen – mit Klärung von Qualifikation, Sprache und gegebenenfalls Berufsanerkennung.",
+              "link": {
+                "label": "Zur Pflege",
+                "href": "/de/fachkraefte/pflege/"
+              }
+            }
           ]
         },
         {
@@ -211,8 +597,28 @@
           "eyebrow": "Umfang",
           "title": "Eine Position oder mehrere Stellen?",
           "cards": [
-            { "tone": "lavender", "tag": "01 · Eine Position", "title": "Eine Position besetzen", "text": "Wir suchen eine Fachkraft für eine konkrete Stelle und prüfen die vereinbarten Anforderungen.", "result": "Ein Stellenprofil, eine gezielte Suche, eine begründete Auswahl.", "link": { "label": "Einzelbesetzung anfragen", "href": "/de/kontakt/#anfrage" } },
-            { "tone": "mint", "tag": "02 · Mehrere Stellen", "title": "Mehrere Stellen besetzen", "text": "Ihr Projekt braucht mehrere Fachkräfte? Wir klären die Rollen und suchen gezielt für jede Position.", "result": "Ein Profil pro Rolle, abgestimmte Starttermine, eine Übersicht über offene Punkte.", "link": { "label": "Mehrere Rollen besprechen", "href": "/de/kontakt/#anfrage" } }
+            {
+              "tone": "lavender",
+              "tag": "01 · Eine Position",
+              "title": "Eine Position besetzen",
+              "text": "Wir suchen eine Fachkraft für eine konkrete Stelle und prüfen die vereinbarten Anforderungen.",
+              "result": "Ein Stellenprofil, eine gezielte Suche, eine begründete Auswahl.",
+              "link": {
+                "label": "Einzelbesetzung anfragen",
+                "href": "/de/kontakt/#anfrage"
+              }
+            },
+            {
+              "tone": "mint",
+              "tag": "02 · Mehrere Stellen",
+              "title": "Mehrere Stellen besetzen",
+              "text": "Ihr Projekt braucht mehrere Fachkräfte? Wir klären die Rollen und suchen gezielt für jede Position.",
+              "result": "Ein Profil pro Rolle, abgestimmte Starttermine, eine Übersicht über offene Punkte.",
+              "link": {
+                "label": "Mehrere Rollen besprechen",
+                "href": "/de/kontakt/#anfrage"
+              }
+            }
           ],
           "note": "Für die komplette Projektsteuerung statt einzelner Besetzungen: <a href=\"https://www.higherd.de/?utm_source=job-export&amp;utm_medium=referral&amp;utm_campaign=project-delivery\" target=\"_blank\" rel=\"noopener\">Higherd DACH Projektleistungen auf higherd.de</a>."
         },
@@ -222,12 +628,30 @@
           "title": "Was wir für einen Suchauftrag von Ihnen brauchen",
           "lead": "Je klarer die Aufgabe, desto gezielter die Suche. Diese Punkte klären wir im Erstgespräch – Sie müssen nicht alles vorab wissen.",
           "items": [
-            { "title": "Aufgabe statt Titel", "text": "Was soll die Person in den ersten Monaten konkret erledigen?" },
-            { "title": "Muss-Kriterien", "text": "Welche Qualifikationen, Berechtigungen oder Sprachen sind unverzichtbar – und was ist nur wünschenswert?" },
-            { "title": "Ort und Arbeitsmodell", "text": "Einsatzort, Schichtmodell, Reisebereitschaft, vor Ort oder hybrid." },
-            { "title": "Starttermin", "text": "Ab wann wird die Person gebraucht, und wie lange ist der Einsatz geplant?" },
-            { "title": "Vertragsart", "text": "Festanstellung, befristet oder projektbezogen." },
-            { "title": "Ansprechpartner", "text": "Wer beurteilt die fachliche Eignung, und wer entscheidet über die Einstellung?" }
+            {
+              "title": "Aufgabe statt Titel",
+              "text": "Was soll die Person in den ersten Monaten konkret erledigen?"
+            },
+            {
+              "title": "Muss-Kriterien",
+              "text": "Welche Qualifikationen, Berechtigungen oder Sprachen sind unverzichtbar – und was ist nur wünschenswert?"
+            },
+            {
+              "title": "Ort und Arbeitsmodell",
+              "text": "Einsatzort, Schichtmodell, Reisebereitschaft, vor Ort oder hybrid."
+            },
+            {
+              "title": "Starttermin",
+              "text": "Ab wann wird die Person gebraucht, und wie lange ist der Einsatz geplant?"
+            },
+            {
+              "title": "Vertragsart",
+              "text": "Festanstellung, befristet oder projektbezogen."
+            },
+            {
+              "title": "Ansprechpartner",
+              "text": "Wer beurteilt die fachliche Eignung, und wer entscheidet über die Einstellung?"
+            }
           ],
           "cols": 3
         },
@@ -240,8 +664,14 @@
           "eyebrow": "Nächster Schritt",
           "title": "Sagen Sie uns, wen Sie brauchen.",
           "text": "Ein kurzes Rollenprofil reicht für das erste Gespräch.",
-          "primary": { "label": "Fachkräfte anfragen", "href": "/de/kontakt/#anfrage" },
-          "secondary": { "label": "So läuft die Suche ab", "href": "/de/so-funktioniert-die-vermittlung/" }
+          "primary": {
+            "label": "Fachkräfte anfragen",
+            "href": "/de/kontakt/#anfrage"
+          },
+          "secondary": {
+            "label": "So läuft die Suche ab",
+            "href": "/de/so-funktioniert-die-vermittlung/"
+          }
         }
       ]
     },
@@ -254,7 +684,10 @@
         "title": "Headhunter für Ingenieure & Elektrofachkräfte | Job Export",
         "description": "Personalvermittlung Elektrotechnik: Schutz- und Leittechnik, Inbetriebnahme, Elektrofachkräfte. Direktansprache und fachliche Prüfung vor jeder Empfehlung.",
         "primary_phrase": "headhunter ingenieure",
-        "secondary_phrases": ["personalvermittlung elektriker", "ingenieur personalvermittlung"],
+        "secondary_phrases": [
+          "personalvermittlung elektriker",
+          "ingenieur personalvermittlung"
+        ],
         "robots": "index,follow",
         "last_modified": "2026-12-08",
         "owner": "Vitena (Marketing)",
@@ -266,22 +699,52 @@
           "eyebrow": "Energie · Industrie · Elektrotechnik",
           "title": "Die Anlage soll starten. Die Fachkraft fehlt.",
           "lead": "Wir suchen Ingenieurinnen, Ingenieure und Elektrofachkräfte für Schutz- und Leittechnik, Inbetriebnahme und Betrieb. Wir sprechen mit Ihrer technischen Leitung über die konkrete Aufgabe und prüfen Qualifikationen, bevor wir jemanden vorstellen.",
-          "primary": { "label": "Fachkräfte anfragen", "href": "/de/kontakt/#anfrage" },
-          "secondary": { "label": "So läuft die Suche ab", "href": "/de/so-funktioniert-die-vermittlung/" },
+          "primary": {
+            "label": "Fachkräfte anfragen",
+            "href": "/de/kontakt/#anfrage"
+          },
+          "secondary": {
+            "label": "So läuft die Suche ab",
+            "href": "/de/so-funktioniert-die-vermittlung/"
+          },
           "foot": "Für Arbeitgeber in Deutschland. Technische Rollen in den USA auf Anfrage.",
-          "image": { "src": "/static/img/hero-commissioning.png", "alt": "Techniker mit Schutzhelm und Tablet an einer Transformatorlieferung", "width": 320, "height": 169, "caption": "Projektfoto aus dem Higherd-Portfolio" }
+          "image": {
+            "src": "/static/img/hero-commissioning.png",
+            "alt": "Techniker mit Schutzhelm und Tablet an einer Transformatorlieferung",
+            "width": 320,
+            "height": 169,
+            "caption": "Projektfoto aus dem Higherd-Portfolio"
+          }
         },
         {
           "type": "checklist",
           "eyebrow": "Typische Rollen",
           "title": "Für diese Aufgaben suchen wir.",
           "items": [
-            { "title": "Schutz- und Leittechnik", "text": "Ingenieurinnen und Ingenieure für Projektierung, Parametrierung und Prüfung von Schutzsystemen in Umspannwerken und Industrieanlagen." },
-            { "title": "Inbetriebnahme", "text": "Inbetriebnahme-Ingenieure und -Techniker für Energieanlagen, Netzanbindung und Anlagenstart." },
-            { "title": "Elektrofachkräfte", "text": "Elektrikerinnen, Elektriker und Elektroniker für Betriebs- und Anlagentechnik in Montage, Wartung und Betrieb." },
-            { "title": "Qualitätsprüfung", "text": "Prüf- und QA/QC-Fachleute, die Prüfprotokolle, Abnahmen und Dokumentation verantworten." },
-            { "title": "Projekt- und Bauleitung Elektro", "text": "Fachleute, die Gewerke koordinieren, Termine halten und Freigaben vorbereiten." },
-            { "title": "Mehrere Rollen", "text": "Ein Team für einen Anlagenstart? Wir erstellen für jede Rolle ein eigenes Profil und suchen gezielt." }
+            {
+              "title": "Schutz- und Leittechnik",
+              "text": "Ingenieurinnen und Ingenieure für Projektierung, Parametrierung und Prüfung von Schutzsystemen in Umspannwerken und Industrieanlagen."
+            },
+            {
+              "title": "Inbetriebnahme",
+              "text": "Inbetriebnahme-Ingenieure und -Techniker für Energieanlagen, Netzanbindung und Anlagenstart."
+            },
+            {
+              "title": "Elektrofachkräfte",
+              "text": "Elektrikerinnen, Elektriker und Elektroniker für Betriebs- und Anlagentechnik in Montage, Wartung und Betrieb."
+            },
+            {
+              "title": "Qualitätsprüfung",
+              "text": "Prüf- und QA/QC-Fachleute, die Prüfprotokolle, Abnahmen und Dokumentation verantworten."
+            },
+            {
+              "title": "Projekt- und Bauleitung Elektro",
+              "text": "Fachleute, die Gewerke koordinieren, Termine halten und Freigaben vorbereiten."
+            },
+            {
+              "title": "Mehrere Rollen",
+              "text": "Ein Team für einen Anlagenstart? Wir erstellen für jede Rolle ein eigenes Profil und suchen gezielt."
+            }
           ]
         },
         {
@@ -292,17 +755,45 @@
             "Ein Lebenslauf mit den richtigen Schlagworten sagt noch nicht, ob jemand Ihr Schutzkonzept prüfen oder eine Anlage sicher in Betrieb nehmen kann. Deshalb vergleichen wir die Erfahrung mit den Aufgaben aus Ihrer Stelle: welche Anlagen, welche Spannungsebenen, welche Hersteller und Werkzeuge.",
             "Nachweise wie Ausbildung, Zertifikate oder Schaltberechtigungen lassen wir uns zeigen. Bei Bedarf führt eine Fachperson ein technisches Gespräch. Was noch nicht geprüft ist, steht ausdrücklich im Profil."
           ],
-          "aside": { "tone": "mint", "eyebrow": "Prüfpunkte", "title": "Was im Profil steht", "items": ["Relevante Anlagen, Spannungsebenen und Systeme", "Ausbildung, Zertifikate und Berechtigungen", "Schichtmodell, Einsatzort und Reisebereitschaft", "Sprachkenntnisse für Team und Dokumentation", "Verfügbarkeit zum gewünschten Starttermin"], "note": "Was nicht belegt ist, kennzeichnen wir als offen." }
+          "aside": {
+            "tone": "mint",
+            "eyebrow": "Prüfpunkte",
+            "title": "Was im Profil steht",
+            "items": [
+              "Relevante Anlagen, Spannungsebenen und Systeme",
+              "Ausbildung, Zertifikate und Berechtigungen",
+              "Schichtmodell, Einsatzort und Reisebereitschaft",
+              "Sprachkenntnisse für Team und Dokumentation",
+              "Verfügbarkeit zum gewünschten Starttermin"
+            ],
+            "note": "Was nicht belegt ist, kennzeichnen wir als offen."
+          }
         },
         {
           "type": "steps",
           "eyebrow": "Ablauf",
           "title": "So suchen wir Fachkräfte für Ihre Anlage.",
           "items": [
-            { "num": "01", "title": "Aufgabe klären", "text": "Mit technischer Leitung oder Projektleitung: Anlage, Aufgaben, Muss-Kriterien, Start." },
-            { "num": "02", "title": "Direkt ansprechen", "text": "Wir recherchieren passende Fachleute und fragen persönlich nach Interesse und Verfügbarkeit." },
-            { "num": "03", "title": "Fachlich prüfen", "text": "Dokumente, Ways-of-Working-Gespräch und – wo sinnvoll – ein technisches Gespräch." },
-            { "num": "04", "title": "Vorstellen", "text": "Shortlist mit Begründung, Nachweisen und offenen Fragen. Sie entscheiden." }
+            {
+              "num": "01",
+              "title": "Aufgabe klären",
+              "text": "Mit technischer Leitung oder Projektleitung: Anlage, Aufgaben, Muss-Kriterien, Start."
+            },
+            {
+              "num": "02",
+              "title": "Direkt ansprechen",
+              "text": "Wir recherchieren passende Fachleute und fragen persönlich nach Interesse und Verfügbarkeit."
+            },
+            {
+              "num": "03",
+              "title": "Fachlich prüfen",
+              "text": "Dokumente, Ways-of-Working-Gespräch und – wo sinnvoll – ein technisches Gespräch."
+            },
+            {
+              "num": "04",
+              "title": "Vorstellen",
+              "text": "Shortlist mit Begründung, Nachweisen und offenen Fragen. Sie entscheiden."
+            }
           ]
         },
         {
@@ -311,18 +802,57 @@
           "title": "Wie das in der Praxis aussehen kann.",
           "lead": "Illustrative Demos aus der Higherd-Plattform – keine abgeschlossenen Job-Export-Vermittlungen.",
           "cards": [
-            { "campaign": "uc06", "tag": "UC06 · Protection & Control", "image": { "src": "/static/img/hero-commissioning.png", "alt": "Techniker mit Tablet an einer Transformatorlieferung", "width": 320, "height": 169 }, "title": "Zwei Schutztechniker in acht Wochen.", "text": "Welche Qualifikationen sind belegt, und wer könnte rechtzeitig starten? Ein Demobeispiel mit fiktiven Profilen.", "link": { "label": "UC06 auf hi-gherd.com öffnen", "href": "https://hi-gherd.com/wi-demo-2026/" } },
-            { "campaign": "uc07", "tag": "UC07 · Railway", "image": { "src": "/static/img/rail-specialist.webp", "alt": "Fachkraft an Oberleitungsmasten einer Bahnstrecke", "width": 1024, "height": 576 }, "title": "Zwei Rollen, klar getrennt.", "text": "Bahnelektrifizierung: Entwicklung und Aufgabenverfolgung werden als getrennte Rollen beschrieben.", "link": { "label": "UC07 auf hi-gherd.com öffnen", "href": "https://hi-gherd.com/wi-demo-2026-UC07/" } }
+            {
+              "campaign": "uc06",
+              "tag": "UC06 · Protection & Control",
+              "image": {
+                "src": "/static/img/uc06-candidates.webp",
+                "width": 1600,
+                "height": 1085,
+                "alt": "Ansicht aus der UC06-Demo: Kandidatenvergleich nach Qualifikationen"
+              },
+              "title": "Zwei Schutztechniker in acht Wochen.",
+              "text": "Welche Qualifikationen sind belegt, und wer könnte rechtzeitig starten? Ein Demobeispiel mit fiktiven Profilen.",
+              "link": {
+                "label": "UC06 auf hi-gherd.com öffnen",
+                "href": "https://hi-gherd.com/wi-demo-2026/"
+              }
+            },
+            {
+              "campaign": "uc07",
+              "tag": "UC07 · Railway",
+              "image": {
+                "src": "/static/img/rail-specialist.webp",
+                "alt": "Fachkraft an Oberleitungsmasten einer Bahnstrecke",
+                "width": 1024,
+                "height": 576
+              },
+              "title": "Zwei Rollen, klar getrennt.",
+              "text": "Bahnelektrifizierung: Entwicklung und Aufgabenverfolgung werden als getrennte Rollen beschrieben.",
+              "link": {
+                "label": "UC07 auf hi-gherd.com öffnen",
+                "href": "https://hi-gherd.com/wi-demo-2026-UC07/"
+              }
+            }
           ]
         },
-        { "type": "records", "sector": "electrical" },
+        {
+          "type": "records",
+          "sector": "electrical"
+        },
         {
           "type": "cta",
           "eyebrow": "Nächster Schritt",
           "title": "Welche Rolle fehlt in Ihrem Projekt?",
           "text": "Nennen Sie uns Aufgabe, Einsatzort und Starttermin. Wir melden uns mit Rückfragen und einem Vorschlag für die Suche.",
-          "primary": { "label": "Fachkräfte anfragen", "href": "/de/kontakt/#anfrage" },
-          "secondary": { "label": "Matching-Bericht ansehen", "href": "/de/so-funktioniert-die-vermittlung/matching-analytics/" }
+          "primary": {
+            "label": "Fachkräfte anfragen",
+            "href": "/de/kontakt/#anfrage"
+          },
+          "secondary": {
+            "label": "Matching-Bericht ansehen",
+            "href": "/de/so-funktioniert-die-vermittlung/matching-analytics/"
+          }
         }
       ]
     },
@@ -335,7 +865,10 @@
         "title": "Personalvermittlung Bau: Bauleitung, BIM & Projektsteuerung | Job Export",
         "description": "Personalvermittlung Bau und Ingenieurwesen: Bauüberwachung, Bauleitung, BIM-Koordination, Projektsteuerung und PMO – gezielt gesucht und fachlich geprüft.",
         "primary_phrase": "personalvermittlung bau",
-        "secondary_phrases": ["ingenieur personalvermittlung", "bauleiter finden"],
+        "secondary_phrases": [
+          "ingenieur personalvermittlung",
+          "bauleiter finden"
+        ],
         "robots": "index,follow",
         "last_modified": "2026-12-08",
         "owner": "Vitena (Marketing)",
@@ -347,21 +880,51 @@
           "eyebrow": "Bau · Infrastruktur · Ingenieurwesen",
           "title": "Die Baustelle läuft. Die Kapazität fehlt.",
           "lead": "Bauüberwachung, BIM-Koordination, Projektsteuerung oder PMO: Wir suchen Fachleute für die Rolle, die in Ihrem Projekt gerade offen ist. Wir klären den Bedarf mit Projektleitung, Bereichsleitung oder Geschäftsführung und prüfen Erfahrung und Nachweise, bevor wir jemanden vorstellen.",
-          "primary": { "label": "Fachkräfte anfragen", "href": "/de/kontakt/#anfrage" },
-          "secondary": { "label": "So läuft die Suche ab", "href": "/de/so-funktioniert-die-vermittlung/" },
-          "image": { "src": "/static/img/site-team.webp", "alt": "Zwei Ingenieure in orangefarbener Warnkleidung vermessen eine Baustelle", "width": 1380, "height": 920, "caption": "Projektfoto aus dem Higherd-Portfolio" }
+          "primary": {
+            "label": "Fachkräfte anfragen",
+            "href": "/de/kontakt/#anfrage"
+          },
+          "secondary": {
+            "label": "So läuft die Suche ab",
+            "href": "/de/so-funktioniert-die-vermittlung/"
+          },
+          "image": {
+            "src": "/static/img/site-team.webp",
+            "alt": "Zwei Ingenieure in orangefarbener Warnkleidung vermessen eine Baustelle",
+            "width": 1380,
+            "height": 920,
+            "caption": "Projektfoto aus dem Higherd-Portfolio"
+          }
         },
         {
           "type": "checklist",
           "eyebrow": "Typische Rollen",
           "title": "Für diese Aufgaben suchen wir.",
           "items": [
-            { "title": "Bauüberwachung", "text": "Fachleute, die Ausführung, Qualität und Termine auf der Baustelle überwachen und dokumentieren." },
-            { "title": "Bauleitung", "text": "Bauleiterinnen und Bauleiter für Hoch-, Tief- und Infrastrukturbau, auf Auftraggeber- oder Auftragnehmerseite." },
-            { "title": "BIM-Koordination", "text": "BIM-Koordinatoren und -Manager, die Modelle, Abstimmung und Datenqualität verantworten." },
-            { "title": "Projektsteuerung und Project Controls", "text": "Termine, Kosten, Nachträge und Berichte – für Bauherren und Projektgesellschaften." },
-            { "title": "PMO", "text": "Unterstützung für Projektbüros: Berichtswesen, Risiken, Entscheidungsvorlagen." },
-            { "title": "Mehrere Rollen", "text": "Mehrere Positionen für ein Projekt? Wir klären jede Rolle einzeln und stimmen Starttermine ab." }
+            {
+              "title": "Bauüberwachung",
+              "text": "Fachleute, die Ausführung, Qualität und Termine auf der Baustelle überwachen und dokumentieren."
+            },
+            {
+              "title": "Bauleitung",
+              "text": "Bauleiterinnen und Bauleiter für Hoch-, Tief- und Infrastrukturbau, auf Auftraggeber- oder Auftragnehmerseite."
+            },
+            {
+              "title": "BIM-Koordination",
+              "text": "BIM-Koordinatoren und -Manager, die Modelle, Abstimmung und Datenqualität verantworten."
+            },
+            {
+              "title": "Projektsteuerung und Project Controls",
+              "text": "Termine, Kosten, Nachträge und Berichte – für Bauherren und Projektgesellschaften."
+            },
+            {
+              "title": "PMO",
+              "text": "Unterstützung für Projektbüros: Berichtswesen, Risiken, Entscheidungsvorlagen."
+            },
+            {
+              "title": "Mehrere Rollen",
+              "text": "Mehrere Positionen für ein Projekt? Wir klären jede Rolle einzeln und stimmen Starttermine ab."
+            }
           ]
         },
         {
@@ -372,17 +935,45 @@
             "Bauleitung ist nicht gleich Bauleitung. Ein Tunnelprojekt verlangt andere Erfahrung als ein Bürogebäude, und auf Auftraggeberseite sind andere Aufgaben gefragt als beim ausführenden Unternehmen. Deshalb fragen wir zuerst nach Projektart, Projektphase und Ihrer Rolle im Projekt.",
             "Danach prüfen wir, welche vergleichbaren Projekte jemand tatsächlich betreut hat, welche Software und Methoden genutzt wurden und ob Verfügbarkeit und Einsatzort zu Ihrem Zeitplan passen."
           ],
-          "aside": { "tone": "mint", "eyebrow": "Prüfpunkte", "title": "Was im Profil steht", "items": ["Vergleichbare Projekte und Projektphasen", "Rolle: Auftraggeber- oder Auftragnehmerseite", "BIM- und Projektsoftware, Methoden", "Ausbildung, Studium und Nachweise", "Verfügbarkeit, Einsatzort, Reisebereitschaft"], "note": "Was nicht belegt ist, kennzeichnen wir als offen." }
+          "aside": {
+            "tone": "mint",
+            "eyebrow": "Prüfpunkte",
+            "title": "Was im Profil steht",
+            "items": [
+              "Vergleichbare Projekte und Projektphasen",
+              "Rolle: Auftraggeber- oder Auftragnehmerseite",
+              "BIM- und Projektsoftware, Methoden",
+              "Ausbildung, Studium und Nachweise",
+              "Verfügbarkeit, Einsatzort, Reisebereitschaft"
+            ],
+            "note": "Was nicht belegt ist, kennzeichnen wir als offen."
+          }
         },
         {
           "type": "steps",
           "eyebrow": "Ablauf",
           "title": "So suchen wir Fachleute für Ihr Bauprojekt.",
           "items": [
-            { "num": "01", "title": "Rolle klären", "text": "Projektart, Phase, Aufgaben, Muss-Kriterien und Start – mit den Verantwortlichen." },
-            { "num": "02", "title": "Direkt ansprechen", "text": "Wir recherchieren Fachleute mit vergleichbaren Projekten und sprechen sie persönlich an." },
-            { "num": "03", "title": "Prüfen", "text": "Nachweise, Ways-of-Working-Gespräch und bei Bedarf ein fachliches Gespräch." },
-            { "num": "04", "title": "Vorstellen", "text": "Shortlist mit Begründung und offenen Punkten. Sie entscheiden." }
+            {
+              "num": "01",
+              "title": "Rolle klären",
+              "text": "Projektart, Phase, Aufgaben, Muss-Kriterien und Start – mit den Verantwortlichen."
+            },
+            {
+              "num": "02",
+              "title": "Direkt ansprechen",
+              "text": "Wir recherchieren Fachleute mit vergleichbaren Projekten und sprechen sie persönlich an."
+            },
+            {
+              "num": "03",
+              "title": "Prüfen",
+              "text": "Nachweise, Ways-of-Working-Gespräch und bei Bedarf ein fachliches Gespräch."
+            },
+            {
+              "num": "04",
+              "title": "Vorstellen",
+              "text": "Shortlist mit Begründung und offenen Punkten. Sie entscheiden."
+            }
           ]
         },
         {
@@ -391,18 +982,57 @@
           "title": "Wie das in der Praxis aussehen kann.",
           "lead": "Illustrative Demos aus der Higherd-Plattform – keine abgeschlossenen Job-Export-Vermittlungen.",
           "cards": [
-            { "campaign": "uc09", "tag": "UC09 · Capacity", "image": { "src": "/static/img/gateway-gardens.webp", "alt": "Luftbild des Stadtquartiers Gateway Gardens mit Baufeldern", "width": 1150, "height": 647 }, "title": "Neue Projektleitung oder interne Hilfe?", "text": "UC09 Gateway Gardens vergleicht modellierte Szenarien: neue Projektleitung (39 Std.) oder interne Unterstützung (16 Std.).", "link": { "label": "UC09 auf hi-gherd.com öffnen", "href": "https://hi-gherd.com/wi-demo-2026-UC09/" } },
-            { "campaign": "uc07", "tag": "UC07 · Railway", "image": { "src": "/static/img/rail-specialist.webp", "alt": "Fachkraft an Oberleitungsmasten einer Bahnstrecke", "width": 1024, "height": 576 }, "title": "Freigaben nicht an einer Person.", "text": "Bahnprojekt: zwei getrennte Rollen, damit Entscheidungen weiterlaufen.", "link": { "label": "UC07 auf hi-gherd.com öffnen", "href": "https://hi-gherd.com/wi-demo-2026-UC07/" } }
+            {
+              "campaign": "uc09",
+              "tag": "UC09 · Capacity",
+              "image": {
+                "src": "/static/img/gateway-gardens.webp",
+                "alt": "Luftbild des Stadtquartiers Gateway Gardens mit Baufeldern",
+                "width": 1150,
+                "height": 647
+              },
+              "title": "Neue Projektleitung oder interne Hilfe?",
+              "text": "UC09 Gateway Gardens vergleicht modellierte Szenarien: neue Projektleitung (39 Std.) oder interne Unterstützung (16 Std.).",
+              "link": {
+                "label": "UC09 auf hi-gherd.com öffnen",
+                "href": "https://hi-gherd.com/wi-demo-2026-UC09/"
+              }
+            },
+            {
+              "campaign": "uc07",
+              "tag": "UC07 · Railway",
+              "image": {
+                "src": "/static/img/rail-specialist.webp",
+                "alt": "Fachkraft an Oberleitungsmasten einer Bahnstrecke",
+                "width": 1024,
+                "height": 576
+              },
+              "title": "Freigaben nicht an einer Person.",
+              "text": "Bahnprojekt: zwei getrennte Rollen, damit Entscheidungen weiterlaufen.",
+              "link": {
+                "label": "UC07 auf hi-gherd.com öffnen",
+                "href": "https://hi-gherd.com/wi-demo-2026-UC07/"
+              }
+            }
           ]
         },
-        { "type": "records", "sector": "construction" },
+        {
+          "type": "records",
+          "sector": "construction"
+        },
         {
           "type": "cta",
           "eyebrow": "Nächster Schritt",
           "title": "Welche Rolle ist auf Ihrer Baustelle offen?",
           "text": "Nennen Sie uns Projekt, Rolle und Starttermin. Wir melden uns mit Rückfragen und einem Vorschlag für die Suche.",
-          "primary": { "label": "Fachkräfte anfragen", "href": "/de/kontakt/#anfrage" },
-          "secondary": { "label": "So läuft die Suche ab", "href": "/de/so-funktioniert-die-vermittlung/" }
+          "primary": {
+            "label": "Fachkräfte anfragen",
+            "href": "/de/kontakt/#anfrage"
+          },
+          "secondary": {
+            "label": "So läuft die Suche ab",
+            "href": "/de/so-funktioniert-die-vermittlung/"
+          }
         }
       ]
     },
@@ -415,7 +1045,10 @@
         "title": "Personalvermittlung Pflegekräfte für Kliniken & Einrichtungen | Job Export",
         "description": "Personalvermittlung für Pflegefachkräfte: Wir suchen gezielt und klären Qualifikation, Sprache und gegebenenfalls Berufsanerkennung, bevor wir jemanden vorstellen.",
         "primary_phrase": "personalvermittlung pflegekräfte",
-        "secondary_phrases": ["pflegefachkräfte finden", "pflegepersonal vermittlung"],
+        "secondary_phrases": [
+          "pflegefachkräfte finden",
+          "pflegepersonal vermittlung"
+        ],
         "robots": "index,follow",
         "last_modified": "2026-12-08",
         "owner": "Vitena (Marketing)",
@@ -425,22 +1058,53 @@
         {
           "type": "hero",
           "eyebrow": "Pflege · Gesundheit",
-          "title": ["Der Dienstplan steht.", "Die Stelle ist noch offen."],
+          "title": [
+            "Der Dienstplan steht.",
+            "Die Stelle ist noch offen."
+          ],
           "lead": "Sie suchen Pflegefachkräfte für Ihre Einrichtung? Sagen Sie uns, welche Qualifikation benötigt wird, wo die Stelle ist und wann die Person anfangen soll. Wir suchen gezielt und klären Sprache, Qualifikation und gegebenenfalls Berufsanerkennung, bevor wir jemanden vorstellen.",
-          "primary": { "label": "Pflegefachkräfte anfragen", "href": "/de/kontakt/#anfrage" },
-          "secondary": { "label": "So läuft die Suche ab", "href": "/de/so-funktioniert-die-vermittlung/" },
+          "primary": {
+            "label": "Pflegefachkräfte anfragen",
+            "href": "/de/kontakt/#anfrage"
+          },
+          "secondary": {
+            "label": "So läuft die Suche ab",
+            "href": "/de/so-funktioniert-die-vermittlung/"
+          },
           "foot": "Für Kliniken und Pflegeeinrichtungen in Deutschland.",
-          "panel": { "eyebrow": "Was wir vor einer Vorstellung klären", "items": ["Berufsabschluss und Fachweiterbildungen", "Deutschkenntnisse für Pflege und Dokumentation", "Berufsanerkennung, wo sie nötig ist", "Einsatzbereich und Schichtmodell", "Verfügbarkeit zum Starttermin"], "note": "Nicht jede Bewerberin und jeder Bewerber ist bereits anerkannt. Wir sagen klar, was belegt ist." }
+          "panel": {
+            "eyebrow": "Was wir vor einer Vorstellung klären",
+            "items": [
+              "Berufsabschluss und Fachweiterbildungen",
+              "Deutschkenntnisse für Pflege und Dokumentation",
+              "Berufsanerkennung, wo sie nötig ist",
+              "Einsatzbereich und Schichtmodell",
+              "Verfügbarkeit zum Starttermin"
+            ],
+            "note": "Nicht jede Bewerberin und jeder Bewerber ist bereits anerkannt. Wir sagen klar, was belegt ist."
+          }
         },
         {
           "type": "checklist",
           "eyebrow": "Einsatzbereiche",
           "title": "Für diese Einrichtungen suchen wir.",
           "items": [
-            { "title": "Krankenhäuser und Kliniken", "text": "Stationen, Intensivpflege, Anästhesie und OP – mit den passenden Fachweiterbildungen." },
-            { "title": "Stationäre Langzeitpflege", "text": "Pflegefachkräfte für Senioren- und Pflegeeinrichtungen, inklusive Leitungsaufgaben." },
-            { "title": "Ambulante Pflege", "text": "Pflegefachkräfte für ambulante Dienste, mit Klärung von Tourenmodell und Führerschein." },
-            { "title": "Pflegedienstleitung", "text": "Wir sprechen zuerst mit PDL, Klinikleitung und Recruiting über Team und Anforderungen." }
+            {
+              "title": "Krankenhäuser und Kliniken",
+              "text": "Stationen, Intensivpflege, Anästhesie und OP – mit den passenden Fachweiterbildungen."
+            },
+            {
+              "title": "Stationäre Langzeitpflege",
+              "text": "Pflegefachkräfte für Senioren- und Pflegeeinrichtungen, inklusive Leitungsaufgaben."
+            },
+            {
+              "title": "Ambulante Pflege",
+              "text": "Pflegefachkräfte für ambulante Dienste, mit Klärung von Tourenmodell und Führerschein."
+            },
+            {
+              "title": "Pflegedienstleitung",
+              "text": "Wir sprechen zuerst mit PDL, Klinikleitung und Recruiting über Team und Anforderungen."
+            }
           ]
         },
         {
@@ -451,27 +1115,64 @@
             "In der Pflege entscheidet nicht nur die Erfahrung. Ob jemand als Pflegefachkraft eingesetzt werden darf, hängt vom Berufsabschluss und – bei ausländischen Abschlüssen – von der Berufsanerkennung ab. Für die Arbeit im Team und die Dokumentation braucht es ausreichende Deutschkenntnisse.",
             "Wir prüfen diese Punkte einzeln und schreiben ins Profil, was belegt ist und was noch fehlt. So wissen Sie vor dem Gespräch, ob eine Person sofort einsetzbar ist oder ob noch Schritte offen sind."
           ],
-          "aside": { "tone": "lavender", "eyebrow": "Im Profil", "title": "Was Sie sehen", "items": ["Abschluss und Weiterbildungen mit Prüfstatus", "Sprachniveau und Nachweis", "Stand der Berufsanerkennung, falls relevant", "Erfahrung nach Einsatzbereich", "Verfügbarkeit und gewünschtes Arbeitszeitmodell"], "note": "Gesundheitsdaten fragen wir nicht ab und veröffentlichen keine persönlichen Angaben." }
+          "aside": {
+            "tone": "lavender",
+            "eyebrow": "Im Profil",
+            "title": "Was Sie sehen",
+            "items": [
+              "Abschluss und Weiterbildungen mit Prüfstatus",
+              "Sprachniveau und Nachweis",
+              "Stand der Berufsanerkennung, falls relevant",
+              "Erfahrung nach Einsatzbereich",
+              "Verfügbarkeit und gewünschtes Arbeitszeitmodell"
+            ],
+            "note": "Gesundheitsdaten fragen wir nicht ab und veröffentlichen keine persönlichen Angaben."
+          }
         },
         {
           "type": "steps",
           "eyebrow": "Ablauf",
           "title": "So suchen wir Pflegefachkräfte für Ihre Einrichtung.",
           "items": [
-            { "num": "01", "title": "Bedarf klären", "text": "Qualifikation, Einsatzbereich, Arbeitszeit und Start – mit PDL oder Klinikleitung." },
-            { "num": "02", "title": "Gezielt suchen", "text": "Wir sprechen passende Pflegefachkräfte persönlich an und klären ihr Interesse." },
-            { "num": "03", "title": "Nachweise prüfen", "text": "Abschluss, Sprache und gegebenenfalls Anerkennung; dazu ein persönliches Gespräch." },
-            { "num": "04", "title": "Vorstellen", "text": "Mit Freigabe der Person: Profil mit Nachweisen und offenen Punkten. Sie entscheiden." }
+            {
+              "num": "01",
+              "title": "Bedarf klären",
+              "text": "Qualifikation, Einsatzbereich, Arbeitszeit und Start – mit PDL oder Klinikleitung."
+            },
+            {
+              "num": "02",
+              "title": "Gezielt suchen",
+              "text": "Wir sprechen passende Pflegefachkräfte persönlich an und klären ihr Interesse."
+            },
+            {
+              "num": "03",
+              "title": "Nachweise prüfen",
+              "text": "Abschluss, Sprache und gegebenenfalls Anerkennung; dazu ein persönliches Gespräch."
+            },
+            {
+              "num": "04",
+              "title": "Vorstellen",
+              "text": "Mit Freigabe der Person: Profil mit Nachweisen und offenen Punkten. Sie entscheiden."
+            }
           ]
         },
-        { "type": "records", "sector": "nursing" },
+        {
+          "type": "records",
+          "sector": "nursing"
+        },
         {
           "type": "cta",
           "eyebrow": "Nächster Schritt",
           "title": "Welche Pflegestelle ist bei Ihnen offen?",
           "text": "Nennen Sie uns Qualifikation, Einsatzbereich und Starttermin. Wir melden uns mit Rückfragen.",
-          "primary": { "label": "Pflegefachkräfte anfragen", "href": "/de/kontakt/#anfrage" },
-          "secondary": { "label": "So läuft die Suche ab", "href": "/de/so-funktioniert-die-vermittlung/" }
+          "primary": {
+            "label": "Pflegefachkräfte anfragen",
+            "href": "/de/kontakt/#anfrage"
+          },
+          "secondary": {
+            "label": "So läuft die Suche ab",
+            "href": "/de/so-funktioniert-die-vermittlung/"
+          }
         }
       ]
     },
@@ -484,7 +1185,10 @@
         "title": "So funktioniert die Vermittlung: Suche, Prüfung, Shortlist | Job Export",
         "description": "Vom Stellenprofil bis zum Interview: Direktansprache, Einwilligung, Dokumentenprüfung, Ways-of-Working-Gespräch und fachliche Prüfung vor jeder Shortlist.",
         "primary_phrase": "ablauf personalvermittlung",
-        "secondary_phrases": ["direktansprache", "headhunting ablauf"],
+        "secondary_phrases": [
+          "direktansprache",
+          "headhunting ablauf"
+        ],
         "robots": "index,follow",
         "last_modified": "2026-12-08",
         "owner": "Vitena (Marketing)"
@@ -495,8 +1199,14 @@
           "eyebrow": "So funktioniert die Vermittlung",
           "title": "Von der Stellenanfrage bis zum Interview.",
           "lead": "Sie beschreiben die Aufgabe. Wir suchen, sprechen Menschen persönlich an und prüfen mit Einwilligung der Person, was sie mitbringt. Sie bekommen eine begründete Shortlist und entscheiden, wen Sie kennenlernen.",
-          "primary": { "label": "Fachkräfte anfragen", "href": "/de/kontakt/#anfrage" },
-          "secondary": { "label": "Matching-Bericht ansehen", "href": "/de/so-funktioniert-die-vermittlung/matching-analytics/" }
+          "primary": {
+            "label": "Fachkräfte anfragen",
+            "href": "/de/kontakt/#anfrage"
+          },
+          "secondary": {
+            "label": "Matching-Bericht ansehen",
+            "href": "/de/so-funktioniert-die-vermittlung/matching-analytics/"
+          }
         },
         {
           "type": "steps",
@@ -504,11 +1214,36 @@
           "title": "Fünf Schritte zur Besetzung.",
           "cols": 5,
           "items": [
-            { "num": "01", "title": "Stellenprofil", "text": "Aufgaben, Muss-Kriterien, Ort, Start und Vertragsart.", "result": "Ergebnis: klares Profil" },
-            { "num": "02", "title": "Suche", "text": "Recherche und persönliche Direktansprache passender Fachleute.", "result": "Ergebnis: Rückmeldung aus dem Markt" },
-            { "num": "03", "title": "Einwilligung und Prüfung", "text": "Mit Zustimmung der Person: Dokumente, Gespräch, fachliche Prüfung.", "result": "Ergebnis: Nachweise und offene Fragen" },
-            { "num": "04", "title": "Shortlist", "text": "Profile mit Begründung, Prüfstatus und offenen Punkten.", "result": "Ergebnis: begründete Auswahl" },
-            { "num": "05", "title": "Interview", "text": "Sie lernen die Personen kennen und entscheiden.", "result": "Ergebnis: Ihre Entscheidung" }
+            {
+              "num": "01",
+              "title": "Stellenprofil",
+              "text": "Aufgaben, Muss-Kriterien, Ort, Start und Vertragsart.",
+              "result": "Ergebnis: klares Profil"
+            },
+            {
+              "num": "02",
+              "title": "Suche",
+              "text": "Recherche und persönliche Direktansprache passender Fachleute.",
+              "result": "Ergebnis: Rückmeldung aus dem Markt"
+            },
+            {
+              "num": "03",
+              "title": "Einwilligung und Prüfung",
+              "text": "Mit Zustimmung der Person: Dokumente, Gespräch, fachliche Prüfung.",
+              "result": "Ergebnis: Nachweise und offene Fragen"
+            },
+            {
+              "num": "04",
+              "title": "Shortlist",
+              "text": "Profile mit Begründung, Prüfstatus und offenen Punkten.",
+              "result": "Ergebnis: begründete Auswahl"
+            },
+            {
+              "num": "05",
+              "title": "Interview",
+              "text": "Sie lernen die Personen kennen und entscheiden.",
+              "result": "Ergebnis: Ihre Entscheidung"
+            }
           ]
         },
         {
@@ -519,13 +1254,41 @@
           "tone": "cream",
           "cols": 4,
           "items": [
-            { "num": "1 · Quelle", "title": "Recherche", "text": "Berufliche Netzwerke, Fachverbände, Empfehlungen – bezogen auf die konkrete Stelle." },
-            { "num": "2 · Ansprache", "title": "Persönlicher Kontakt", "text": "Wir fragen nach Interesse, Ort, Verfügbarkeit und Wechselbereitschaft." },
-            { "num": "3 · Erlaubnis", "title": "Einwilligung", "text": "Ohne Zustimmung der Person keine Prüfung und keine Weitergabe." },
-            { "num": "4 · Dokumente", "title": "Nachweise prüfen", "text": "Abschlüsse, Zertifikate, Berechtigungen, Referenzen." },
-            { "num": "5 · Gespräch", "title": "Ways-of-Working-Interview", "text": "Ein menschliches Gespräch über Arbeitsweise, Zusammenarbeit und Erwartungen – immer zuerst." },
-            { "num": "6 · Fachprüfung", "title": "Technische Prüfung", "text": "Wo die Stelle es verlangt, prüft eine Fachperson konkrete Aufgaben." },
-            { "num": "7 · Shortlist", "title": "Geprüfte Auswahl", "text": "Profil mit Prüfstatus und offenen Punkten – nur mit Freigabe der Person." }
+            {
+              "num": "1 · Quelle",
+              "title": "Recherche",
+              "text": "Berufliche Netzwerke, Fachverbände, Empfehlungen – bezogen auf die konkrete Stelle."
+            },
+            {
+              "num": "2 · Ansprache",
+              "title": "Persönlicher Kontakt",
+              "text": "Wir fragen nach Interesse, Ort, Verfügbarkeit und Wechselbereitschaft."
+            },
+            {
+              "num": "3 · Erlaubnis",
+              "title": "Einwilligung",
+              "text": "Ohne Zustimmung der Person keine Prüfung und keine Weitergabe."
+            },
+            {
+              "num": "4 · Dokumente",
+              "title": "Nachweise prüfen",
+              "text": "Abschlüsse, Zertifikate, Berechtigungen, Referenzen."
+            },
+            {
+              "num": "5 · Gespräch",
+              "title": "Ways-of-Working-Interview",
+              "text": "Ein menschliches Gespräch über Arbeitsweise, Zusammenarbeit und Erwartungen – immer zuerst."
+            },
+            {
+              "num": "6 · Fachprüfung",
+              "title": "Technische Prüfung",
+              "text": "Wo die Stelle es verlangt, prüft eine Fachperson konkrete Aufgaben."
+            },
+            {
+              "num": "7 · Shortlist",
+              "title": "Geprüfte Auswahl",
+              "text": "Profil mit Prüfstatus und offenen Punkten – nur mit Freigabe der Person."
+            }
           ],
           "note": "Ein öffentlicher Profilfund oder ein KI-Matchingwert allein ist keine Verifizierung."
         },
@@ -536,27 +1299,56 @@
           "lead": "Jede Angabe im Profil trägt einen Status. So sehen Sie auf einen Blick, worauf Sie sich verlassen können.",
           "cols": 3,
           "items": [
-            { "title": "Selbstauskunft", "text": "Angaben der Person, noch nicht durch Dokumente belegt." },
-            { "title": "Dokument geprüft", "text": "Ein Nachweis lag uns vor und passt zur Angabe." },
-            { "title": "Fachlich geprüft", "text": "Eine Fachperson hat die Kenntnis im Gespräch oder an einer Aufgabe bewertet." }
+            {
+              "title": "Selbstauskunft",
+              "text": "Angaben der Person, noch nicht durch Dokumente belegt."
+            },
+            {
+              "title": "Dokument geprüft",
+              "text": "Ein Nachweis lag uns vor und passt zur Angabe."
+            },
+            {
+              "title": "Fachlich geprüft",
+              "text": "Eine Fachperson hat die Kenntnis im Gespräch oder an einer Aufgabe bewertet."
+            }
           ]
         },
         {
           "type": "split",
           "eyebrow": "Was bei Ihnen ankommt",
           "title": "Sie sehen, warum wir jemanden vorschlagen.",
-          "paragraphs": ["Zu jedem Profil gehören die Anforderungen aus Ihrer Stelle, relevante Erfahrung, vorhandene Nachweise und noch offene Fragen. Auch die Verfügbarkeit muss zum Starttermin passen."],
+          "paragraphs": [
+            "Zu jedem Profil gehören die Anforderungen aus Ihrer Stelle, relevante Erfahrung, vorhandene Nachweise und noch offene Fragen. Auch die Verfügbarkeit muss zum Starttermin passen."
+          ],
           "note": "Persönliche Daten geben wir nur mit der erforderlichen Freigabe weiter.",
-          "cta": { "label": "Stellenprofil senden", "href": "/de/kontakt/#anfrage" },
-          "box": { "eyebrow": "Was Sie bekommen", "items": ["Ein klares Stellenprofil", "Prüfung der wichtigen Qualifikationen", "Eine Shortlist mit offenen Fragen", "Unterstützung bis zum Interview"], "note": "Der genaue Umfang wird für jedes Mandat vereinbart." }
+          "cta": {
+            "label": "Stellenprofil senden",
+            "href": "/de/kontakt/#anfrage"
+          },
+          "box": {
+            "eyebrow": "Was Sie bekommen",
+            "items": [
+              "Ein klares Stellenprofil",
+              "Prüfung der wichtigen Qualifikationen",
+              "Eine Shortlist mit offenen Fragen",
+              "Unterstützung bis zum Interview"
+            ],
+            "note": "Der genaue Umfang wird für jedes Mandat vereinbart."
+          }
         },
         {
           "type": "cta",
           "eyebrow": "Ein Beispiel ansehen",
           "title": "Wie sieht ein Matching-Bericht aus?",
           "text": "Ein Beispiel aus der Higherd-Plattform zeigt Anforderungen, mögliche Profile und offene Fragen – mit fiktiven Kandidaten.",
-          "primary": { "label": "Fachkräfte anfragen", "href": "/de/kontakt/#anfrage" },
-          "secondary": { "label": "Matching-Bericht ansehen", "href": "/de/so-funktioniert-die-vermittlung/matching-analytics/" }
+          "primary": {
+            "label": "Fachkräfte anfragen",
+            "href": "/de/kontakt/#anfrage"
+          },
+          "secondary": {
+            "label": "Matching-Bericht ansehen",
+            "href": "/de/so-funktioniert-die-vermittlung/matching-analytics/"
+          }
         }
       ]
     },
@@ -569,7 +1361,9 @@
         "title": "Matching & Analytics: Woran Sie sehen, ob jemand passt | Job Export",
         "description": "Ein Beispiel aus der Higherd-Plattform: Anforderungen, Erfahrung, Prüfstatus und Verfügbarkeit getrennt betrachtet – mit fiktiven Kandidaten.",
         "primary_phrase": "kandidaten matching",
-        "secondary_phrases": ["matching bericht"],
+        "secondary_phrases": [
+          "matching bericht"
+        ],
         "robots": "index,follow",
         "last_modified": "2026-12-08",
         "owner": "Vitena (Marketing)"
@@ -581,12 +1375,30 @@
           "eyebrow": "Ein Beispiel aus der Higherd-Plattform",
           "title": "Woran sehen Sie, ob jemand passt?",
           "lead": "Ein Lebenslauf kann gut klingen. Aber kann die Person die Arbeit übernehmen? Die Higherd-Demo zeigt Anforderungen, mögliche Profile und Fragen, die vor einer Entscheidung geklärt werden müssen.",
-          "image": { "src": "/static/img/uc06-candidates.webp", "alt": "Bildschirmansicht der UC06-Demo: Kandidatenvergleich für eine Rolle in der Schutz- und Leittechnik mit fiktiven Profilen", "width": 1600, "height": 1085, "caption": "UC06 · Beispiel mit fiktiven Kandidaten" },
+          "image": {
+            "src": "/static/img/uc06-candidates.webp",
+            "alt": "Bildschirmansicht der UC06-Demo: Kandidatenvergleich für eine Rolle in der Schutz- und Leittechnik mit fiktiven Profilen",
+            "width": 1600,
+            "height": 1085,
+            "caption": "UC06 · Beispiel mit fiktiven Kandidaten"
+          },
           "items": [
-            { "title": "Was muss die Person können?", "text": "Aufgaben und Anforderungen zuerst – nicht nur den Jobtitel." },
-            { "title": "Welche Erfahrung ist relevant?", "text": "Tätigkeiten, Anlagen, Software, Ausbildung und Sprache prüfen." },
-            { "title": "Was wurde wirklich geprüft?", "text": "Kandidatenangaben, Dokumente, WOW-Gespräch und technische Fachprüfung getrennt betrachten." },
-            { "title": "Kann die Person rechtzeitig starten?", "text": "Ort, Einsatzmodell, Starttermin und fehlende Nachweise klären." }
+            {
+              "title": "Was muss die Person können?",
+              "text": "Aufgaben und Anforderungen zuerst – nicht nur den Jobtitel."
+            },
+            {
+              "title": "Welche Erfahrung ist relevant?",
+              "text": "Tätigkeiten, Anlagen, Software, Ausbildung und Sprache prüfen."
+            },
+            {
+              "title": "Was wurde wirklich geprüft?",
+              "text": "Kandidatenangaben, Dokumente, WOW-Gespräch und technische Fachprüfung getrennt betrachten."
+            },
+            {
+              "title": "Kann die Person rechtzeitig starten?",
+              "text": "Ort, Einsatzmodell, Starttermin und fehlende Nachweise klären."
+            }
           ],
           "note": "Ein Matching-Wert ist keine Qualifikation. Eine Teamprognose ist auch kein gemessener Vermittlungserfolg."
         },
@@ -597,10 +1409,26 @@
           "cols": 4,
           "card_tone": "cream",
           "cards": [
-            { "eyebrow": "Anforderung", "title": "Rollenprofil", "text": "Aufgaben, Anforderungen, Ort und Start" },
-            { "eyebrow": "Quelle", "title": "Erfahrung", "text": "Lebenslauf, Zeugnisse und offene Fragen" },
-            { "eyebrow": "Mensch", "title": "WOW-Interview und technische Prüfung", "text": "Konkrete Beispiele, bewertet von Fachleuten" },
-            { "eyebrow": "Ergebnis", "title": "Auswahl und offene Punkte", "text": "Warum ein Profil passt – und was noch fehlt" }
+            {
+              "eyebrow": "Anforderung",
+              "title": "Rollenprofil",
+              "text": "Aufgaben, Anforderungen, Ort und Start"
+            },
+            {
+              "eyebrow": "Quelle",
+              "title": "Erfahrung",
+              "text": "Lebenslauf, Zeugnisse und offene Fragen"
+            },
+            {
+              "eyebrow": "Mensch",
+              "title": "WOW-Interview und technische Prüfung",
+              "text": "Konkrete Beispiele, bewertet von Fachleuten"
+            },
+            {
+              "eyebrow": "Ergebnis",
+              "title": "Auswahl und offene Punkte",
+              "text": "Warum ein Profil passt – und was noch fehlt"
+            }
           ],
           "note": "Die Ansicht zeigt Demodaten, keine geprüften Personen. Personenbezogene Angaben werden nur mit erforderlicher Erlaubnis geteilt."
         },
@@ -609,9 +1437,26 @@
           "eyebrow": "Sie möchten die Demo sehen?",
           "title": "Hier geht es zur Originaldemo bei Higherd.",
           "text": "Dort sehen Sie den gesamten Ablauf von der Rollenbeschreibung bis zur beispielhaften Shortlist. Für die Suche nach echten Fachkräften bleiben Sie bei Job Export.",
-          "primary": { "label": "Fachkräfte anfragen", "href": "/de/kontakt/#anfrage" },
-          "secondary": { "label": "UC06 bei hi-gherd.com ansehen", "href": "https://hi-gherd.com/wi-demo-2026/?utm_source=job-export&utm_medium=referral&utm_campaign=uc06", "external": true, "event": "case_demo_open", "event_label": "uc06" },
-          "links": [ { "label": "Weitere Personalentscheidungen und Teamwirkungen: Workforce Intelligence bei Higherd ansehen", "href": "https://hi-gherd.com/site/solution-category/hwi/?utm_source=job-export&utm_medium=referral&utm_campaign=hwi", "external": true, "event": "case_demo_open", "event_label": "hwi" } ]
+          "primary": {
+            "label": "Fachkräfte anfragen",
+            "href": "/de/kontakt/#anfrage"
+          },
+          "secondary": {
+            "label": "UC06 bei hi-gherd.com ansehen",
+            "href": "https://hi-gherd.com/wi-demo-2026/?utm_source=job-export&utm_medium=referral&utm_campaign=uc06",
+            "external": true,
+            "event": "case_demo_open",
+            "event_label": "uc06"
+          },
+          "links": [
+            {
+              "label": "Weitere Personalentscheidungen und Teamwirkungen: Workforce Intelligence bei Higherd ansehen",
+              "href": "https://hi-gherd.com/site/solution-category/hwi/?utm_source=job-export&utm_medium=referral&utm_campaign=hwi",
+              "external": true,
+              "event": "case_demo_open",
+              "event_label": "hwi"
+            }
+          ]
         }
       ]
     },
@@ -624,7 +1469,10 @@
         "title": "Für Fachkräfte: Higherd Chosen und offene Stellen | Job Export",
         "description": "Higherd Chosen: Wir sprechen erfahrene Fachleute gezielt an und prüfen ihre Kenntnisse mit Menschen vom Fach. Ihre Daten teilen wir nur mit Ihrer Freigabe.",
         "primary_phrase": "jobs für fachkräfte",
-        "secondary_phrases": ["headhunter kontakt", "direktansprache fachkräfte"],
+        "secondary_phrases": [
+          "headhunter kontakt",
+          "direktansprache fachkräfte"
+        ],
         "robots": "index,follow",
         "last_modified": "2026-12-08",
         "owner": "Vitena (Marketing)"
@@ -635,8 +1483,17 @@
           "eyebrow": "Für Fachkräfte · Higherd Chosen",
           "title": "Ihre Erfahrung zählt. Nicht nur Ihr Lebenslauf.",
           "lead": "Chosen heißt: Wir finden erfahrene Fachleute, sprechen sie direkt an und prüfen ihre Kenntnisse mit Menschen vom Fach. Wenn eine Aufgabe zu Ihnen passt, melden wir uns – und Sie entscheiden, ob Sie weitermachen.",
-          "primary": { "label": "So läuft Chosen ab", "href": "#ablauf" },
-          "image": { "src": "/static/img/site-team.webp", "alt": "Zwei Fachleute in Warnkleidung bei Vermessungsarbeiten auf einer Baustelle", "width": 1380, "height": 920, "caption": "Projektfoto aus dem Higherd-Portfolio" }
+          "primary": {
+            "label": "So läuft Chosen ab",
+            "href": "#ablauf"
+          },
+          "image": {
+            "src": "/static/img/site-team.webp",
+            "alt": "Zwei Fachleute in Warnkleidung bei Vermessungsarbeiten auf einer Baustelle",
+            "width": 1380,
+            "height": 920,
+            "caption": "Projektfoto aus dem Higherd-Portfolio"
+          }
         },
         {
           "type": "steps",
@@ -645,13 +1502,41 @@
           "title": "Was passiert, wenn wir Sie ansprechen.",
           "cols": 4,
           "items": [
-            { "num": "1", "title": "Wir finden Sie", "text": "Über berufliche Netzwerke, Fachverbände oder Empfehlungen – passend zu einer konkreten Aufgabe." },
-            { "num": "2", "title": "Wir fragen persönlich", "text": "Interesse, Ort, Verfügbarkeit. Sie können jederzeit Nein sagen." },
-            { "num": "3", "title": "Ihre Erlaubnis", "text": "Erst mit Ihrer Zustimmung prüfen wir Unterlagen und sprechen über Sie." },
-            { "num": "4", "title": "Unterlagen", "text": "Abschlüsse, Zertifikate und Berechtigungen, die für die Aufgabe zählen." },
-            { "num": "5", "title": "Ways-of-Working-Gespräch", "text": "Ein Gespräch über Ihre Arbeitsweise und was Ihnen wichtig ist." },
-            { "num": "6", "title": "Fachgespräch", "text": "Wo es die Aufgabe verlangt, spricht eine Fachperson mit Ihnen über konkrete Beispiele." },
-            { "num": "7", "title": "Vorstellung", "text": "Nur mit Ihrer Freigabe stellen wir Ihr Profil einem Arbeitgeber vor." }
+            {
+              "num": "1",
+              "title": "Wir finden Sie",
+              "text": "Über berufliche Netzwerke, Fachverbände oder Empfehlungen – passend zu einer konkreten Aufgabe."
+            },
+            {
+              "num": "2",
+              "title": "Wir fragen persönlich",
+              "text": "Interesse, Ort, Verfügbarkeit. Sie können jederzeit Nein sagen."
+            },
+            {
+              "num": "3",
+              "title": "Ihre Erlaubnis",
+              "text": "Erst mit Ihrer Zustimmung prüfen wir Unterlagen und sprechen über Sie."
+            },
+            {
+              "num": "4",
+              "title": "Unterlagen",
+              "text": "Abschlüsse, Zertifikate und Berechtigungen, die für die Aufgabe zählen."
+            },
+            {
+              "num": "5",
+              "title": "Ways-of-Working-Gespräch",
+              "text": "Ein Gespräch über Ihre Arbeitsweise und was Ihnen wichtig ist."
+            },
+            {
+              "num": "6",
+              "title": "Fachgespräch",
+              "text": "Wo es die Aufgabe verlangt, spricht eine Fachperson mit Ihnen über konkrete Beispiele."
+            },
+            {
+              "num": "7",
+              "title": "Vorstellung",
+              "text": "Nur mit Ihrer Freigabe stellen wir Ihr Profil einem Arbeitgeber vor."
+            }
           ]
         },
         {
@@ -662,9 +1547,22 @@
             "Wir halten fest, woher wir Ihr Profil kennen und wozu Sie eingewilligt haben. Ohne Ihre Freigabe geben wir keine Kontaktdaten, keinen Lebenslauf und keine Dokumente weiter.",
             "Ein öffentliches, anonymes Kurzprofil gibt es nur, wenn Sie es ausdrücklich möchten und wir es gemeinsam geprüft haben. Sie können Ihre Einwilligung jederzeit widerrufen; das Profil wird dann entfernt."
           ],
-          "aside": { "tone": "mint", "eyebrow": "Unser Versprechen", "title": "Was wir nicht tun", "items": ["Keine Weitergabe ohne Ihre Zustimmung", "Keine Kontaktdaten in öffentlichen Profilen", "Keine Gesundheits- oder Ausweisdaten im Profil", "Kein Profil, das als geprüft gilt, ohne Prüfung"] }
+          "aside": {
+            "tone": "mint",
+            "eyebrow": "Unser Versprechen",
+            "title": "Was wir nicht tun",
+            "items": [
+              "Keine Weitergabe ohne Ihre Zustimmung",
+              "Keine Kontaktdaten in öffentlichen Profilen",
+              "Keine Gesundheits- oder Ausweisdaten im Profil",
+              "Kein Profil, das als geprüft gilt, ohne Prüfung"
+            ]
+          }
         },
-        { "type": "records", "sector": "*" },
+        {
+          "type": "records",
+          "sector": "*"
+        },
         {
           "type": "form",
           "kind": "candidate",
@@ -673,10 +1571,38 @@
           "title": "Sie möchten bei passenden Aufgaben angesprochen werden?",
           "lead": "Nennen Sie uns Ihr Fachgebiet und Ihre Region. Wir melden uns, wenn eine konkrete Aufgabe passt. Diese Anfrage ist getrennt von Arbeitgeberanfragen.",
           "fields": [
-            { "name": "field", "label": "Fachgebiet", "type": "select", "placeholder": "Bitte wählen", "options": ["Elektrotechnik / Energie", "Bau / Ingenieurwesen", "Pflege / Gesundheit", "Anderes"], "required": true },
-            { "name": "role", "label": "Ihre Rolle", "placeholder": "z. B. Inbetriebnahme-Ingenieurin, Bauleiter, Pflegefachkraft", "required": true },
-            { "name": "region", "label": "Region", "placeholder": "z. B. Rhein-Main, bundesweit" },
-            { "name": "email", "label": "E-Mail", "placeholder": "name@beispiel.de", "type": "email", "required": true, "autocomplete": "email" }
+            {
+              "name": "field",
+              "label": "Fachgebiet",
+              "type": "select",
+              "placeholder": "Bitte wählen",
+              "options": [
+                "Elektrotechnik / Energie",
+                "Bau / Ingenieurwesen",
+                "Pflege / Gesundheit",
+                "Anderes"
+              ],
+              "required": true
+            },
+            {
+              "name": "role",
+              "label": "Ihre Rolle",
+              "placeholder": "z. B. Inbetriebnahme-Ingenieurin, Bauleiter, Pflegefachkraft",
+              "required": true
+            },
+            {
+              "name": "region",
+              "label": "Region",
+              "placeholder": "z. B. Rhein-Main, bundesweit"
+            },
+            {
+              "name": "email",
+              "label": "E-Mail",
+              "placeholder": "name@beispiel.de",
+              "type": "email",
+              "required": true,
+              "autocomplete": "email"
+            }
           ],
           "submit": "Interesse melden"
         }
@@ -706,18 +1632,82 @@
           "title": "Fachkräfte anfragen",
           "lead": "Nennen Sie uns die Aufgabe, den Einsatzort, den Starttermin und die wichtigsten Anforderungen. Damit können wir über einen passenden Suchauftrag sprechen.",
           "fields": [
-            { "name": "role", "label": "Gesuchte Rolle", "placeholder": "z. B. Schutz- und Leittechnik, Bauleitung, Pflegefachkraft", "required": true },
-            { "name": "positions", "label": "Anzahl der Positionen", "type": "select", "placeholder": "Bitte wählen", "options": ["1 Position", "2–3 Positionen", "4 oder mehr"], "required": true },
-            { "name": "location", "label": "Einsatzort und Land", "placeholder": "z. B. Frankfurt, Deutschland; vor Ort / hybrid", "required": true },
-            { "name": "start", "label": "Starttermin", "placeholder": "z. B. ab März 2027" },
-            { "name": "requirements", "label": "Unverzichtbare Anforderungen", "type": "textarea", "placeholder": "Qualifikationen, Berechtigungen, Sprachen, Erfahrung" },
-            { "name": "company", "label": "Firmenname", "placeholder": "Ihr Unternehmen", "required": true, "autocomplete": "organization" },
-            { "name": "name", "label": "Ihr Name", "placeholder": "Vor- und Nachname", "required": true, "autocomplete": "name" },
-            { "name": "email", "label": "Geschäftliche E-Mail", "placeholder": "name@firma.de", "type": "email", "required": true, "autocomplete": "email" },
-            { "name": "phone", "label": "Telefon (optional)", "placeholder": "+49 …", "type": "tel", "autocomplete": "tel" }
+            {
+              "name": "role",
+              "label": "Gesuchte Rolle",
+              "placeholder": "z. B. Schutz- und Leittechnik, Bauleitung, Pflegefachkraft",
+              "required": true
+            },
+            {
+              "name": "positions",
+              "label": "Anzahl der Positionen",
+              "type": "select",
+              "placeholder": "Bitte wählen",
+              "options": [
+                "1 Position",
+                "2–3 Positionen",
+                "4 oder mehr"
+              ],
+              "required": true
+            },
+            {
+              "name": "location",
+              "label": "Einsatzort und Land",
+              "placeholder": "z. B. Frankfurt, Deutschland; vor Ort / hybrid",
+              "required": true
+            },
+            {
+              "name": "start",
+              "label": "Starttermin",
+              "placeholder": "z. B. ab März 2027"
+            },
+            {
+              "name": "requirements",
+              "label": "Unverzichtbare Anforderungen",
+              "type": "textarea",
+              "placeholder": "Qualifikationen, Berechtigungen, Sprachen, Erfahrung"
+            },
+            {
+              "name": "company",
+              "label": "Firmenname",
+              "placeholder": "Ihr Unternehmen",
+              "required": true,
+              "autocomplete": "organization"
+            },
+            {
+              "name": "name",
+              "label": "Ihr Name",
+              "placeholder": "Vor- und Nachname",
+              "required": true,
+              "autocomplete": "name"
+            },
+            {
+              "name": "email",
+              "label": "Geschäftliche E-Mail",
+              "placeholder": "name@firma.de",
+              "type": "email",
+              "required": true,
+              "autocomplete": "email"
+            },
+            {
+              "name": "phone",
+              "label": "Telefon (optional)",
+              "placeholder": "+49 …",
+              "type": "tel",
+              "autocomplete": "tel"
+            }
           ],
           "submit": "Fachkräfte anfragen",
-          "box": { "eyebrow": "Wie es weitergeht", "title": "Erst klären wir, wen Sie brauchen.", "items": ["Wir besprechen Aufgabe, Ort und Start.", "Wir legen fest, was geprüft werden muss.", "Wir vereinbaren die Suche und den nächsten Schritt."], "note": "Die Verfügbarkeit von Fachkräften wird im Einzelfall geprüft." }
+          "box": {
+            "eyebrow": "Wie es weitergeht",
+            "title": "Erst klären wir, wen Sie brauchen.",
+            "items": [
+              "Wir besprechen Aufgabe, Ort und Start.",
+              "Wir legen fest, was geprüft werden muss.",
+              "Wir vereinbaren die Suche und den nächsten Schritt."
+            ],
+            "note": "Die Verfügbarkeit von Fachkräften wird im Einzelfall geprüft."
+          }
         },
         {
           "type": "cta",
@@ -725,7 +1715,10 @@
           "eyebrow": "Sie sind selbst Fachkraft?",
           "title": "Bitte nicht über dieses Formular.",
           "text": "Für Fachkräfte gibt es einen eigenen Weg: Chosen-Programm, Ablauf und Interessenmeldung.",
-          "primary": { "label": "Zu „Für Fachkräfte“", "href": "/de/fuer-fachkraefte/" }
+          "primary": {
+            "label": "Zu „Für Fachkräfte“",
+            "href": "/de/fuer-fachkraefte/"
+          }
         }
       ]
     }

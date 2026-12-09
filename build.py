@@ -148,8 +148,8 @@ def link(l, cls="link"):
     return f'<a class="{cls}" href="{esc(href)}"{attrs}>{l["label"]}{arrow}</a>'
 
 
-def eyebrow(s):
-    return f'<p class="eyebrow">{s}</p>' if s else ""
+def eyebrow(s, cls=""):
+    return f'<p class="eyebrow{" " + cls if cls else ""}">{s}</p>' if s else ""
 
 
 def title_html(t, level=2, cls=""):
@@ -169,106 +169,128 @@ def img(i, cls="", eager=False):
     return f'<img class="{cls}" src="{esc(i["src"])}" alt="{esc(i.get("alt", ""))}"{w}{loading} decoding="async">'
 
 
+def frame(i, cls="", caption=None, chip=None, eager=False):
+    """The R4 media card: picture, caption strip with an indigo rule and a small label."""
+    if not i:
+        return ""
+    cap = caption if caption is not None else i.get("caption", "")
+    chip_html = f'<br><span class="chip">{chip}</span>' if chip else ""
+    figcap = f"<figcaption>{cap}{chip_html}</figcaption>" if cap or chip else ""
+    return f'<figure class="frame">{img(i, cls, eager)}{figcap}</figure>'
+
+
 def sec(inner, tone="white", sid=None, extra=""):
     idattr = f' id="{sid}"' if sid else ""
     return f'<section class="sec sec--{tone} {extra}"{idattr}><div class="wrap">{inner}</div></section>'
 
 
+def head(s, level=2):
+    """Centred R4 section head: short indigo rule, title, lead."""
+    if not s.get("title"):
+        return ""
+    lead = f'<p class="lead">{s["lead"]}</p>' if s.get("lead") else ""
+    return f'<header class="sec-head">{eyebrow(s.get("eyebrow"))}{title_html(s.get("title"), level)}{lead}</header>'
+
+
+def note(s):
+    return f'<p class="note">{s["note"]}</p>' if s.get("note") else ""
+
+
+ICONS = [  # simple line icons in the R4 manner (white on the brand square)
+    '<path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/>',
+    '<path d="M3 21h18M5 21V7l7-4 7 4v14M9 21v-6h6v6"/>',
+    '<path d="M19 14c1.5-1.5 3-3.2 3-5.5A5.5 5.5 0 0 0 16.5 3c-1.8 0-3 .5-4.5 2-1.5-1.5-2.7-2-4.5-2A5.5 5.5 0 0 0 2 8.5c0 2.3 1.5 4 3 5.5l7 7z"/>',
+    '<circle cx="12" cy="12" r="9"/><path d="m9 12 2 2 4-4"/>',
+]
+
+
+def icon(n):
+    return (f'<span class="icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" '
+            f'stroke-width="2" stroke-linecap="round" stroke-linejoin="round">{ICONS[n % len(ICONS)]}</svg></span>')
+
+
 def r_hero(s, ctx):
     lines = s["title"] if isinstance(s["title"], list) else [s["title"]]
-    h1 = "<h1>" + "<br>".join(lines) + "</h1>"
+    h1 = '<h1 class="hero__title">' + "<br>".join(lines) + "</h1>"
     pic = ""
     if s.get("image"):
-        pic = f'''<figure class="hero__media">
-  <img class="hero__splash" src="/static/img/aqua-splash.svg" alt="" aria-hidden="true">
-  {img(s["image"], "hero__img", eager=True)}
-  <figcaption>{s["image"].get("caption", "")}</figcaption>
-</figure>'''
+        pic = frame(s["image"], "hero__img", chip=s.get("image_label", ctx["ui"].get("photo_label")), eager=True)
     elif s.get("panel"):
         items = "".join(f"<li>{x}</li>" for x in s["panel"]["items"])
-        pic = f'''<aside class="hero__panel">
-  <img class="hero__splash" src="/static/img/aqua-splash.svg" alt="" aria-hidden="true">
-  <p class="eyebrow">{s["panel"]["eyebrow"]}</p><ul class="ticks">{items}</ul>
-  <p class="small">{s["panel"].get("note", "")}</p>
-</aside>'''
+        pic = f'''<aside class="hero__panel">{eyebrow(s["panel"]["eyebrow"])}<ul class="ticks">{items}</ul>
+  <p class="small">{s["panel"].get("note", "")}</p></aside>'''
     ctas = link(s.get("primary"), "btn btn--primary") + link(s.get("secondary"), "btn btn--soft")
-    inner = f'''<div class="hero {'hero--text' if not pic else ''}">
+    inner = f'''{h1}{eyebrow(s.get("eyebrow"), "hero__eyebrow")}
+<div class="hero {'hero--text' if not pic else ''}">
   <div class="hero__copy">
-    {eyebrow(s.get("eyebrow"))}{h1}
-    <p class="lead">{s.get("lead", "")}</p>
     {f'<p class="strong">{s["note"]}</p>' if s.get("note") else ""}
+    <p class="lead">{s.get("lead", "")}</p>
     <div class="ctas">{ctas}</div>
     {f'<p class="small">{s["foot"]}</p>' if s.get("foot") else ""}
   </div>{pic}
 </div>'''
-    return sec(inner, s.get("tone", "mist"), extra="sec--hero")
+    return sec(inner, "mist", s.get("id"), extra="sec--hero")
 
 
 def r_cards(s, ctx):
     cards = []
-    for c in s["cards"]:
+    for n, c in enumerate(s["cards"]):
         roles = ""
         if c.get("roles"):
-            roles = f'<p class="card__label">{c.get("roles_label", "")}</p><p>{c["roles"]}</p>'
-        cards.append(f'''<article class="card card--{c.get("tone", s.get("card_tone", "cream"))}">
-  {eyebrow(c.get("eyebrow"))}{title_html(c["title"], 3)}
+            roles = f'<p class="card__label">{c.get("roles_label", "")}</p><p class="muted">{c["roles"]}</p>'
+        cards.append(f'''<article class="card">
+  {icon(c.get("icon", n))}{eyebrow(c.get("eyebrow"))}{title_html(c["title"], 3)}
   <p class="muted">{c.get("text", "")}</p>{roles}
   {link(c.get("link"))}
 </article>''')
     cols = s.get("cols", len(cards))
-    inner = f'''{eyebrow(s.get("eyebrow"))}{title_html(s.get("title"))}
-{f'<p class="lead lead--wide">{s["lead"]}</p>' if s.get("lead") else ""}
-<div class="grid grid--{cols}">{"".join(cards)}</div>
-{f'<p class="note">{s["note"]}</p>' if s.get("note") else ""}'''
+    inner = f'''{head(s)}<div class="grid grid--{cols}">{"".join(cards)}</div>{note(s)}'''
     return sec(inner, s.get("tone", "white"), s.get("id"))
 
 
 def r_options(s, ctx):
     cards = []
     for c in s["cards"]:
-        cards.append(f'''<article class="option option--{c["tone"]}">
-  <p class="eyebrow">{c["tag"]}</p>
+        result = f'<p class="option__result"><span class="check" aria-hidden="true"></span>{c["result"]}</p>' if c.get("result") else ""
+        cards.append(f'''<article class="option">
   {img(c.get("image"), "option__img")}
-  {title_html(c["title"], 3)}
-  <p class="muted">{c["text"]}</p>
-  <p class="option__result">{c.get("result", "")}</p>
-  {link(c.get("link"))}
+  <div class="option__body">
+    {eyebrow(c["tag"])}{title_html(c["title"], 3)}
+    <p class="muted">{c["text"]}</p>{result}
+    {link(c.get("link"))}
+  </div>
 </article>''')
-    inner = f'''{eyebrow(s.get("eyebrow"))}{title_html(s.get("title"))}
-{f'<p class="lead lead--wide">{s["lead"]}</p>' if s.get("lead") else ""}
-<div class="grid grid--2">{"".join(cards)}</div>
-{f'<p class="note">{s["note"]}</p>' if s.get("note") else ""}'''
+    inner = f'''{head(s)}<div class="grid grid--2">{"".join(cards)}</div>{note(s)}'''
     return sec(inner, s.get("tone", "mist"), s.get("id"))
 
 
 def r_steps(s, ctx):
     items = []
     for i, it in enumerate(s["items"], 1):
+        label = it.get("num", f"{i:02d}")
+        tag = label.split("/", 1)[1].strip() if "/" in label else ""
         items.append(f'''<li class="step">
-  <p class="eyebrow">{it.get("num", f"{i:02d}")}</p>
-  <h3>{it["title"]}</h3>
+  <span class="step__n" aria-hidden="true">{i:02d}</span>
+  {eyebrow(tag)}<h3>{it["title"]}</h3>
   <p class="muted">{it["text"]}</p>
   {f'<p class="step__result">{it["result"]}</p>' if it.get("result") else ""}
 </li>''')
     cols = s.get("cols", min(len(items), 4))
-    inner = f'''{eyebrow(s.get("eyebrow"))}{title_html(s.get("title"))}
-{f'<p class="lead lead--wide">{s["lead"]}</p>' if s.get("lead") else ""}
-<ol class="grid grid--{cols} steps">{"".join(items)}</ol>
-{f'<p class="note">{s["note"]}</p>' if s.get("note") else ""}
-{f'<div class="ctas">{link(s.get("cta"), "btn btn--primary")}</div>' if s.get("cta") else ""}'''
+    inner = f'''{head(s)}<ol class="grid grid--{cols} steps{' steps--rail' if len(items) <= cols else ''}">{"".join(items)}</ol>{note(s)}
+{f'<div class="ctas" style="justify-content:center">{link(s.get("cta"), "btn btn--primary")}</div>' if s.get("cta") else ""}'''
     return sec(inner, s.get("tone", "white"), s.get("id"))
 
 
 def r_split(s, ctx):
     box = s.get("box", {})
-    items = "".join(f'<li><span class="num">{i:02d}</span>{x}</li>' for i, x in enumerate(box.get("items", []), 1))
+    items = "".join(f"<li>{x}</li>" for x in box.get("items", []))
     inner = f'''<div class="split">
   <div>{eyebrow(s.get("eyebrow"))}{title_html(s.get("title"))}
     {"".join(f'<p class="lead">{p}</p>' for p in s.get("paragraphs", []))}
-    {f'<p class="accent small">{s["note"]}</p>' if s.get("note") else ""}
-    {f'<div class="ctas">{link(s.get("cta"), "btn btn--primary")}</div>' if s.get("cta") else ""}
+    {f'<p class="small">{s["note"]}</p>' if s.get("note") else ""}
+    {f'<div class="ctas">{link(s.get("cta"), "btn btn--dark")}</div>' if s.get("cta") else ""}
   </div>
-  <aside class="box box--cream">{eyebrow(box.get("eyebrow"))}<ol class="numlist">{items}</ol>
+  <aside class="box box--mint">{title_html(box.get("eyebrow"), 3)}<ul class="ticks">{items}</ul>
     {f'<p class="small">{box["note"]}</p>' if box.get("note") else ""}</aside>
 </div>'''
     if s.get("band"):
@@ -280,44 +302,108 @@ def r_split(s, ctx):
 def r_chosen(s, ctx):
     items = "".join(f'<li><h3>{it["title"]}</h3><p class="muted">{it["text"]}</p></li>' for it in s["items"])
     card = s["card"]
-    inner = f'''{eyebrow(s.get("eyebrow"))}{title_html(s.get("title"))}
-<p class="lead lead--wide">{s.get("lead", "")}</p>
+    inner = f'''{head(s)}
 <div class="chosen">
-  <figure class="chosen__media">
-    <img class="chosen__splash" src="/static/img/aqua-splash.svg" alt="" aria-hidden="true">
-    {img(s["image"], "chosen__img")}
+  <ol class="chosen__steps">{items}</ol>
+  <div class="chosen__media">
+    {frame(s["image"], "chosen__img", caption=s.get("caption", ""))}
     <div class="profile-card" aria-label="{esc(card["aria"])}">
-      <img class="wow" src="/static/img/wow-drop.png" alt="" aria-hidden="true" width="96" height="96">
+      <img class="wow" src="/static/img/wow-drop.png" alt="" aria-hidden="true" width="64" height="64">
       <p class="profile-card__title">{card["title"]}</p>
       <p class="profile-card__status">{card["status"]}</p>
     </div>
-    <figcaption>{s.get("caption", "")}</figcaption>
-  </figure>
-  <ol class="chosen__steps">{items}</ol>
+  </div>
 </div>
-<p class="note">{s.get("note", "")}</p>
-{link(s.get("link"))}'''
-    return sec(inner, s.get("tone", "cream"), s.get("id"))
+{note(s)}
+{f'<div class="ctas">{link(s.get("link"), "btn btn--dark")}</div>' if s.get("link") else ""}'''
+    return sec(inner, s.get("tone", "white"), s.get("id"))
+
+
+def case_link(c):
+    l = dict(c["link"])
+    l["href"] = with_utm(l["href"], c["campaign"])
+    l.update({"external": True, "event": "case_demo_open", "event_label": c["campaign"]})
+    return l
 
 
 def r_cases(s, ctx):
-    cards = []
-    for c in s["cards"]:
-        l = dict(c["link"])
-        l["href"] = with_utm(l["href"], c["campaign"])
-        l.update({"external": True, "event": "case_demo_open", "event_label": c["campaign"]})
-        cards.append(f'''<article class="card card--lavender case">
-  <p class="eyebrow">{c["tag"]}</p>{img(c.get("image"), "case__img")}
-  <h3>{c["title"]}</h3><p class="muted">{c["text"]}</p>{link(l)}
-</article>''')
+    """Use cases live on hi-gherd.com: shown here, opened there (new tab, UTM)."""
+    ui = ctx["ui"]
     foot = ""
     if s.get("footer"):
         f = s["footer"]
         foot = f'<div class="cases__foot"><p class="strong">{f["label"]}</p>{link(f["link"])}<p class="small">{f.get("note", "")}</p></div>'
-    inner = f'''{eyebrow(s.get("eyebrow"))}{title_html(s.get("title"))}
-<p class="lead lead--wide">{s.get("lead", "")}</p>
-<div class="grid grid--{len(cards)}">{"".join(cards)}</div>{foot}'''
+    cards = s["cards"]
+    if s.get("layout") != "gallery":
+        items = "".join(f'''<article class="card case">{img(c.get("image"), "case__img")}<div class="case__body">
+  {eyebrow(c["tag"])}<h3>{c["title"]}</h3><p class="muted">{c["text"]}</p><span class="chip">{ui["case_label"]}</span>{link(case_link(c))}</div>
+</article>''' for c in cards)
+        return sec(f'{head(s)}<div class="grid grid--{len(cards)}">{items}</div>{foot}', s.get("tone", "white"), s.get("id"))
+    n = len(cards)
+    gid = s.get("id", "cases")
+    tabs = "".join(f'<li role="presentation"><button class="gallery__tab" type="button" role="tab" id="{gid}-tab-{i}" '
+                   f'aria-controls="{gid}-panel-{i}" aria-selected="{"true" if i == 0 else "false"}"><span>{i + 1:02d}</span>{c.get("short", c["tag"])}</button></li>'
+                   for i, c in enumerate(cards))
+    panels = "".join(f'''<article class="gallery__panel" id="{gid}-panel-{i}" role="tabpanel" aria-labelledby="{gid}-tab-{i}">
+  {img(c.get("image"), "gallery__img")}
+  <div class="gallery__body">
+    <p class="eyebrow">{ui["step_of"].format(i=i + 1, n=n)} · {c["tag"]}</p>
+    <h3>{c["title"]}</h3><p class="muted">{c["text"]}</p>
+    <p><span class="chip">{ui["case_label"]}</span></p>
+    {link(case_link(c))}
+    <div class="gallery__nav"><button type="button" data-prev>← {ui["back"]}</button><button type="button" data-next>{ui["next"]} →</button></div>
+  </div>
+</article>''' for i, c in enumerate(cards))
+    inner = f'''<header class="sec-head sec-head--left">{eyebrow(s.get("eyebrow"))}{title_html(s.get("title"))}{f'<p class="lead">{s["lead"]}</p>' if s.get("lead") else ""}</header>
+<div class="gallery" data-gallery>
+  <ol class="gallery__rail" role="tablist" style="--n:{n}">{tabs}</ol>
+  {panels}
+</div>{foot}'''
+    return sec(inner, s.get("tone", "white"), gid)
+
+
+def r_paths(s, ctx):
+    """Which kind of client are you? People fast (here) or digitalisation (Higherd)."""
+    def side(p, cls):
+        items = "".join(f"<li>{x}</li>" for x in p.get("items", []))
+        btn = "btn btn--primary" if cls == "here" else "btn btn--soft"
+        return f'''<div class="path path--{cls}">{eyebrow(p.get("eyebrow"))}{title_html(p["title"], 3)}
+  <p class="muted">{p["text"]}</p><ul class="ticks">{items}</ul>
+  <div class="ctas">{link(p.get("link"), btn)}</div></div>'''
+    inner = f'''{head(s)}<div class="paths">{side(s["here"], "here")}{side(s["there"], "there")}</div>{note(s)}'''
     return sec(inner, s.get("tone", "white"), s.get("id"))
+
+
+def r_ai(s, ctx):
+    """The Higherd AI advert from the hi-gherd.com home page, pointed at the use case that shows it."""
+    l = dict(s["link"])
+    l["href"] = with_utm(l["href"], s.get("campaign", "higherd-ai"))
+    l.update({"external": True, "event": "case_demo_open", "event_label": s.get("campaign", "higherd-ai")})
+    p = s["phone"]
+    chat = "".join(f'<div class="bubble bubble--{m["from"]}">{f"<b>{m["who"]}</b>" if m.get("who") else ""}{m["text"]}</div>' for m in p["messages"])
+    acts = "".join(f'<div class="phone__act">{a}</div>' for a in p.get("actions", []))
+    inner = f'''<div class="ai">
+  <div>
+    <span class="ai__badge">{s["badge"]}</span>
+    <h2 class="ai__title">{s["title"]}<span>{s["title2"]}</span></h2>
+    <p class="lead">{s["text"]}</p>
+    <div class="ctas">{link(l, "btn btn--primary")}</div>
+    {f'<p class="small">{s["note"]}</p>' if s.get("note") else ""}
+  </div>
+  <figure class="phone-wrap" style="margin:0">
+    <div class="phone" aria-hidden="true"><div class="phone__screen">
+      <div class="phone__top"><small>{p["kicker"]}</small><b>Higherd AI</b></div>
+      <div class="phone__body">
+        <div class="phone__who"><i></i><div><b>{p["name"]}</b><span>{p["role"]}</span></div></div>
+        <p class="phone__h">{p["heading"]}</p>
+        {chat}{acts}
+        <div class="phone__cta">{p["cta"]}</div>
+      </div>
+    </div></div>
+    <figcaption class="phone__cap">{p["caption"]}</figcaption>
+  </figure>
+</div>'''
+    return sec(inner, "ai", s.get("id"), extra="sec--ai")
 
 
 def r_form(s, ctx):
@@ -343,11 +429,11 @@ def r_form(s, ctx):
     boxhtml = ""
     if box:
         items = "".join(f"<li>{x}</li>" for x in box["items"])
-        boxhtml = f'<aside class="box box--lavender">{eyebrow(box["eyebrow"])}{title_html(box["title"], 3)}<ol class="plainlist">{items}</ol><p class="small">{box.get("note", "")}</p></aside>'
+        boxhtml = f'<aside class="box box--mint">{eyebrow(box["eyebrow"])}{title_html(box["title"], 3)}<ul class="ticks">{items}</ul><p class="small">{box.get("note", "")}</p></aside>'
     endpoint = f' action="{esc(form_cfg["endpoint"])}" method="post"' if enabled else ""
-    inner = f'''{eyebrow(s.get("eyebrow"))}{title_html(s.get("title"), s.get("level", 2))}
-<p class="lead lead--wide">{s.get("lead", "")}</p>
-<div class="split split--form">
+    inner = f'''<div class="split split--form">
+  <div>{eyebrow(s.get("eyebrow"))}{title_html(s.get("title"), s.get("level", 2))}
+    <p class="lead">{s.get("lead", "")}</p>{boxhtml}</div>
   <form class="form" data-form="{kind}" data-event="{form_cfg["event"]}"{endpoint} novalidate>
     <fieldset{disabled}>
       <legend class="sr-only">{s.get("legend", s.get("title", ""))}</legend>
@@ -357,17 +443,14 @@ def r_form(s, ctx):
       <button class="btn btn--primary" type="submit">{s["submit"]}</button>
     </fieldset>
     <p class="form__status" role="status" aria-live="polite">{status}</p>
-  </form>{boxhtml}
+  </form>
 </div>'''
     return sec(inner, s.get("tone", "mist"), s.get("id", "anfrage" if ctx["locale"] == "de" else "request"))
 
 
 def r_checklist(s, ctx):
     items = "".join(f'<li class="check"><h3>{it["title"]}</h3><p class="muted">{it["text"]}</p></li>' for it in s["items"])
-    inner = f'''{eyebrow(s.get("eyebrow"))}{title_html(s.get("title"))}
-{f'<p class="lead lead--wide">{s["lead"]}</p>' if s.get("lead") else ""}
-<ul class="grid grid--{s.get("cols", 3)} checks">{items}</ul>
-{f'<p class="note">{s["note"]}</p>' if s.get("note") else ""}'''
+    inner = f'''{head(s)}<ul class="grid grid--{s.get("cols", 3)} checks">{items}</ul>{note(s)}'''
     return sec(inner, s.get("tone", "white"), s.get("id"))
 
 
@@ -377,7 +460,7 @@ def r_text(s, ctx):
     if s.get("aside"):
         a = s["aside"]
         items = "".join(f"<li>{x}</li>" for x in a.get("items", []))
-        aside = f'<aside class="box box--{a.get("tone", "mint")}">{eyebrow(a.get("eyebrow"))}{title_html(a.get("title"), 3)}<ul class="ticks">{items}</ul>{f"<p class=small>{a.get("note")}</p>" if a.get("note") else ""}</aside>'
+        aside = f'<aside class="box box--mint">{eyebrow(a.get("eyebrow"))}{title_html(a.get("title"), 3)}<ul class="ticks">{items}</ul>{f"<p class=small>{a.get("note")}</p>" if a.get("note") else ""}</aside>'
     inner = f'''<div class="split">
   <div class="prose">{eyebrow(s.get("eyebrow"))}{title_html(s.get("title"))}{paras}</div>{aside}
 </div>'''
@@ -386,22 +469,22 @@ def r_text(s, ctx):
 
 def r_figure(s, ctx):
     items = "".join(f'<li><h3><span class="num">{i}</span> {it["title"]}</h3><p class="muted">{it["text"]}</p></li>' for i, it in enumerate(s["items"], 1))
-    inner = f'''{eyebrow(s.get("eyebrow"))}{title_html(s.get("title"), s.get("level", 2))}
-<p class="lead lead--wide">{s.get("lead", "")}</p>
+    inner = f'''{head(s, s.get("level", 2))}
 <div class="split split--figure">
-  <figure class="screen">{img(s["image"], "screen__img", eager=s.get("level") == 1)}<figcaption>{s["image"].get("caption", "")}</figcaption></figure>
+  {frame(s["image"], "screen__img", eager=s.get("level") == 1)}
   <ol class="qlist">{items}</ol>
-</div>
-<p class="note">{s.get("note", "")}</p>'''
+</div>{note(s)}'''
     return sec(inner, s.get("tone", "mist"), s.get("id"))
 
 
 def r_cta(s, ctx):
     links = "".join(f"<p>{link(l)}</p>" for l in s.get("links", []))
-    inner = f'''{eyebrow(s.get("eyebrow"))}{title_html(s.get("title"))}
-<p class="lead lead--wide">{s.get("text", "")}</p>
-<div class="ctas">{link(s.get("primary"), "btn btn--primary")}{link(s.get("secondary"))}</div>{links}'''
-    return sec(inner, s.get("tone", "lavender"), s.get("id"))
+    inner = f'''<div class="cta">
+  <div>{eyebrow(s.get("eyebrow"))}{title_html(s.get("title"))}<p class="lead">{s.get("text", "")}</p>
+    {f'<div class="cta__links">{links}</div>' if links else ""}</div>
+  <div class="ctas">{link(s.get("primary"), "btn btn--primary")}{link(s.get("secondary"), "btn btn--soft")}</div>
+</div>'''
+    return sec(inner, "cta", s.get("id"), extra="sec--cta")
 
 
 def r_records(s, ctx):
@@ -425,7 +508,7 @@ def r_records(s, ctx):
 RENDERERS = {"hero": r_hero, "cards": r_cards, "options": r_options, "steps": r_steps,
              "split": r_split, "chosen": r_chosen, "cases": r_cases, "form": r_form,
              "checklist": r_checklist, "text": r_text, "figure": r_figure, "cta": r_cta,
-             "records": r_records}
+             "records": r_records, "paths": r_paths, "ai": r_ai}
 
 
 def job_card(j, ctx):
@@ -575,18 +658,29 @@ def layout(ctx, page, body, alternates, jsonld=None):
 {body}
 </main>
 <footer class="footer">
+  <div class="footer__bg" aria-hidden="true"><i></i><i></i><i></i></div>
+  <div class="footer__band"><div class="wrap">
+    <div><p class="footer__kicker">{ui["footer_kicker"]}</p><h2>{ui["footer_band_title"]}</h2><p>{ui["footer_band_text"]}</p></div>
+    <ul class="footer__chips">{"".join(f"<li><b>{a}</b><span>{b}</span></li>" for a, b in ui["footer_chips"])}</ul>
+  </div></div>
   <div class="wrap footer__grid">
-    <div><p class="footer__brand">JOB EXPORT</p><p>{ui["footer_claim"]}</p></div>
-    <div><p class="footer__h">{ui["footer_recruiting"]}</p>
-      <ul><li><a href="{pages["specialists"]["path"]}">{pages["specialists"]["nav"]}</a></li>
-      <li><a href="{pages["sector-electrical"]["path"]}">{pages["sector-electrical"]["nav"]}</a></li>
-      <li><a href="{pages["sector-construction"]["path"]}">{pages["sector-construction"]["nav"]}</a></li>
-      <li><a href="{pages["sector-nursing"]["path"]}">{pages["sector-nursing"]["nav"]}</a></li>
-      <li><a href="{pages["professionals"]["path"]}">{pages["professionals"]["nav"]}</a></li></ul></div>
-    <div><p class="footer__h">{ui["footer_optional"]}</p>
-      <ul><li><a href="{with_utm(links["technology"], "footer")}" target="_blank" rel="noopener">{ui["footer_tech"]}</a></li>
-      <li><a href="{with_utm(links["dach_projects"], "footer")}" target="_blank" rel="noopener">{ui["footer_dach"]}</a></li></ul>
-      <p class="small">{ui["footer_legal"]}</p></div>
+    <div><p class="footer__brand"><span class="logo__mark" aria-hidden="true"><i></i><i></i></span>JOB EXPORT</p><p class="footer__claim">{ui["footer_claim"]}</p></div>
+    <div class="footer__cols">
+      <div><p class="footer__h">{ui["footer_recruiting"]}</p>
+        <ul><li><a href="{pages["specialists"]["path"]}">{pages["specialists"]["nav"]}</a></li>
+        <li><a href="{pages["sector-electrical"]["path"]}">{pages["sector-electrical"]["nav"]}</a></li>
+        <li><a href="{pages["sector-construction"]["path"]}">{pages["sector-construction"]["nav"]}</a></li>
+        <li><a href="{pages["sector-nursing"]["path"]}">{pages["sector-nursing"]["nav"]}</a></li></ul></div>
+      <div><p class="footer__h">{ui["footer_process"]}</p>
+        <ul><li><a href="{pages["how"]["path"]}">{pages["how"]["nav"]}</a></li>
+        <li><a href="{pages["matching"]["path"]}">{pages["matching"]["nav"]}</a></li>
+        <li><a href="{pages["professionals"]["path"]}">{pages["professionals"]["nav"]}</a></li>
+        <li><a href="{pages["contact"]["path"]}">{pages["contact"]["nav"]}</a></li></ul></div>
+      <div><p class="footer__h">{ui["footer_optional"]}</p>
+        <ul><li><a href="{with_utm(links["technology"], "footer")}" target="_blank" rel="noopener">{ui["footer_tech"]}</a></li>
+        <li><a href="{with_utm(links["dach_projects"], "footer")}" target="_blank" rel="noopener">{ui["footer_dach"]}</a></li></ul>
+        <p class="small">{ui["footer_legal"]}</p></div>
+    </div>
   </div>
   <div class="wrap footer__base"><p>{ui["footer_base"]}</p></div>
 </footer>

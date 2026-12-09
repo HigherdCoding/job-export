@@ -72,3 +72,39 @@
     });
   });
 })();
+
+/* Use-case gallery (R4 step-through): one example at a time with rail, Back and Next.
+   Without JavaScript every example stays visible, one below the other. */
+(function () {
+  "use strict";
+  Array.prototype.forEach.call(document.querySelectorAll("[data-gallery]"), function (g) {
+    var tabs = g.querySelectorAll(".gallery__tab"), panels = g.querySelectorAll(".gallery__panel");
+    if (!tabs.length) return;
+    function show(i, focus) {
+      Array.prototype.forEach.call(tabs, function (t, k) {
+        t.setAttribute("aria-selected", k === i ? "true" : "false");
+        t.tabIndex = k === i ? 0 : -1;
+        panels[k].hidden = k !== i;
+      });
+      var p = panels[i];
+      var prev = p.querySelector("[data-prev]"), next = p.querySelector("[data-next]");
+      if (prev) prev.disabled = i === 0;
+      if (next) next.disabled = i === panels.length - 1;
+      if (focus) tabs[i].focus();
+    }
+    Array.prototype.forEach.call(tabs, function (t, k) {
+      t.addEventListener("click", function () { show(k); });
+      t.addEventListener("keydown", function (e) {
+        if (e.key === "ArrowRight") { e.preventDefault(); show(Math.min(k + 1, tabs.length - 1), true); }
+        if (e.key === "ArrowLeft") { e.preventDefault(); show(Math.max(k - 1, 0), true); }
+      });
+    });
+    Array.prototype.forEach.call(panels, function (p, k) {
+      var prev = p.querySelector("[data-prev]"), next = p.querySelector("[data-next]");
+      if (prev) prev.addEventListener("click", function () { show(Math.max(k - 1, 0)); });
+      if (next) next.addEventListener("click", function () { show(Math.min(k + 1, panels.length - 1)); });
+    });
+    g.classList.add("is-live");
+    show(0);
+  });
+})();
