@@ -1,0 +1,15 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Talent specialization hub (data/talent_hubs.json)",
+  "description": "Aggregate skill hub. Built only when approved AND at least site.json seo.min_profiles_per_talent_hub public previews exist in the skill area.",
+  "type": "object",
+  "required": ["skill_area", "locale", "approved", "path", "h1", "title", "description", "lead"],
+  "properties": {
+    "skill_area": { "type": "string" }, "locale": { "type": "string" }, "approved": { "type": "boolean" },
+    "path": { "type": "string", "pattern": "^/(de/talente|en/talent)/[a-z0-9-]+/$" },
+    "h1": { "type": "string" }, "title": { "type": "string" }, "description": { "type": "string" }, "lead": { "type": "string" },
+    "paragraphs": { "type": "array", "items": { "type": "string" } },
+    "alternates": { "type": "object", "description": "locale -> path of the translated hub" },
+    "last_modified": { "type": "string", "format": "date" }
+  }
+}

@@ -1,0 +1,43 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://www.job-export.com/schemas/job.schema.json",
+  "title": "Job Export job record",
+  "description": "One real vacancy in one locale. A translation is a second record with the same job_id and another locale. build.py only generates a page when status is published or closed AND employer_authorization is complete; JobPosting markup only while live.",
+  "type": "object",
+  "required": ["job_id", "status", "locale", "title", "description_html", "sector", "employment_type", "location", "hiring_organization", "employer_authorization", "date_posted", "apply", "last_updated", "source_provenance", "owner"],
+  "properties": {
+    "job_id": { "type": "string", "pattern": "^[A-Za-z0-9-]{2,40}$", "description": "Stable id; part of the URL slug. Never reuse." },
+    "status": { "enum": ["draft", "in_review", "published", "closed", "archived"], "description": "draft/in_review/archived: no page. published: live page. closed: archived page (noindex, no markup) or 404, per site.json seo.expired_job_policy." },
+    "locale": { "enum": ["de", "en", "en-us"] },
+    "slug": { "type": "string", "description": "Human-edited slug base, e.g. ingenieur-schutztechnik-frankfurt. job_id is appended." },
+    "title": { "type": "string", "description": "Real job title as approved by the employer." },
+    "summary": { "type": "string", "maxLength": 300 },
+    "description_html": { "type": "string", "description": "Full visible description. Must match what JobPosting says." },
+    "duties": { "type": "array", "items": { "type": "string" } },
+    "skills": { "type": "array", "items": { "type": "string" } },
+    "credentials": { "type": "array", "items": { "type": "string" }, "description": "Required qualifications / licences." },
+    "sector": { "enum": ["electrical", "construction", "nursing"], "description": "Which profession page lists this job." },
+    "specialism": { "type": "string", "description": "Skill area slug, links to a talent hub when one exists." },
+    "employment_type": { "enum": ["FULL_TIME", "PART_TIME", "CONTRACTOR", "TEMPORARY", "INTERN", "PER_DIEM", "OTHER"] },
+    "work_model": { "enum": ["onsite", "hybrid", "remote"], "default": "onsite" },
+    "location": {
+      "type": "object", "required": ["country"],
+      "properties": { "street": { "type": "string" }, "postal_code": { "type": "string" }, "city": { "type": "string" }, "region": { "type": "string" }, "country": { "type": "string", "description": "ISO 3166-1 alpha-2" }, "country_name": { "type": "string" } }
+    },
+    "hiring_organization": {
+      "type": "object", "required": ["name"],
+      "properties": { "name": { "type": "string" }, "same_as": { "type": "string", "format": "uri" }, "logo": { "type": "string", "format": "uri" }, "confidential": { "type": "boolean", "description": "If true, show 'Job Export on behalf of a client' and agree this with legal before publishing." } }
+    },
+    "employer_authorization": {
+      "type": "object", "required": ["authorized", "authorized_by", "authorized_at"],
+      "properties": { "authorized": { "const": true }, "authorized_by": { "type": "string" }, "authorized_at": { "type": "string", "format": "date" }, "evidence_ref": { "type": "string", "description": "CRM / email reference of the written approval." } }
+    },
+    "date_posted": { "type": "string", "format": "date" },
+    "valid_through": { "type": "string", "format": "date", "description": "After this date the build treats the job as closed." },
+    "salary": { "type": "object", "properties": { "currency": { "type": "string" }, "min": { "type": "number" }, "max": { "type": "number" }, "unit": { "enum": ["HOUR", "DAY", "WEEK", "MONTH", "YEAR"] } } },
+    "apply": { "type": "object", "properties": { "url": { "type": "string", "format": "uri" }, "email": { "type": "string", "format": "email" }, "direct_apply": { "type": "boolean" } }, "description": "A working application destination. Required for a live page." },
+    "last_updated": { "type": "string", "format": "date" },
+    "source_provenance": { "type": "string", "description": "Where the brief came from (CRM id, mandate id)." },
+    "owner": { "type": "string", "description": "Person who approved publication." }
+  }
+}

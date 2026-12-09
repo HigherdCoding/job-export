@@ -1,0 +1,74 @@
+/* Job Export – navigation, funnel events, forms.
+   Events go to window.dataLayer only. No analytics script is loaded here:
+   tag manager / analytics are added after consent and approval. */
+(function () {
+  "use strict";
+  var dl = (window.dataLayer = window.dataLayer || []);
+  function track(event, label) {
+    dl.push({ event: event, label: label || undefined, page: location.pathname, lang: document.documentElement.lang });
+  }
+
+  // mobile menu
+  var btn = document.querySelector(".menu-btn");
+  var nav = document.getElementById("site-nav");
+  if (btn && nav) {
+    btn.addEventListener("click", function () {
+      var open = nav.classList.toggle("is-open");
+      btn.setAttribute("aria-expanded", open ? "true" : "false");
+    });
+    document.addEventListener("keydown", function (e) {
+      if (e.key === "Escape" && nav.classList.contains("is-open")) {
+        nav.classList.remove("is-open");
+        btn.setAttribute("aria-expanded", "false");
+        btn.focus();
+      }
+    });
+  }
+
+  // click events (case_demo_open, apply_click, talent_preview_view, introduction_request)
+  document.addEventListener("click", function (e) {
+    var a = e.target.closest("[data-track]");
+    if (a) track(a.getAttribute("data-track"), a.getAttribute("data-track-label"));
+  });
+
+  // view events (job_detail_view, talent_preview_view)
+  document.querySelectorAll("[data-view]").forEach(function (el) {
+    track(el.getAttribute("data-view"), el.getAttribute("data-view-label"));
+  });
+
+  // carry an introduction reference into the employer form
+  var ref = new URLSearchParams(location.search).get("ref");
+
+  // forms: only post when an endpoint is configured; success only on a real 2xx
+  document.querySelectorAll("form[data-form]").forEach(function (form) {
+    var status = form.querySelector(".form__status");
+    if (ref && /^[a-z0-9-]{2,40}$/i.test(ref)) {
+      var h = document.createElement("input");
+      h.type = "hidden"; h.name = "talent_ref"; h.value = ref;
+      form.appendChild(h);
+    }
+    form.addEventListener("submit", function (e) {
+      e.preventDefault();
+      var fs = form.querySelector("fieldset");
+      if (!form.action || (fs && fs.disabled)) return;
+      if (!form.checkValidity()) { form.reportValidity(); return; }
+      fs.disabled = true;
+      status.className = "form__status";
+      status.textContent = form.getAttribute("data-sending") || "…";
+      fetch(form.action, { method: "POST", body: new FormData(form), headers: { Accept: "application/json" } })
+        .then(function (r) {
+          if (!r.ok) throw new Error(r.status);
+          status.classList.add("is-ok");
+          status.textContent = document.documentElement.lang.indexOf("de") === 0
+            ? "Danke. Ihre Anfrage ist bei uns eingegangen." : "Thank you. We have received your request.";
+          track(form.getAttribute("data-event"));
+          form.reset();
+        })
+        .catch(function () {
+          fs.disabled = false;
+          status.textContent = document.documentElement.lang.indexOf("de") === 0
+            ? "Senden hat nicht funktioniert. Bitte versuchen Sie es erneut." : "Sending failed. Please try again.";
+        });
+    });
+  });
+})();

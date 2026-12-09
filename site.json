@@ -1,0 +1,35 @@
+{
+  "brand": "Job Export",
+  "base_url": "https://www.job-export.com",
+  "staging": true,
+  "base_path": "/job-export",
+  "_base_path_note": "GitHub Pages staging serves the site under /job-export/. Set to \"\" once job-export.com points at the site.",
+  "default_locale": "de",
+  "locales": {
+    "de": { "lang": "de-DE", "hreflang": "de", "enabled": true },
+    "en": { "lang": "en", "hreflang": "en", "enabled": true },
+    "en-us": { "lang": "en-US", "hreflang": "en-US", "enabled": false, "note": "Only when US technical recruiting is operationally enabled and localized." }
+  },
+  "routes": {
+    "de": { "jobs": "/de/stellen/", "talent": "/de/talente/", "talent_profile": "/de/talente/profil/" },
+    "en": { "jobs": "/en/jobs/", "talent": "/en/talent/", "talent_profile": "/en/talent/profile/" }
+  },
+  "forms": {
+    "employer": { "endpoint": null, "event": "employer_role_request_submit" },
+    "candidate": { "endpoint": null, "event": "candidate_interest_submit" }
+  },
+  "seo": {
+    "expired_job_policy": "archive",
+    "min_profiles_per_talent_hub": 3,
+    "min_talent_summary_chars": 280
+  },
+  "higherd_links": {
+    "uc06": "https://hi-gherd.com/wi-demo-2026/",
+    "uc07": "https://hi-gherd.com/wi-demo-2026-UC07/",
+    "uc09": "https://hi-gherd.com/wi-demo-2026-UC09/",
+    "technology": "https://hi-gherd.com/site/en/",
+    "hwi_de": "https://hi-gherd.com/site/solution-category/hwi/",
+    "hwi_en": "https://hi-gherd.com/site/en/solution-category/hwi/",
+    "dach_projects": "https://www.higherd.de/"
+  }
+}

@@ -1,0 +1,728 @@
+{
+  "ui": {
+    "skip": "Skip to content",
+    "home": "Home",
+    "menu": "MENU",
+    "nav_label": "Main navigation",
+    "language": "Language",
+    "cta_employer": "Request specialists",
+    "staging_banner": "STAGING · not public · forms, jobs and candidate profiles are not live yet",
+    "footer_claim": "You know the job. We help find the person.",
+    "footer_recruiting": "Recruitment",
+    "footer_optional": "Optional Higherd services",
+    "footer_tech": "Higherd Technology → hi-gherd.com",
+    "footer_dach": "Higherd DACH Project Services → higherd.de",
+    "footer_legal": "Legal notice & privacy: publication approval required",
+    "footer_base": "STAGING · NOT LIVE · © 2026 Job Export. No live candidate database or form processing.",
+    "form_disabled": "Staging: this form is not connected yet and sends no data. It will be switched on once the mailbox/CRM and privacy notice are approved.",
+    "privacy_consent": "I have read the privacy notice and agree that Job Export may contact me about this request. (Link to the privacy notice follows after legal approval.)",
+    "not_found": "This page does not exist (any more).",
+    "open_jobs": "Open jobs",
+    "talent_previews": "Specialists / skills",
+    "view_job": "View job",
+    "view_profile": "View profile",
+    "posted": "Posted",
+    "jobs": "Jobs",
+    "jobs_h1": "Open jobs",
+    "jobs_eyebrow": "For professionals",
+    "jobs_title": "Open jobs in engineering, construction and nursing | Job Export",
+    "jobs_lead": "Current jobs approved for publication by the employer. Each job lists the tasks, the location and a real way to apply.",
+    "apply": "Apply now",
+    "job_closed": "This job has been filled or is no longer open. Applications are closed.",
+    "job_source": "The employer has approved this job for publication.",
+    "f_location": "Location",
+    "f_work_model": "Work model",
+    "f_employment": "Contract",
+    "f_employer": "Employer",
+    "f_valid": "Apply by",
+    "f_duties": "Responsibilities",
+    "f_skills": "Areas of expertise",
+    "f_credentials": "Credentials",
+    "f_tools": "Tools and software",
+    "f_region": "Region",
+    "f_languages": "Languages",
+    "f_availability": "Availability",
+    "work_model": { "onsite": "on site", "hybrid": "hybrid", "remote": "remote" },
+    "employment": { "FULL_TIME": "Full time", "PART_TIME": "Part time", "CONTRACTOR": "Contract / project", "TEMPORARY": "Fixed term" },
+    "talent": "Skills",
+    "anon_profile": "Anonymous profile preview",
+    "credentials_checked": "{n} credentials checked",
+    "last_verified": "Last checked",
+    "request_intro": "Request an introduction",
+    "talent_privacy": "Anonymous profile, published with consent. We share contact details only with the person's permission.",
+    "review_status": { "self_reported": "Self-reported", "document_checked": "Document checked", "expert_verified": "Expert assessed" }
+  },
+  "pages": [
+    {
+      "id": "home",
+      "path": "/en/",
+      "nav": "Home",
+      "seo": {
+        "title": "Job Export – Find specialists for industry, construction and healthcare",
+        "description": "Recruitment for real work: we contact relevant professionals personally and check their qualifications before recommending a profile.",
+        "primary_phrase": "find specialists germany",
+        "secondary_phrases": ["recruitment agency germany", "specialist recruitment"],
+        "robots": "index,follow",
+        "last_modified": "2026-12-08",
+        "owner": "Vitena (Marketing)"
+      },
+      "sections": [
+        {
+          "type": "hero",
+          "eyebrow": "Job Export / Recruitment",
+          "title": ["The role is open.", "The work won't wait."],
+          "lead": "From construction sites and industrial facilities to healthcare teams, we search for people who can do the actual work. Tell us who you need. We contact relevant professionals and check their qualifications before recommending a profile.",
+          "note": "No endless pile of CVs. We discuss the role and show you what a professional brings to it – and what still needs checking.",
+          "primary": { "label": "Request specialists", "href": "/en/contact/#request" },
+          "secondary": { "label": "How the search works", "href": "/en/how-placement-works/" },
+          "foot": "For employers in Germany. US technical roles by enquiry.",
+          "image": { "src": "/static/img/hero-commissioning.png", "alt": "Technician in a hard hat with a tablet checking a transformer delivery at a crane", "width": 320, "height": 169, "caption": "Photo from the Higherd project portfolio" }
+        },
+        {
+          "type": "cards",
+          "id": "sectors",
+          "eyebrow": "Who we help",
+          "title": "You have a vacancy. We know what to ask.",
+          "lead": "A contractor needs different people from a hospital. We start by talking to the person responsible for getting the work done.",
+          "cards": [
+            { "eyebrow": "Energy · Industry", "title": "Engineering & commissioning leaders", "text": "The plant is heading toward start-up and the protection engineer or electrician is missing. We discuss the actual work with technical managers, project leads and recruiting.", "roles_label": "Typical roles", "roles": "Electrical, protection & control, commissioning and quality", "link": { "label": "Electrical specialists", "href": "/en/specialists/electrical-engineering/" } },
+            { "eyebrow": "Construction · Infrastructure", "title": "Construction & project leaders", "text": "The site is moving, but supervision, BIM or PMO capacity is short. We clarify the need with project directors, contractors and HR.", "roles_label": "Typical roles", "roles": "Site supervision, BIM coordination, project controls, PMO and site management", "link": { "label": "Construction & engineering", "href": "/en/specialists/construction-engineering/" } },
+            { "eyebrow": "Healthcare · Nursing", "title": "Directors of nursing & hospital teams", "text": "The shift is scheduled, but the vacancy is still open. We check the required credentials, language and setting with nursing directors and hiring teams.", "roles_label": "Typical roles", "roles": "Qualified nursing staff; credentials, language and recognition", "link": { "label": "Nursing specialists", "href": "/en/specialists/nursing/" } }
+          ],
+          "note": "US technical recruitment by enquiry; local requirements must be reviewed before a mandate. US nursing placements are not an active offer."
+        },
+        {
+          "type": "options",
+          "eyebrow": "What do you need?",
+          "title": "Missing one person – or several?",
+          "cards": [
+            { "tone": "lavender", "tag": "01 · One role", "image": { "src": "/static/img/rail-specialist.webp", "alt": "Specialist in a high-visibility vest inspecting overhead line masts on a railway", "width": 1024, "height": 576 }, "title": "Fill one role", "text": "We search for a specialist for one specific position and check the agreed requirements. Take a protection & control specialist: tasks, must-have skills, location and start date.", "result": "You receive a shortlist with reasons and open questions.", "link": { "label": "Discuss a specialist hire", "href": "/en/contact/#request" } },
+            { "tone": "mint", "tag": "02 · Several roles", "image": { "src": "/static/img/site-team.webp", "alt": "Two engineers in orange high-visibility clothing surveying a construction site", "width": 1380, "height": 920 }, "title": "Fill several roles", "text": "Need several people? We clarify each role and search accordingly – each with its own requirements, start date and checks.", "result": "For every role you see who fits and what is still open.", "link": { "label": "Discuss several roles", "href": "/en/contact/#request" } }
+          ],
+          "note": "Looking for someone to run the whole project rather than fill roles? Higherd offers project management services in the DACH region at <a href=\"https://www.higherd.de/?utm_source=job-export&amp;utm_medium=referral&amp;utm_campaign=project-delivery\" target=\"_blank\" rel=\"noopener\">higherd.de</a>."
+        },
+        {
+          "type": "steps",
+          "eyebrow": "How we work",
+          "title": "From your vacancy to the first interview.",
+          "lead": "Tell us what needs doing. We search. Specialists check the evidence. You choose whom to meet.",
+          "items": [
+            { "num": "01 / The role", "title": "Tell us what needs doing", "text": "What are the tasks, where is the job and when must it start?", "result": "You get: a clear role brief" },
+            { "num": "02 / The search", "title": "We speak to people", "text": "We approach relevant professionals personally and check their interest.", "result": "You get: updates from the search" },
+            { "num": "03 / The checks", "title": "Experts take a closer look", "text": "Credentials, experience, working style and technical tasks, as relevant.", "result": "You get: evidence and open questions" },
+            { "num": "04 / The interview", "title": "You choose who to meet", "text": "Who fits? Who can start? The hiring decision remains yours.", "result": "You get: a shortlist and interviews" }
+          ],
+          "note": "An online profile is not a verified specialist. We tell you what we checked and what still needs to be confirmed."
+        },
+        {
+          "type": "split",
+          "eyebrow": "What you receive",
+          "title": "See why we recommend someone for the role.",
+          "paragraphs": ["Each profile is compared with your actual role. You'll see relevant experience, available evidence, gaps and whether the start date can work."],
+          "note": "We only share identifying candidate details with the necessary permission.",
+          "cta": { "label": "Share a role brief", "href": "/en/contact/#request" },
+          "box": { "eyebrow": "What you receive", "items": ["A clear description of the job", "Checks on the skills that matter", "A shortlist with open questions", "Support through the interviews"], "note": "The exact scope is agreed for each assignment." },
+          "band": { "eyebrow": "Are you a specialist?", "text": "Chosen means we find experienced specialists, contact them personally and have people from the field check their capabilities.", "link": { "label": "Explore Chosen", "href": "/en/for-professionals/" } }
+        },
+        {
+          "type": "chosen",
+          "eyebrow": "Higherd Chosen · Direct search",
+          "title": "We search directly. And check before recommending anyone.",
+          "lead": "For hard-to-fill roles, a job ad may not be enough. We research relevant professionals, approach them individually and find out whether the work actually suits them.",
+          "image": { "src": "/static/img/site-team.webp", "alt": "Project team in high-visibility clothing on a railway construction site", "width": 1380, "height": 920 },
+          "card": { "title": "Example profile · Expert A", "status": "Technical interview pending · not verified", "aria": "Illustrative example profile, not a real person" },
+          "caption": "Illustrative project scene and sample profile · no real candidate data",
+          "items": [
+            { "title": "01 · Discover", "text": "Professional networks, LinkedIn, technical associations and referrals – based on the actual role." },
+            { "title": "02 · Approach", "text": "Ask people personally about interest, location, availability and whether they want to engage." },
+            { "title": "03 · Assess", "text": "Review documents and credentials; a human Ways of Working interview; then a technical specialist assessment when relevant." },
+            { "title": "04 · Introduce", "text": "With the required permission, share a profile showing relevant evidence and unresolved questions." }
+          ],
+          "note": "A public profile or AI match score alone is not verification.",
+          "link": { "label": "Request specialists for your business", "href": "/en/contact/#request" }
+        },
+        {
+          "type": "cases",
+          "eyebrow": "Higherd in practice",
+          "title": "Three examples. The full demos are on Higherd.",
+          "lead": "These examples show how role requirements and staffing choices can be reviewed using Higherd technology. They are demos, not completed Job Export placements.",
+          "cards": [
+            { "campaign": "uc06", "tag": "UC06 · Protection & Control", "image": { "src": "/static/img/hero-commissioning.png", "alt": "Technician with a tablet at a transformer delivery", "width": 320, "height": 169 }, "title": "Two protection engineers needed. Who fits?", "text": "In the UC06 demo, the work package needs two FTE in protection engineering within eight weeks. Which qualifications have evidence and who could be available?", "link": { "label": "Open UC06 on hi-gherd.com", "href": "https://hi-gherd.com/wi-demo-2026/" } },
+            { "campaign": "uc07", "tag": "UC07 · Railway", "image": { "src": "/static/img/rail-specialist.webp", "alt": "Specialist at overhead line masts on a railway", "width": 1024, "height": 576 }, "title": "The project lead is away. Who approves?", "text": "UC07 separates Power Platform development from ongoing action-tracking support, so approvals do not depend on one person.", "link": { "label": "Open UC07 on hi-gherd.com", "href": "https://hi-gherd.com/wi-demo-2026-UC07/" } },
+            { "campaign": "uc09", "tag": "UC09 · Capacity", "image": { "src": "/static/img/gateway-gardens.webp", "alt": "Aerial view of the Gateway Gardens district with building plots", "width": 1150, "height": 647 }, "title": "Hire someone new or share the work internally?", "text": "UC09 compares a new project lead (39 h) with internal support (16 h; 23 h stay on the other project). All values are modelled.", "link": { "label": "Open UC09 on hi-gherd.com", "href": "https://hi-gherd.com/wi-demo-2026-UC09/" } }
+          ],
+          "footer": { "label": "Curious about the matching report?", "link": { "label": "View the matching report", "href": "/en/how-placement-works/matching-analytics/" }, "note": "Your vacancy request stays with Job Export." }
+        },
+        {
+          "type": "form",
+          "kind": "employer",
+          "id": "request",
+          "eyebrow": "Your next step",
+          "title": "Which role do you need to fill?",
+          "lead": "Tell us the work, the location, the start date and the key requirements. That is enough to discuss a suitable search.",
+          "fields": [
+            { "name": "role", "label": "Role you need", "placeholder": "e.g. protection & control, electrician, BIM, registered nurse", "required": true },
+            { "name": "location", "label": "Location and country", "placeholder": "e.g. Frankfurt, Germany; on site / hybrid", "required": true },
+            { "name": "start_skills", "label": "Start date and must-have requirements", "placeholder": "Start, must-haves, number of positions" },
+            { "name": "company", "label": "Company name", "placeholder": "Your company", "required": true, "autocomplete": "organization" },
+            { "name": "email", "label": "Business email", "placeholder": "name@company.com", "type": "email", "required": true, "autocomplete": "email" }
+          ],
+          "submit": "Request specialists",
+          "box": { "eyebrow": "What happens next", "title": "First, we clarify who you need.", "items": ["We discuss the work, location and start.", "We agree what needs checking.", "We agree the search and the next step."], "note": "Availability of specialists is checked case by case." }
+        }
+      ]
+    },
+    {
+      "id": "specialists",
+      "path": "/en/specialists/",
+      "parent": "home",
+      "nav": "Find specialists",
+      "seo": {
+        "title": "Recruit specialists for industry, construction and nursing | Job Export",
+        "description": "Recruit specialists through personal direct search: electrical engineering, construction & engineering and nursing. One role or several.",
+        "primary_phrase": "recruit specialists germany",
+        "secondary_phrases": ["specialist recruitment agency"],
+        "robots": "index,follow",
+        "last_modified": "2026-12-08",
+        "owner": "Vitena (Marketing)"
+      },
+      "sections": [
+        {
+          "type": "hero",
+          "eyebrow": "Find specialists",
+          "title": "Recruit specialists – for the work that actually needs doing.",
+          "lead": "We fill roles in three areas: energy and industry, construction and engineering, and nursing. Every search starts with the real task – not with a job title from a database.",
+          "primary": { "label": "Request specialists", "href": "/en/contact/#request" },
+          "secondary": { "label": "How the search works", "href": "/en/how-placement-works/" }
+        },
+        {
+          "type": "cards",
+          "eyebrow": "Choose your area",
+          "title": "Three areas. Three different questions.",
+          "cards": [
+            { "eyebrow": "Energy · Industry", "title": "Electrical engineering and commissioning", "text": "Protection & control, qualified electricians, commissioning and quality for plants, grids and industrial projects.", "link": { "label": "Electrical engineering", "href": "/en/specialists/electrical-engineering/" } },
+            { "eyebrow": "Construction · Infrastructure", "title": "Construction and engineering", "text": "Site supervision, site management, BIM coordination, project controls and PMO for building, civil and infrastructure projects.", "link": { "label": "Construction & engineering", "href": "/en/specialists/construction-engineering/" } },
+            { "eyebrow": "Healthcare · Nursing", "title": "Nursing professionals", "text": "Registered nurses for hospitals and care providers – with checks on qualification, language and, where needed, professional recognition.", "link": { "label": "Nursing", "href": "/en/specialists/nursing/" } }
+          ]
+        },
+        {
+          "type": "options",
+          "eyebrow": "Scope",
+          "title": "One role or several?",
+          "cards": [
+            { "tone": "lavender", "tag": "01 · One role", "title": "Fill one role", "text": "We search for a specialist for one specific position and check the agreed requirements.", "result": "One role brief, one targeted search, a reasoned shortlist.", "link": { "label": "Discuss a specialist hire", "href": "/en/contact/#request" } },
+            { "tone": "mint", "tag": "02 · Several roles", "title": "Fill several roles", "text": "Need several people? We clarify each role and search accordingly.", "result": "One brief per role, aligned start dates, an overview of open points.", "link": { "label": "Discuss several roles", "href": "/en/contact/#request" } }
+          ],
+          "note": "For full project delivery instead of individual hires: <a href=\"https://www.higherd.de/?utm_source=job-export&amp;utm_medium=referral&amp;utm_campaign=project-delivery\" target=\"_blank\" rel=\"noopener\">Higherd DACH project services at higherd.de</a>."
+        },
+        {
+          "type": "checklist",
+          "eyebrow": "Preparation",
+          "title": "What we need from you for a search",
+          "lead": "The clearer the task, the more targeted the search. We go through these points in the first call – you don't need every answer in advance.",
+          "items": [
+            { "title": "The task, not just the title", "text": "What should the person actually get done in the first months?" },
+            { "title": "Must-haves", "text": "Which qualifications, authorisations or languages are essential – and what is only nice to have?" },
+            { "title": "Location and work model", "text": "Site, shift pattern, travel, on site or hybrid." },
+            { "title": "Start date", "text": "When is the person needed, and for how long?" },
+            { "title": "Contract type", "text": "Permanent, fixed term or project-based." },
+            { "title": "Decision makers", "text": "Who judges technical fit, and who makes the hiring decision?" }
+          ]
+        },
+        { "type": "records", "sector": "*" },
+        {
+          "type": "cta",
+          "eyebrow": "Next step",
+          "title": "Tell us who you need.",
+          "text": "A short role brief is enough for the first conversation.",
+          "primary": { "label": "Request specialists", "href": "/en/contact/#request" },
+          "secondary": { "label": "How the search works", "href": "/en/how-placement-works/" }
+        }
+      ]
+    },
+    {
+      "id": "sector-electrical",
+      "path": "/en/specialists/electrical-engineering/",
+      "parent": "specialists",
+      "nav": "Energy & industry",
+      "seo": {
+        "title": "Electrical engineering recruitment in Germany | Job Export",
+        "description": "Recruitment for protection & control, commissioning and qualified electricians in Germany. Direct search and technical checks before every recommendation.",
+        "primary_phrase": "electrical engineering recruitment germany",
+        "secondary_phrases": ["protection and control engineer recruitment"],
+        "robots": "index,follow",
+        "last_modified": "2026-12-08",
+        "owner": "Vitena (Marketing)",
+        "copy_status": "Draft – subject-matter approval pending"
+      },
+      "sections": [
+        {
+          "type": "hero",
+          "eyebrow": "Energy · Industry · Electrical",
+          "title": "The plant is ready to start. The specialist isn't there.",
+          "lead": "We search for engineers and qualified electricians in protection & control, commissioning and operations. We discuss the actual work with your technical lead and check qualifications before introducing anyone.",
+          "primary": { "label": "Request specialists", "href": "/en/contact/#request" },
+          "secondary": { "label": "How the search works", "href": "/en/how-placement-works/" },
+          "foot": "For employers in Germany. US technical roles by enquiry.",
+          "image": { "src": "/static/img/hero-commissioning.png", "alt": "Technician in a hard hat with a tablet at a transformer delivery", "width": 320, "height": 169, "caption": "Photo from the Higherd project portfolio" }
+        },
+        {
+          "type": "checklist",
+          "eyebrow": "Typical roles",
+          "title": "The work we search for.",
+          "items": [
+            { "title": "Protection & control", "text": "Engineers for design, settings and testing of protection systems in substations and industrial plants." },
+            { "title": "Commissioning", "text": "Commissioning engineers and technicians for energy plants, grid connection and start-up." },
+            { "title": "Qualified electricians", "text": "Electricians and industrial electronics technicians for installation, maintenance and operations." },
+            { "title": "Quality and testing", "text": "Test and QA/QC specialists who own test records, acceptance and documentation." },
+            { "title": "Electrical project and site leads", "text": "People who coordinate trades, hold the schedule and prepare approvals." },
+            { "title": "Several roles", "text": "A team for a start-up? We write one brief per role and search for each." }
+          ]
+        },
+        {
+          "type": "text",
+          "eyebrow": "Before we recommend anyone",
+          "title": "What we check in electrical engineering.",
+          "paragraphs": [
+            "A CV with the right keywords doesn't tell you whether someone can review your protection concept or safely commission a plant. So we compare experience with the tasks in your role: which plants, which voltage levels, which manufacturers and tools.",
+            "We ask to see evidence such as training, certificates and switching authorisations. Where needed, a specialist holds a technical interview. Anything not yet checked is clearly marked in the profile."
+          ],
+          "aside": { "tone": "mint", "eyebrow": "Checks", "title": "What the profile shows", "items": ["Relevant plants, voltage levels and systems", "Training, certificates and authorisations", "Shift pattern, location and travel", "Language skills for team and documentation", "Availability for your start date"], "note": "Anything without evidence is marked as open." }
+        },
+        {
+          "type": "steps",
+          "eyebrow": "Process",
+          "title": "How we search for your plant.",
+          "items": [
+            { "num": "01", "title": "Define the work", "text": "With the technical or project lead: plant, tasks, must-haves, start." },
+            { "num": "02", "title": "Approach directly", "text": "We research relevant professionals and ask about interest and availability in person." },
+            { "num": "03", "title": "Check", "text": "Documents, a Ways of Working interview and, where useful, a technical interview." },
+            { "num": "04", "title": "Introduce", "text": "Shortlist with reasons, evidence and open questions. You decide." }
+          ]
+        },
+        {
+          "type": "cases",
+          "eyebrow": "Higherd examples",
+          "title": "What this can look like in practice.",
+          "lead": "Illustrative demos from the Higherd platform – not completed Job Export placements.",
+          "cards": [
+            { "campaign": "uc06", "tag": "UC06 · Protection & Control", "image": { "src": "/static/img/hero-commissioning.png", "alt": "Technician with a tablet at a transformer delivery", "width": 320, "height": 169 }, "title": "Two protection engineers in eight weeks.", "text": "Which qualifications have evidence, and who could start in time? A demo with fictitious profiles.", "link": { "label": "Open UC06 on hi-gherd.com", "href": "https://hi-gherd.com/wi-demo-2026/" } },
+            { "campaign": "uc07", "tag": "UC07 · Railway", "image": { "src": "/static/img/rail-specialist.webp", "alt": "Specialist at overhead line masts on a railway", "width": 1024, "height": 576 }, "title": "Two roles, clearly separated.", "text": "Railway electrification: development and action tracking described as separate roles.", "link": { "label": "Open UC07 on hi-gherd.com", "href": "https://hi-gherd.com/wi-demo-2026-UC07/" } }
+          ]
+        },
+        { "type": "records", "sector": "electrical" },
+        {
+          "type": "cta",
+          "eyebrow": "Next step",
+          "title": "Which role is missing in your project?",
+          "text": "Tell us the work, location and start date. We'll come back with questions and a proposal for the search.",
+          "primary": { "label": "Request specialists", "href": "/en/contact/#request" },
+          "secondary": { "label": "View the matching report", "href": "/en/how-placement-works/matching-analytics/" }
+        }
+      ]
+    },
+    {
+      "id": "sector-construction",
+      "path": "/en/specialists/construction-engineering/",
+      "parent": "specialists",
+      "nav": "Construction & engineering",
+      "seo": {
+        "title": "Construction recruitment: site managers, BIM & project controls | Job Export",
+        "description": "Construction and engineering recruitment in Germany: site supervision, site management, BIM coordination, project controls and PMO – searched for and checked.",
+        "primary_phrase": "construction recruitment germany",
+        "secondary_phrases": ["bim coordinator recruitment"],
+        "robots": "index,follow",
+        "last_modified": "2026-12-08",
+        "owner": "Vitena (Marketing)",
+        "copy_status": "Draft – subject-matter approval pending"
+      },
+      "sections": [
+        {
+          "type": "hero",
+          "eyebrow": "Construction · Infrastructure · Engineering",
+          "title": "The site is moving. The capacity isn't there.",
+          "lead": "Site supervision, BIM coordination, project controls or PMO: we search for people for the role that is open in your project right now. We clarify the need with project directors, contractors or management and check experience and evidence before introducing anyone.",
+          "primary": { "label": "Request specialists", "href": "/en/contact/#request" },
+          "secondary": { "label": "How the search works", "href": "/en/how-placement-works/" },
+          "image": { "src": "/static/img/site-team.webp", "alt": "Two engineers in orange high-visibility clothing surveying a construction site", "width": 1380, "height": 920, "caption": "Photo from the Higherd project portfolio" }
+        },
+        {
+          "type": "checklist",
+          "eyebrow": "Typical roles",
+          "title": "The work we search for.",
+          "items": [
+            { "title": "Site supervision", "text": "People who supervise and document execution, quality and schedule on site." },
+            { "title": "Site management", "text": "Site managers for building, civil and infrastructure works, on the client or contractor side." },
+            { "title": "BIM coordination", "text": "BIM coordinators and managers responsible for models, coordination and data quality." },
+            { "title": "Project controls", "text": "Schedule, cost, change and reporting – for owners and project companies." },
+            { "title": "PMO", "text": "Support for project offices: reporting, risks and decision papers." },
+            { "title": "Several roles", "text": "Several positions for one project? We clarify each role and align start dates." }
+          ]
+        },
+        {
+          "type": "text",
+          "eyebrow": "Before we recommend anyone",
+          "title": "What we check in construction.",
+          "paragraphs": [
+            "Not every site manager fits every site. A tunnel project needs different experience from an office building, and client-side roles differ from contractor roles. So we first ask about project type, project phase and your role in the project.",
+            "Then we check which comparable projects someone has actually worked on, which software and methods they used, and whether availability and location fit your schedule."
+          ],
+          "aside": { "tone": "mint", "eyebrow": "Checks", "title": "What the profile shows", "items": ["Comparable projects and phases", "Role: client or contractor side", "BIM and project software, methods", "Education, degree and evidence", "Availability, location and travel"], "note": "Anything without evidence is marked as open." }
+        },
+        {
+          "type": "steps",
+          "eyebrow": "Process",
+          "title": "How we search for your project.",
+          "items": [
+            { "num": "01", "title": "Define the role", "text": "Project type, phase, tasks, must-haves and start – with the people responsible." },
+            { "num": "02", "title": "Approach directly", "text": "We research people with comparable projects and approach them in person." },
+            { "num": "03", "title": "Check", "text": "Evidence, a Ways of Working interview and, where needed, a technical interview." },
+            { "num": "04", "title": "Introduce", "text": "Shortlist with reasons and open points. You decide." }
+          ]
+        },
+        {
+          "type": "cases",
+          "eyebrow": "Higherd examples",
+          "title": "What this can look like in practice.",
+          "lead": "Illustrative demos from the Higherd platform – not completed Job Export placements.",
+          "cards": [
+            { "campaign": "uc09", "tag": "UC09 · Capacity", "image": { "src": "/static/img/gateway-gardens.webp", "alt": "Aerial view of the Gateway Gardens district with building plots", "width": 1150, "height": 647 }, "title": "New project lead or internal support?", "text": "UC09 Gateway Gardens compares modelled scenarios: a new project lead (39 h) or internal support (16 h).", "link": { "label": "Open UC09 on hi-gherd.com", "href": "https://hi-gherd.com/wi-demo-2026-UC09/" } },
+            { "campaign": "uc07", "tag": "UC07 · Railway", "image": { "src": "/static/img/rail-specialist.webp", "alt": "Specialist at overhead line masts on a railway", "width": 1024, "height": 576 }, "title": "Approvals that don't depend on one person.", "text": "Railway project: two separate roles so decisions keep moving.", "link": { "label": "Open UC07 on hi-gherd.com", "href": "https://hi-gherd.com/wi-demo-2026-UC07/" } }
+          ]
+        },
+        { "type": "records", "sector": "construction" },
+        {
+          "type": "cta",
+          "eyebrow": "Next step",
+          "title": "Which role is open on your site?",
+          "text": "Tell us the project, role and start date. We'll come back with questions and a proposal for the search.",
+          "primary": { "label": "Request specialists", "href": "/en/contact/#request" },
+          "secondary": { "label": "How the search works", "href": "/en/how-placement-works/" }
+        }
+      ]
+    },
+    {
+      "id": "sector-nursing",
+      "path": "/en/specialists/nursing/",
+      "parent": "specialists",
+      "nav": "Healthcare & nursing",
+      "seo": {
+        "title": "Nurse recruitment for hospitals and care providers in Germany | Job Export",
+        "description": "Recruitment of registered nurses in Germany: we search directly and check qualification, German language and, where needed, professional recognition.",
+        "primary_phrase": "nurse recruitment germany",
+        "secondary_phrases": ["nursing staff recruitment"],
+        "robots": "index,follow",
+        "last_modified": "2026-12-08",
+        "owner": "Vitena (Marketing)",
+        "copy_status": "Draft – subject-matter and legal approval pending; healthcare photo missing"
+      },
+      "sections": [
+        {
+          "type": "hero",
+          "eyebrow": "Healthcare · Nursing",
+          "title": ["The rota is set.", "The vacancy is still open."],
+          "lead": "Looking for registered nurses for your facility? Tell us which qualification you need, where the role is and when the person should start. We search directly and check language, qualification and, where needed, professional recognition before introducing anyone.",
+          "primary": { "label": "Request nursing staff", "href": "/en/contact/#request" },
+          "secondary": { "label": "How the search works", "href": "/en/how-placement-works/" },
+          "foot": "For hospitals and care providers in Germany.",
+          "panel": { "eyebrow": "What we check before an introduction", "items": ["Nursing qualification and specialist training", "German language for care and documentation", "Professional recognition, where required", "Care setting and shift pattern", "Availability for your start date"], "note": "Not every applicant is already recognised in Germany. We state clearly what has evidence." }
+        },
+        {
+          "type": "checklist",
+          "eyebrow": "Care settings",
+          "title": "Where we search.",
+          "items": [
+            { "title": "Hospitals and clinics", "text": "Wards, intensive care, anaesthesia and theatre – with the right specialist training." },
+            { "title": "Residential long-term care", "text": "Registered nurses for care homes, including lead roles." },
+            { "title": "Home care services", "text": "Registered nurses for home care, with clarity on rounds and driving licence." },
+            { "title": "Nursing directors", "text": "We start with nursing directors, hospital management and recruiting to understand the team and requirements." }
+          ]
+        },
+        {
+          "type": "text",
+          "eyebrow": "Before we introduce anyone",
+          "title": "Qualification, language, recognition – checked separately.",
+          "paragraphs": [
+            "In nursing, experience is not the only question. Whether someone may work as a registered nurse depends on their qualification and – for qualifications from abroad – on professional recognition in Germany. Working in the team and documenting care also requires sufficient German.",
+            "We check each of these points separately and state in the profile what has evidence and what is still missing. So before the interview you know whether a person can start right away or whether steps are still open."
+          ],
+          "aside": { "tone": "lavender", "eyebrow": "In the profile", "title": "What you see", "items": ["Qualification and training with check status", "Language level and evidence", "Status of professional recognition, if relevant", "Experience by care setting", "Availability and preferred working pattern"], "note": "We do not ask for health information and do not publish personal details." }
+        },
+        {
+          "type": "steps",
+          "eyebrow": "Process",
+          "title": "How we search for your facility.",
+          "items": [
+            { "num": "01", "title": "Define the need", "text": "Qualification, setting, working hours and start – with nursing director or hospital management." },
+            { "num": "02", "title": "Search directly", "text": "We approach suitable nurses personally and check their interest." },
+            { "num": "03", "title": "Check evidence", "text": "Qualification, language and recognition where relevant; plus a personal interview." },
+            { "num": "04", "title": "Introduce", "text": "With the person's permission: profile with evidence and open points. You decide." }
+          ]
+        },
+        { "type": "records", "sector": "nursing" },
+        {
+          "type": "cta",
+          "eyebrow": "Next step",
+          "title": "Which nursing role is open?",
+          "text": "Tell us the qualification, care setting and start date. We'll come back with questions.",
+          "primary": { "label": "Request nursing staff", "href": "/en/contact/#request" },
+          "secondary": { "label": "How the search works", "href": "/en/how-placement-works/" }
+        }
+      ]
+    },
+    {
+      "id": "how",
+      "path": "/en/how-placement-works/",
+      "parent": "home",
+      "nav": "How placement works",
+      "seo": {
+        "title": "How placement works: search, checks, shortlist | Job Export",
+        "description": "From role brief to interview: direct approach, consent, document checks, a Ways of Working interview and technical assessment before every shortlist.",
+        "primary_phrase": "how recruitment works",
+        "secondary_phrases": ["direct search recruitment"],
+        "robots": "index,follow",
+        "last_modified": "2026-12-08",
+        "owner": "Vitena (Marketing)"
+      },
+      "sections": [
+        {
+          "type": "hero",
+          "eyebrow": "How placement works",
+          "title": "From your vacancy to the interview.",
+          "lead": "You describe the work. We search, approach people personally and – with their consent – check what they bring. You get a reasoned shortlist and decide whom to meet.",
+          "primary": { "label": "Request specialists", "href": "/en/contact/#request" },
+          "secondary": { "label": "View the matching report", "href": "/en/how-placement-works/matching-analytics/" }
+        },
+        {
+          "type": "steps",
+          "eyebrow": "For employers",
+          "title": "Five steps to a hire.",
+          "cols": 5,
+          "items": [
+            { "num": "01", "title": "Role brief", "text": "Tasks, must-haves, location, start and contract type.", "result": "You get: a clear brief" },
+            { "num": "02", "title": "Search", "text": "Research and personal direct approach of relevant professionals.", "result": "You get: feedback from the market" },
+            { "num": "03", "title": "Consent and checks", "text": "With the person's agreement: documents, interview, technical assessment.", "result": "You get: evidence and open questions" },
+            { "num": "04", "title": "Shortlist", "text": "Profiles with reasons, check status and open points.", "result": "You get: a reasoned selection" },
+            { "num": "05", "title": "Interview", "text": "You meet the people and decide.", "result": "You get: your decision" }
+          ]
+        },
+        {
+          "type": "steps",
+          "eyebrow": "Higherd Chosen · Candidate checks",
+          "title": "How we check before recommending anyone.",
+          "lead": "We separate people we approach directly (Chosen) from people who apply directly (Inbound). For both, we record the source and consent. Finding a profile does not make someone a verified specialist.",
+          "tone": "cream",
+          "cols": 4,
+          "items": [
+            { "num": "1 · Source", "title": "Research", "text": "Professional networks, associations, referrals – based on the actual role." },
+            { "num": "2 · Approach", "title": "Personal contact", "text": "We ask about interest, location, availability and willingness to move." },
+            { "num": "3 · Permission", "title": "Consent", "text": "No checks and no sharing without the person's agreement." },
+            { "num": "4 · Documents", "title": "Evidence review", "text": "Qualifications, certificates, authorisations, references." },
+            { "num": "5 · Interview", "title": "Ways of Working interview", "text": "A human conversation about how someone works and collaborates – always first." },
+            { "num": "6 · Technical", "title": "Expert assessment", "text": "Where the role requires it, a specialist assesses concrete tasks." },
+            { "num": "7 · Shortlist", "title": "Reviewed selection", "text": "Profile with check status and open points – only with the person's permission." }
+          ],
+          "note": "A public profile or AI match score alone is not verification."
+        },
+        {
+          "type": "checklist",
+          "eyebrow": "Check status",
+          "title": "What a profile means – and what it doesn't.",
+          "lead": "Every statement in a profile carries a status, so you can see at a glance what you can rely on.",
+          "cols": 3,
+          "items": [
+            { "title": "Self-reported", "text": "Stated by the person, not yet backed by documents." },
+            { "title": "Document checked", "text": "We have seen evidence that matches the statement." },
+            { "title": "Expert assessed", "text": "A specialist has assessed the skill in an interview or on a task." }
+          ]
+        },
+        {
+          "type": "split",
+          "eyebrow": "What you receive",
+          "title": "See why we recommend someone for the role.",
+          "paragraphs": ["Each profile is compared with your actual role. You'll see relevant experience, available evidence, gaps and whether the start date can work."],
+          "note": "We only share identifying candidate details with the necessary permission.",
+          "cta": { "label": "Share a role brief", "href": "/en/contact/#request" },
+          "box": { "eyebrow": "What you receive", "items": ["A clear description of the job", "Checks on the skills that matter", "A shortlist with open questions", "Support through the interviews"], "note": "The exact scope is agreed for each assignment." }
+        },
+        {
+          "type": "cta",
+          "eyebrow": "See an example",
+          "title": "What does a matching report look like?",
+          "text": "An example from the Higherd platform shows requirements, possible profiles and open questions – with fictitious candidates.",
+          "primary": { "label": "Request specialists", "href": "/en/contact/#request" },
+          "secondary": { "label": "View the matching report", "href": "/en/how-placement-works/matching-analytics/" }
+        }
+      ]
+    },
+    {
+      "id": "matching",
+      "path": "/en/how-placement-works/matching-analytics/",
+      "parent": "how",
+      "nav": "Matching & Analytics",
+      "seo": {
+        "title": "Matching & Analytics: how to tell someone fits | Job Export",
+        "description": "An example from the Higherd platform: requirements, experience, check status and availability looked at separately – with fictitious candidates.",
+        "primary_phrase": "candidate matching report",
+        "secondary_phrases": [],
+        "robots": "index,follow",
+        "last_modified": "2026-12-08",
+        "owner": "Vitena (Marketing)"
+      },
+      "sections": [
+        {
+          "type": "figure",
+          "level": 1,
+          "eyebrow": "One example from Higherd",
+          "title": "How can you tell someone fits?",
+          "lead": "A CV can sound convincing. But can that person do the job? The Higherd demo shows role requirements, example profiles and questions that need answering before anyone makes a hiring decision.",
+          "image": { "src": "/static/img/uc06-candidates.webp", "alt": "Screen from the UC06 demo: candidate comparison for a protection & control role with fictitious profiles", "width": 1600, "height": 1085, "caption": "UC06 · sample profiles, not real candidates" },
+          "items": [
+            { "title": "What must the person actually do?", "text": "Start with tasks and requirements, not only a job title." },
+            { "title": "Which experience matters?", "text": "Look at relevant work, equipment, software, education and languages." },
+            { "title": "What has really been checked?", "text": "Keep self-reported claims, document checks, WOW interviews and technical assessments separate." },
+            { "title": "Can they start when you need them?", "text": "Check location, work model, start date and missing evidence." }
+          ],
+          "note": "A match score isn't a qualification. A team forecast isn't proof of a successful hire."
+        },
+        {
+          "type": "cards",
+          "eyebrow": "What can you verify?",
+          "title": "Check first. Recommend second.",
+          "cols": 4,
+          "card_tone": "cream",
+          "cards": [
+            { "eyebrow": "Requirements", "title": "Role brief", "text": "Tasks, requirements, location and start date" },
+            { "eyebrow": "Source", "title": "Experience", "text": "CV, credentials and unanswered questions" },
+            { "eyebrow": "Human review", "title": "WOW interview and technical review", "text": "Real examples assessed by people in the field" },
+            { "eyebrow": "Output", "title": "Shortlist and open questions", "text": "Why someone fits and what still needs checking" }
+          ],
+          "note": "This screen uses demo data, not verified people. Personal information is only shared with the necessary permission."
+        },
+        {
+          "type": "cta",
+          "eyebrow": "Want to see the full demo?",
+          "title": "Higherd hosts the original version.",
+          "text": "See the process from a role brief to an illustrative shortlist. If you need to hire actual people, your enquiry stays with Job Export.",
+          "primary": { "label": "Request specialists", "href": "/en/contact/#request" },
+          "secondary": { "label": "View UC06 on hi-gherd.com", "href": "https://hi-gherd.com/wi-demo-2026/?utm_source=job-export&utm_medium=referral&utm_campaign=uc06", "external": true, "event": "case_demo_open", "event_label": "uc06" },
+          "links": [ { "label": "Want to compare staffing effects on team goals? Explore Higherd Workforce Intelligence", "href": "https://hi-gherd.com/site/en/solution-category/hwi/?utm_source=job-export&utm_medium=referral&utm_campaign=hwi", "external": true, "event": "case_demo_open", "event_label": "hwi" } ]
+        }
+      ]
+    },
+    {
+      "id": "professionals",
+      "path": "/en/for-professionals/",
+      "parent": "home",
+      "nav": "For professionals",
+      "seo": {
+        "title": "For professionals: Higherd Chosen and open jobs | Job Export",
+        "description": "Higherd Chosen: we approach experienced professionals directly and have people from the field check their skills. We share your data only with your permission.",
+        "primary_phrase": "engineering jobs germany",
+        "secondary_phrases": ["headhunter for engineers"],
+        "robots": "index,follow",
+        "last_modified": "2026-12-08",
+        "owner": "Vitena (Marketing)"
+      },
+      "sections": [
+        {
+          "type": "hero",
+          "eyebrow": "For professionals · Higherd Chosen",
+          "title": "Your experience counts. Not just your CV.",
+          "lead": "Chosen means we find experienced specialists, contact them personally and have people from the field check their capabilities. When a role fits you, we get in touch – and you decide whether to go ahead.",
+          "primary": { "label": "How Chosen works", "href": "#process" },
+          "image": { "src": "/static/img/site-team.webp", "alt": "Two professionals in high-visibility clothing surveying a construction site", "width": 1380, "height": 920, "caption": "Photo from the Higherd project portfolio" }
+        },
+        {
+          "type": "steps",
+          "id": "process",
+          "eyebrow": "Process",
+          "title": "What happens when we approach you.",
+          "cols": 4,
+          "items": [
+            { "num": "1", "title": "We find you", "text": "Through professional networks, associations or referrals – for a specific role." },
+            { "num": "2", "title": "We ask personally", "text": "Interest, location, availability. You can say no at any time." },
+            { "num": "3", "title": "Your permission", "text": "Only with your consent do we review documents and talk about you." },
+            { "num": "4", "title": "Documents", "text": "Qualifications, certificates and authorisations that matter for the role." },
+            { "num": "5", "title": "Ways of Working interview", "text": "A conversation about how you work and what matters to you." },
+            { "num": "6", "title": "Technical interview", "text": "Where the role requires it, a specialist talks with you about real examples." },
+            { "num": "7", "title": "Introduction", "text": "We introduce your profile to an employer only with your permission." }
+          ]
+        },
+        {
+          "type": "text",
+          "eyebrow": "Your data",
+          "title": "You stay in control.",
+          "paragraphs": [
+            "We record where we found your profile and what you have agreed to. Without your permission we never share contact details, your CV or documents.",
+            "A public, anonymous profile preview exists only if you explicitly want one and we have reviewed it together. You can withdraw consent at any time; the preview is then removed."
+          ],
+          "aside": { "tone": "mint", "eyebrow": "Our promise", "title": "What we don't do", "items": ["No sharing without your consent", "No contact details in public profiles", "No health or ID data in profiles", "Nothing marked as checked unless it was"] }
+        },
+        { "type": "records", "sector": "*" },
+        {
+          "type": "form",
+          "kind": "candidate",
+          "id": "interest",
+          "eyebrow": "Register interest",
+          "title": "Want to hear about suitable roles?",
+          "lead": "Tell us your field and region. We'll get in touch when a specific role fits. This is separate from employer requests.",
+          "fields": [
+            { "name": "field", "label": "Field", "type": "select", "placeholder": "Please choose", "options": ["Electrical / energy", "Construction / engineering", "Nursing / healthcare", "Other"], "required": true },
+            { "name": "role", "label": "Your role", "placeholder": "e.g. commissioning engineer, site manager, registered nurse", "required": true },
+            { "name": "region", "label": "Region", "placeholder": "e.g. Rhine-Main, anywhere in Germany" },
+            { "name": "email", "label": "Email", "placeholder": "name@example.com", "type": "email", "required": true, "autocomplete": "email" }
+          ],
+          "submit": "Register interest"
+        }
+      ]
+    },
+    {
+      "id": "contact",
+      "path": "/en/contact/",
+      "parent": "home",
+      "nav": "Contact",
+      "seo": {
+        "title": "Contact: request specialists | Job Export",
+        "description": "Request specialists: tell us the work, location and start date. We'll come back with questions and a proposal for the search.",
+        "primary_phrase": "request specialists",
+        "secondary_phrases": [],
+        "robots": "index,follow",
+        "last_modified": "2026-12-08",
+        "owner": "Vitena (Marketing)"
+      },
+      "sections": [
+        {
+          "type": "form",
+          "kind": "employer",
+          "id": "request",
+          "eyebrow": "Contact for employers",
+          "level": 1,
+          "title": "Request specialists",
+          "lead": "Tell us the work, the location, the start date and the key requirements. That is enough to discuss a suitable search.",
+          "fields": [
+            { "name": "role", "label": "Role you need", "placeholder": "e.g. protection & control, site manager, registered nurse", "required": true },
+            { "name": "positions", "label": "Number of positions", "type": "select", "placeholder": "Please choose", "options": ["1 position", "2–3 positions", "4 or more"], "required": true },
+            { "name": "location", "label": "Location and country", "placeholder": "e.g. Frankfurt, Germany; on site / hybrid", "required": true },
+            { "name": "start", "label": "Start date", "placeholder": "e.g. from March 2027" },
+            { "name": "requirements", "label": "Must-have requirements", "type": "textarea", "placeholder": "Qualifications, authorisations, languages, experience" },
+            { "name": "company", "label": "Company name", "placeholder": "Your company", "required": true, "autocomplete": "organization" },
+            { "name": "name", "label": "Your name", "placeholder": "First and last name", "required": true, "autocomplete": "name" },
+            { "name": "email", "label": "Business email", "placeholder": "name@company.com", "type": "email", "required": true, "autocomplete": "email" },
+            { "name": "phone", "label": "Phone (optional)", "placeholder": "+49 …", "type": "tel", "autocomplete": "tel" }
+          ],
+          "submit": "Request specialists",
+          "box": { "eyebrow": "What happens next", "title": "First, we clarify who you need.", "items": ["We discuss the work, location and start.", "We agree what needs checking.", "We agree the search and the next step."], "note": "Availability of specialists is checked case by case." }
+        },
+        {
+          "type": "cta",
+          "tone": "mint",
+          "eyebrow": "Are you a specialist?",
+          "title": "Please don't use this form.",
+          "text": "Professionals have their own route: the Chosen programme, how it works and how to register interest.",
+          "primary": { "label": "Go to For professionals", "href": "/en/for-professionals/" }
+        }
+      ]
+    }
+  ]
+}

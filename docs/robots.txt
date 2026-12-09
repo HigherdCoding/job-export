@@ -1,0 +1,3 @@
+# STAGING: nothing may be crawled
+User-agent: *
+Disallow: /

@@ -1,0 +1,38 @@
+[
+  {
+    "_note": "TEST FIXTURE ONLY - fictitious record used by build.py --selftest. Never copy into data/.",
+    "job_id": "FX-101", "status": "published", "locale": "de", "slug": "ingenieur-schutztechnik-frankfurt",
+    "title": "Ingenieur Schutztechnik (m/w/d)", "sector": "electrical", "specialism": "schutz-und-leittechnik",
+    "summary": "Testdatensatz: Schutztechnik für ein Umspannwerk.",
+    "description_html": "<p>Testdatensatz für die Selbstprüfung.</p>",
+    "duties": ["Schutzeinstellungen prüfen"], "skills": ["Schutztechnik"], "credentials": ["Elektrofachkraft"],
+    "employment_type": "FULL_TIME", "work_model": "onsite",
+    "location": { "city": "Frankfurt am Main", "region": "Hessen", "country": "DE", "country_name": "Deutschland" },
+    "hiring_organization": { "name": "Fixture Testfirma GmbH" },
+    "employer_authorization": { "authorized": true, "authorized_by": "fixture", "authorized_at": "2026-12-01" },
+    "date_posted": "2026-12-01", "valid_through": "2099-01-31",
+    "apply": { "url": "https://example.com/apply/fx-101", "direct_apply": false },
+    "last_updated": "2026-12-01", "source_provenance": "fixture", "owner": "selftest"
+  },
+  {
+    "_note": "TEST FIXTURE ONLY", "job_id": "FX-102", "status": "closed", "locale": "de", "slug": "bauueberwachung-tiefbau",
+    "title": "Bauüberwachung Tiefbau (m/w/d)", "sector": "construction",
+    "description_html": "<p>Testdatensatz.</p>", "employment_type": "FULL_TIME", "work_model": "onsite",
+    "location": { "city": "Köln", "country": "DE" }, "hiring_organization": { "name": "Fixture Testfirma GmbH" },
+    "employer_authorization": { "authorized": true, "authorized_by": "fixture", "authorized_at": "2026-11-01" },
+    "date_posted": "2026-11-01", "apply": { "url": "https://example.com/apply/fx-102" },
+    "last_updated": "2026-11-20", "source_provenance": "fixture", "owner": "selftest"
+  },
+  {
+    "_note": "TEST FIXTURE ONLY", "job_id": "FX-103", "status": "published", "locale": "de", "slug": "elektriker-ohne-freigabe",
+    "title": "Elektriker (m/w/d)", "sector": "electrical", "description_html": "<p>Testdatensatz.</p>",
+    "employment_type": "FULL_TIME", "location": { "city": "Mainz", "country": "DE" },
+    "hiring_organization": { "name": "Fixture Testfirma GmbH" }, "employer_authorization": { "authorized": false },
+    "date_posted": "2026-12-01", "apply": { "url": "https://example.com/apply/fx-103" },
+    "last_updated": "2026-12-01", "source_provenance": "fixture", "owner": "selftest"
+  },
+  {
+    "_note": "TEST FIXTURE ONLY", "job_id": "FX-104", "status": "draft", "locale": "de", "slug": "draft-job",
+    "title": "Draft", "sector": "electrical"
+  }
+]

@@ -1,0 +1,23 @@
+[
+  {
+    "_note": "TEST FIXTURE ONLY - fictitious pseudonymous record.",
+    "talent_id": "TP-A1", "locale": "de", "sector": "electrical", "skill_area": "schutz-und-leittechnik",
+    "role": "Ingenieur:in Schutz- und Leittechnik", "summary": "Testprofil.",
+    "task_skills": ["Schutzprüfung", "Inbetriebnahme"], "tools": ["Testsoftware"],
+    "credentials": [{ "name": "Testzertifikat", "review_status": "document_checked" }],
+    "region": "Rhein-Main", "country": "DE", "languages": ["Deutsch C1"],
+    "availability": { "state": "confirmed", "label": "ab Q2 2027" }, "last_verified": "2026-12-01",
+    "consent": { "preview_public": true, "seo_index": false, "consent_date": "2026-12-01", "revoked": false },
+    "review": { "approved": true, "approved_by": "selftest", "approved_at": "2026-12-01" }
+  },
+  {
+    "_note": "TEST FIXTURE ONLY", "talent_id": "TP-B2", "locale": "de", "sector": "electrical", "skill_area": "schutz-und-leittechnik",
+    "role": "Revoked", "consent": { "preview_public": true, "revoked": true },
+    "review": { "approved": true, "approved_by": "selftest", "approved_at": "2026-12-01" }
+  },
+  {
+    "_note": "TEST FIXTURE ONLY", "talent_id": "TP-C3", "locale": "de", "sector": "electrical", "skill_area": "schutz-und-leittechnik",
+    "role": "Has PII", "email": "should-block@example.com", "consent": { "preview_public": true },
+    "review": { "approved": true, "approved_by": "selftest", "approved_at": "2026-12-01" }
+  }
+]

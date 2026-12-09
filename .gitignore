@@ -1,0 +1,11 @@
+.claude/
+.vscode/
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# internal: R7 handover, Figma exports, staging report (kept off the public repo)
+handover/
+# local preview build without the GitHub Pages base path
+.preview/
+__pycache__/

@@ -1,0 +1,28 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://www.job-export.com/schemas/page.schema.json",
+  "title": "Job Export content page (content/<locale>.json pages[])",
+  "type": "object",
+  "required": ["id", "path", "nav", "seo", "sections"],
+  "properties": {
+    "id": { "type": "string", "description": "Same id in every locale = hreflang pair." },
+    "path": { "type": "string", "pattern": "^/(de|en|en-us)/([a-z0-9-]+/)*$" },
+    "parent": { "type": "string" },
+    "nav": { "type": "string" },
+    "seo": {
+      "type": "object", "required": ["title", "description", "primary_phrase", "robots", "last_modified", "owner"],
+      "properties": {
+        "title": { "type": "string", "maxLength": 70 },
+        "description": { "type": "string", "maxLength": 165 },
+        "primary_phrase": { "type": "string", "description": "One main search phrase per canonical page." },
+        "secondary_phrases": { "type": "array", "items": { "type": "string" } },
+        "robots": { "enum": ["index,follow", "noindex,follow", "noindex,nofollow"] },
+        "sitemap": { "type": "boolean", "default": true },
+        "last_modified": { "type": "string", "format": "date" },
+        "owner": { "type": "string" },
+        "copy_status": { "type": "string" }
+      }
+    },
+    "sections": { "type": "array", "items": { "type": "object", "required": ["type"], "properties": { "type": { "enum": ["hero", "cards", "options", "steps", "split", "chosen", "cases", "form", "checklist", "text", "figure", "cta", "records"] } } } }
+  }
+}

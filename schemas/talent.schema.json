@@ -1,0 +1,38 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://www.job-export.com/schemas/talent.schema.json",
+  "title": "Job Export public talent preview (Skills Barcode)",
+  "description": "Pseudonymous, consent-based preview only. The full profile lives in the private employer-only system. build.py refuses any record containing personal fields (name, email, phone, address, birth date, photo, CV, LinkedIn, nationality, health, ID ...).",
+  "type": "object",
+  "required": ["talent_id", "locale", "sector", "skill_area", "role", "consent", "review"],
+  "properties": {
+    "talent_id": { "type": "string", "pattern": "^[A-Za-z0-9-]{2,40}$", "description": "Pseudonymous id. Must not be derivable from the person." },
+    "locale": { "enum": ["de", "en", "en-us"] },
+    "source": { "enum": ["chosen", "inbound"], "description": "Proactively researched (Chosen) or direct applicant (Inbound)." },
+    "sector": { "enum": ["electrical", "construction", "nursing"] },
+    "skill_area": { "type": "string", "description": "Slug of the aggregate talent hub, e.g. schutz-und-leittechnik." },
+    "role": { "type": "string" },
+    "summary": { "type": "string", "description": "Human-written, reviewed text. Must not identify the person." },
+    "task_skills": { "type": "array", "items": { "type": "string" } },
+    "tools": { "type": "array", "items": { "type": "string" } },
+    "credentials": { "type": "array", "items": { "type": "object", "required": ["name", "review_status"], "properties": { "name": { "type": "string" }, "review_status": { "enum": ["self_reported", "document_checked", "expert_verified"] } } } },
+    "region": { "type": "string", "description": "Coarse region only (e.g. Rhein-Main), never a city district or address." },
+    "country": { "type": "string" },
+    "languages": { "type": "array", "items": { "type": "string" } },
+    "availability": { "type": "object", "properties": { "state": { "enum": ["unknown", "stated", "confirmed"] }, "label": { "type": "string" }, "date": { "type": "string", "format": "date" } } },
+    "reviewer": { "type": "string" },
+    "last_verified": { "type": "string", "format": "date" },
+    "consent": {
+      "type": "object", "required": ["preview_public"],
+      "properties": {
+        "preview_public": { "type": "boolean", "description": "Person explicitly agreed to a public anonymous preview." },
+        "seo_index": { "type": "boolean", "description": "Person explicitly agreed to search-engine indexing. Default false = noindex." },
+        "consent_date": { "type": "string", "format": "date" },
+        "consent_ref": { "type": "string" },
+        "revoked": { "type": "boolean", "description": "true removes the page on the next build." }
+      }
+    },
+    "review": { "type": "object", "required": ["approved", "approved_by", "approved_at"], "properties": { "approved": { "type": "boolean" }, "approved_by": { "type": "string" }, "approved_at": { "type": "string", "format": "date" } } },
+    "share_permissions": { "type": "array", "items": { "type": "string" }, "description": "Which employers may receive the full profile (handled in the private system)." }
+  }
+}
