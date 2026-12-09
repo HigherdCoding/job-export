@@ -479,6 +479,37 @@ def nav_html(ctx, current):
 </nav>'''
 
 
+def dropi_html(ctx, page):
+    """Dropi, the Higherd customer assistant (static/js/dropi.js): one tip for this page, the ways
+    on this site first, the other Higherd sites only as the fallback."""
+    d, pages, links = ctx["dropi"], ctx["pages_by_id"], CFG["higherd_links"]
+    if not d:
+        return ""
+    img = '<img src="/static/img/dropi.webp" alt="" width="{w}" height="{h}">'
+    tip = d["tips"].get(page["id"], d["default_tip"])
+    routes = "".join(
+        f'<li><a href="{pages[r["page"]]["path"]}{"#" + r["hash"] if r.get("hash") else ""}" data-dropi-route="{r["page"]}">{esc(r["label"])}</a></li>'
+        for r in d["routes"] if r["page"] in pages)
+    other = "".join(
+        f'<li><a href="{esc(with_utm(links[e["link"]], "dropi"))}" target="_blank" rel="noopener" data-dropi-route="{e["link"]}">{esc(e["label"])}</a></li>'
+        for e in d["elsewhere"])
+    return f'''<div class="dropi" data-dropi data-page="{page["id"]}" hidden>
+  <div class="dropi__panel" id="dropi-panel" role="dialog" aria-labelledby="dropi-title" hidden>
+    <button class="dropi__x" type="button" data-dropi-close aria-label="{d["close"]}">×</button>
+    <div class="dropi__head">{img.format(w=38, h=48)}<p class="dropi__title" id="dropi-title">{esc(d["hello"])}</p></div>
+    <p class="dropi__text">{esc(tip)}</p>
+    <ul class="dropi__routes">{routes}</ul>
+    <p class="dropi__more">{esc(d["more"])}</p>
+    <ul class="dropi__else">{other}</ul>
+  </div>
+  <div class="dropi__bubble" role="status" hidden>
+    <button class="dropi__tip" type="button" data-dropi-open>{esc(tip)}<strong>{esc(d["show"])} →</strong></button>
+    <button class="dropi__x" type="button" data-dropi-quiet aria-label="{d["quiet"]}">×</button>
+  </div>
+  <button class="dropi__btn" type="button" aria-controls="dropi-panel" aria-expanded="false" aria-label="{d["open"]}">{img.format(w=64, h=81)}</button>
+</div>'''
+
+
 def layout(ctx, page, body, alternates, jsonld=None):
     ui, loc = ctx["ui"], ctx["locale"]
     seo = page["seo"]
@@ -521,6 +552,7 @@ def layout(ctx, page, body, alternates, jsonld=None):
 <link rel="icon" href="/static/img/favicon.svg" type="image/svg+xml">
 <link rel="preload" href="/static/fonts/inter-latin.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="/static/css/site.css?v={ctx["version"]}">
+<link rel="stylesheet" href="/static/css/dropi.css?v={ctx["version"]}">
 {ld}</head>
 <body data-page="{page["id"]}">
 <a class="skip" href="#main">{ui["skip"]}</a>
@@ -558,7 +590,9 @@ def layout(ctx, page, body, alternates, jsonld=None):
   </div>
   <div class="wrap footer__base"><p>{ui["footer_base"]}</p></div>
 </footer>
+{dropi_html(ctx, page)}
 <script src="/static/js/site.js?v={ctx["version"]}" defer></script>
+<script src="/static/js/dropi.js?v={ctx["version"]}" defer></script>
 </body>
 </html>
 '''
@@ -774,7 +808,7 @@ def build(root=ROOT, out=None, data_dir=None, base_path=None):
 
     sitemap = []  # (url, lastmod, alternates)
     for l, c in content.items():
-        ctx = {"locale": l, "ui": c["ui"], "pages_by_id": {p["id"]: p for p in c["pages"]}, "home": home,
+        ctx = {"locale": l, "ui": c["ui"], "dropi": c.get("dropi"), "pages_by_id": {p["id"]: p for p in c["pages"]}, "home": home,
                "version": version, "live_jobs": live, "public_talent": pub_talent,
                "sector_page": {"electrical": "sector-electrical", "construction": "sector-construction", "nursing": "sector-nursing"},
                "hub_paths": {}, "jobs_alternates": {}}

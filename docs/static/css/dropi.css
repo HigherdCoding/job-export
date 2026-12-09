@@ -1,0 +1,135 @@
+/* Dropi – the Higherd customer assistant. Shared by job-export.com, higherd.de and hi-gherd.com.
+   Colours come from the Higherd family; a site can override the custom properties on .dropi. */
+.dropi {
+  --dropi-accent: #4500a8;
+  --dropi-accent-soft: #f4edfb;
+  --dropi-ink: #18223d;
+  --dropi-muted: #5b6478;
+  position: fixed;
+  right: 20px;
+  bottom: 20px;
+  z-index: 950;
+  font-family: inherit;
+  color: var(--dropi-ink);
+  line-height: 1.45;
+  text-align: left;
+}
+.dropi[hidden], .dropi [hidden] { display: none !important; }
+.dropi *, .dropi *::before, .dropi *::after { box-sizing: border-box; }
+
+.dropi__btn {
+  display: block;
+  width: 72px;
+  height: 84px;
+  margin: 0 0 0 auto;
+  padding: 0;
+  border: 0;
+  background: none;
+  cursor: pointer;
+  filter: drop-shadow(0 10px 14px rgba(69, 0, 168, .28));
+  -webkit-tap-highlight-color: transparent;
+}
+.dropi__btn img { display: block; width: 64px; height: auto; margin: 0 auto; }
+.dropi__btn:focus-visible { outline: 3px solid var(--dropi-accent); outline-offset: 4px; border-radius: 40px; }
+
+/* the one animation on the web: Dropi arrives once per visit */
+.dropi--in .dropi__btn { animation: dropi-arrive .8s cubic-bezier(.34, 1.56, .64, 1) .6s both; }
+@keyframes dropi-arrive {
+  from { opacity: 0; transform: translateY(28px) scale(.55); }
+  to { opacity: 1; transform: none; }
+}
+@media (prefers-reduced-motion: reduce) { .dropi--in .dropi__btn { animation: none; } }
+
+.dropi__bubble, .dropi__panel {
+  position: absolute;
+  right: 4px;
+  bottom: 96px;
+  background: #fff;
+  border-radius: 18px;
+  box-shadow: 0 18px 48px rgba(24, 34, 61, .18), 0 2px 6px rgba(24, 34, 61, .08);
+}
+.dropi__bubble { width: min(290px, calc(100vw - 40px)); }
+.dropi__bubble::after {
+  content: "";
+  position: absolute;
+  right: 30px;
+  bottom: -7px;
+  width: 16px;
+  height: 16px;
+  background: #fff;
+  transform: rotate(45deg);
+  border-radius: 0 0 4px 0;
+}
+.dropi__tip {
+  display: block;
+  width: 100%;
+  padding: 14px 40px 14px 16px;
+  border: 0;
+  background: none;
+  font: inherit;
+  font-size: 15px;
+  color: inherit;
+  text-align: left;
+  cursor: pointer;
+  border-radius: 18px;
+}
+.dropi__tip strong { display: block; margin-top: 6px; color: var(--dropi-accent); font-weight: 600; }
+.dropi__x {
+  position: absolute;
+  top: 8px;
+  right: 8px;
+  width: 30px;
+  height: 30px;
+  border: 0;
+  border-radius: 50%;
+  background: transparent;
+  color: var(--dropi-muted);
+  font: 400 20px/1 system-ui, sans-serif;
+  cursor: pointer;
+  z-index: 1;
+}
+.dropi__x:hover { background: var(--dropi-accent-soft); color: var(--dropi-ink); }
+.dropi__tip:focus-visible, .dropi__x:focus-visible, .dropi__panel a:focus-visible {
+  outline: 3px solid var(--dropi-accent);
+  outline-offset: 2px;
+}
+
+.dropi__panel {
+  width: min(350px, calc(100vw - 32px));
+  max-height: calc(100vh - 140px);
+  overflow: auto;
+  padding: 18px 18px 16px;
+}
+.dropi__head { display: flex; align-items: center; gap: 12px; padding-right: 28px; }
+.dropi__head img { width: 38px; height: auto; flex: none; }
+.dropi__title { margin: 0; font-size: 17px; font-weight: 700; }
+.dropi__text { margin: 10px 0 12px; font-size: 15px; color: var(--dropi-muted); }
+.dropi__routes, .dropi__else { list-style: none; margin: 0; padding: 0; display: grid; gap: 6px; }
+.dropi__routes a {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 12px;
+  padding: 11px 14px;
+  border-radius: 12px;
+  background: var(--dropi-accent-soft);
+  color: var(--dropi-ink);
+  font-size: 15px;
+  font-weight: 600;
+  text-decoration: none;
+}
+.dropi__routes a::after { content: "→"; color: var(--dropi-accent); }
+.dropi__routes a:hover { background: var(--dropi-accent); color: #fff; }
+.dropi__routes a:hover::after { color: #fff; }
+.dropi__more { margin: 14px 0 6px; font-size: 13px; font-weight: 600; color: var(--dropi-muted); }
+.dropi__else a { color: var(--dropi-accent); font-size: 14px; text-decoration: underline; text-underline-offset: 2px; }
+
+.dropi--away { visibility: hidden; }
+
+@media (max-width: 560px) {
+  .dropi { right: 12px; bottom: 12px; }
+  .dropi__btn { width: 60px; height: 70px; }
+  .dropi__btn img { width: 52px; }
+  .dropi__bubble, .dropi__panel { bottom: 80px; right: 0; }
+}
+@media print { .dropi { display: none !important; } }

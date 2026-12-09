@@ -729,5 +729,63 @@
         }
       ]
     }
-  ]
+  ],
+  "dropi": {
+    "name": "Dropi",
+    "open": "Dropi öffnen – Wegweiser",
+    "close": "Schließen",
+    "quiet": "Hinweis ausblenden",
+    "hello": "Hallo, ich bin Dropi.",
+    "show": "Zeig mir den Weg",
+    "default_tip": "Wonach suchen Sie? Ich zeige Ihnen den kürzesten Weg.",
+    "tips": {
+      "home": "Sie haben eine offene Stelle? Ich zeige Ihnen den kürzesten Weg zur Anfrage.",
+      "specialists": "Eine Rolle oder mehrere? Ich bringe Sie zum passenden Bereich.",
+      "sector-electrical": "Fachkräfte für Energie und Industrie gesucht? Beschreiben Sie die Rolle – wir melden uns.",
+      "sector-construction": "Bauleitung, Ingenieure oder Techniker gesucht? Eine kurze Anfrage genügt für den Start.",
+      "sector-nursing": "Für Pflegefachkräfte gibt es eine eigene Anfrage – ich bringe Sie hin.",
+      "how": "Wie wir Fachkräfte prüfen, bevor Sie ein Profil sehen: Schritt für Schritt auf dieser Seite.",
+      "matching": "Hier sehen Sie, wie Matching & Analytics die Auswahl nachvollziehbar macht.",
+      "professionals": "Sie suchen selbst eine neue Aufgabe? Hier sehen Sie, wie wir Sie ansprechen.",
+      "contact": "Ein paar Angaben zur Rolle reichen für den ersten Schritt."
+    },
+    "routes": [
+      {
+        "label": "Fachkräfte anfragen",
+        "page": "contact",
+        "hash": "anfrage"
+      },
+      {
+        "label": "Energie & Industrie",
+        "page": "sector-electrical"
+      },
+      {
+        "label": "Bau & Ingenieurwesen",
+        "page": "sector-construction"
+      },
+      {
+        "label": "Pflegefachkräfte",
+        "page": "sector-nursing"
+      },
+      {
+        "label": "So läuft die Vermittlung",
+        "page": "how"
+      },
+      {
+        "label": "Ich suche selbst eine Stelle",
+        "page": "professionals"
+      }
+    ],
+    "more": "Nicht dabei? Die anderen Higherd-Bereiche:",
+    "elsewhere": [
+      {
+        "label": "Projektumsetzung in DACH – higherd.de",
+        "link": "dach_projects"
+      },
+      {
+        "label": "Technologie & Use Cases – hi-gherd.com",
+        "link": "technology_de"
+      }
+    ]
+  }
 }

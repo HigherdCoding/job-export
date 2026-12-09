@@ -62,3 +62,7 @@ No dependencies beyond Python 3.10+. `docs/` is published by GitHub Pages (main 
 
 `site.js` pushes to `window.dataLayer` (no tracking script is loaded until consent/analytics are approved):
 `employer_role_request_submit`, `candidate_interest_submit` (only after a real 2xx), `case_demo_open` (UC06/UC07/UC09/HWI, links carry `utm_source=job-export`), `job_detail_view`, `apply_click`, `talent_preview_view`, `introduction_request`.
+
+## Dropi (Higherd customer assistant)
+
+`src/static/js/dropi.js`, `src/static/css/dropi.css` and `src/static/img/dropi.webp` are the master copies of Dropi, shared with higherd.de (`r4/dropi/` in higherd-corporate) and hi-gherd.com (`assets/dropi/` in Higherd). Copy changes to both. The copy (tip per page, routes on this site, fallback to other Higherd sites) is `dropi` in `content/{de,en}.json`. One animation only (Dropi arrives once per visit); events `dropi_tip_shown`, `dropi_open`, `dropi_route_click`.

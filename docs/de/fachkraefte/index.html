@@ -17,7 +17,8 @@
 <meta property="og:locale" content="de_DE">
 <link rel="icon" href="/job-export/static/img/favicon.svg" type="image/svg+xml">
 <link rel="preload" href="/job-export/static/fonts/inter-latin.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="stylesheet" href="/job-export/static/css/site.css?v=202612090949">
+<link rel="stylesheet" href="/job-export/static/css/site.css?v=202612091245">
+<link rel="stylesheet" href="/job-export/static/css/dropi.css?v=202612091245">
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Start", "item": "https://www.job-export.com/de/"}, {"@type": "ListItem", "position": 2, "name": "Fachkräfte finden", "item": "https://www.job-export.com/de/fachkraefte/"}]}</script>
 </head>
 <body data-page="specialists">
@@ -110,6 +111,22 @@
   </div>
   <div class="wrap footer__base"><p>STAGING · NICHT LIVE · © 2026 Job Export. Keine automatischen Kandidatenzugänge oder Formularverarbeitung.</p></div>
 </footer>
-<script src="/job-export/static/js/site.js?v=202612090949" defer></script>
+<div class="dropi" data-dropi data-page="specialists" hidden>
+  <div class="dropi__panel" id="dropi-panel" role="dialog" aria-labelledby="dropi-title" hidden>
+    <button class="dropi__x" type="button" data-dropi-close aria-label="Schließen">×</button>
+    <div class="dropi__head"><img src="/job-export/static/img/dropi.webp" alt="" width="38" height="48"><p class="dropi__title" id="dropi-title">Hallo, ich bin Dropi.</p></div>
+    <p class="dropi__text">Eine Rolle oder mehrere? Ich bringe Sie zum passenden Bereich.</p>
+    <ul class="dropi__routes"><li><a href="/job-export/de/kontakt/#anfrage" data-dropi-route="contact">Fachkräfte anfragen</a></li><li><a href="/job-export/de/fachkraefte/elektrotechnik/" data-dropi-route="sector-electrical">Energie &amp; Industrie</a></li><li><a href="/job-export/de/fachkraefte/bau-ingenieurwesen/" data-dropi-route="sector-construction">Bau &amp; Ingenieurwesen</a></li><li><a href="/job-export/de/fachkraefte/pflege/" data-dropi-route="sector-nursing">Pflegefachkräfte</a></li><li><a href="/job-export/de/so-funktioniert-die-vermittlung/" data-dropi-route="how">So läuft die Vermittlung</a></li><li><a href="/job-export/de/fuer-fachkraefte/" data-dropi-route="professionals">Ich suche selbst eine Stelle</a></li></ul>
+    <p class="dropi__more">Nicht dabei? Die anderen Higherd-Bereiche:</p>
+    <ul class="dropi__else"><li><a href="https://www.higherd.de/?utm_source=job-export&amp;utm_medium=referral&amp;utm_campaign=dropi" target="_blank" rel="noopener" data-dropi-route="dach_projects">Projektumsetzung in DACH – higherd.de</a></li><li><a href="https://hi-gherd.com/site/?utm_source=job-export&amp;utm_medium=referral&amp;utm_campaign=dropi" target="_blank" rel="noopener" data-dropi-route="technology_de">Technologie &amp; Use Cases – hi-gherd.com</a></li></ul>
+  </div>
+  <div class="dropi__bubble" role="status" hidden>
+    <button class="dropi__tip" type="button" data-dropi-open>Eine Rolle oder mehrere? Ich bringe Sie zum passenden Bereich.<strong>Zeig mir den Weg →</strong></button>
+    <button class="dropi__x" type="button" data-dropi-quiet aria-label="Hinweis ausblenden">×</button>
+  </div>
+  <button class="dropi__btn" type="button" aria-controls="dropi-panel" aria-expanded="false" aria-label="Dropi öffnen – Wegweiser"><img src="/job-export/static/img/dropi.webp" alt="" width="64" height="81"></button>
+</div>
+<script src="/job-export/static/js/site.js?v=202612091245" defer></script>
+<script src="/job-export/static/js/dropi.js?v=202612091245" defer></script>
 </body>
 </html>

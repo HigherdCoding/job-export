@@ -17,7 +17,8 @@
 <meta property="og:locale" content="en">
 <link rel="icon" href="/job-export/static/img/favicon.svg" type="image/svg+xml">
 <link rel="preload" href="/job-export/static/fonts/inter-latin.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="stylesheet" href="/job-export/static/css/site.css?v=202612090949">
+<link rel="stylesheet" href="/job-export/static/css/site.css?v=202612091245">
+<link rel="stylesheet" href="/job-export/static/css/dropi.css?v=202612091245">
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://www.job-export.com/en/"}, {"@type": "ListItem", "position": 2, "name": "Contact", "item": "https://www.job-export.com/en/contact/"}]}</script>
 </head>
 <body data-page="contact">
@@ -80,6 +81,22 @@
   </div>
   <div class="wrap footer__base"><p>STAGING · NOT LIVE · © 2026 Job Export. No live candidate database or form processing.</p></div>
 </footer>
-<script src="/job-export/static/js/site.js?v=202612090949" defer></script>
+<div class="dropi" data-dropi data-page="contact" hidden>
+  <div class="dropi__panel" id="dropi-panel" role="dialog" aria-labelledby="dropi-title" hidden>
+    <button class="dropi__x" type="button" data-dropi-close aria-label="Close">×</button>
+    <div class="dropi__head"><img src="/job-export/static/img/dropi.webp" alt="" width="38" height="48"><p class="dropi__title" id="dropi-title">Hi, I&#x27;m Dropi.</p></div>
+    <p class="dropi__text">A few details about the role are enough for the first step.</p>
+    <ul class="dropi__routes"><li><a href="/job-export/en/contact/#request" data-dropi-route="contact">Request specialists</a></li><li><a href="/job-export/en/specialists/electrical-engineering/" data-dropi-route="sector-electrical">Energy &amp; industry</a></li><li><a href="/job-export/en/specialists/construction-engineering/" data-dropi-route="sector-construction">Construction &amp; engineering</a></li><li><a href="/job-export/en/specialists/nursing/" data-dropi-route="sector-nursing">Nurses</a></li><li><a href="/job-export/en/how-placement-works/" data-dropi-route="how">How placement works</a></li><li><a href="/job-export/en/for-professionals/" data-dropi-route="professionals">I&#x27;m looking for a job myself</a></li></ul>
+    <p class="dropi__more">Not here? The other Higherd sites:</p>
+    <ul class="dropi__else"><li><a href="https://www.higherd.de/?utm_source=job-export&amp;utm_medium=referral&amp;utm_campaign=dropi" target="_blank" rel="noopener" data-dropi-route="dach_projects">Project delivery in DACH – higherd.de</a></li><li><a href="https://hi-gherd.com/site/en/?utm_source=job-export&amp;utm_medium=referral&amp;utm_campaign=dropi" target="_blank" rel="noopener" data-dropi-route="technology">Technology &amp; use cases – hi-gherd.com</a></li></ul>
+  </div>
+  <div class="dropi__bubble" role="status" hidden>
+    <button class="dropi__tip" type="button" data-dropi-open>A few details about the role are enough for the first step.<strong>Show me the way →</strong></button>
+    <button class="dropi__x" type="button" data-dropi-quiet aria-label="Hide tip">×</button>
+  </div>
+  <button class="dropi__btn" type="button" aria-controls="dropi-panel" aria-expanded="false" aria-label="Open Dropi – guide"><img src="/job-export/static/img/dropi.webp" alt="" width="64" height="81"></button>
+</div>
+<script src="/job-export/static/js/site.js?v=202612091245" defer></script>
+<script src="/job-export/static/js/dropi.js?v=202612091245" defer></script>
 </body>
 </html>

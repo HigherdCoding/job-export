@@ -724,5 +724,63 @@
         }
       ]
     }
-  ]
+  ],
+  "dropi": {
+    "name": "Dropi",
+    "open": "Open Dropi – guide",
+    "close": "Close",
+    "quiet": "Hide tip",
+    "hello": "Hi, I'm Dropi.",
+    "show": "Show me the way",
+    "default_tip": "What are you looking for? I'll show you the shortest way.",
+    "tips": {
+      "home": "Have an open role? I'll show you the shortest way to a request.",
+      "specialists": "One role or several? I'll take you to the right section.",
+      "sector-electrical": "Looking for energy and industry specialists? Describe the role and we'll get back to you.",
+      "sector-construction": "Need site managers, engineers or technicians? A short request is enough to start.",
+      "sector-nursing": "Nurses have their own request – I'll take you there.",
+      "how": "How we check specialists before you see a profile: step by step on this page.",
+      "matching": "See how Matching & Analytics makes the shortlist traceable.",
+      "professionals": "Looking for a new role yourself? See how we approach you.",
+      "contact": "A few details about the role are enough for the first step."
+    },
+    "routes": [
+      {
+        "label": "Request specialists",
+        "page": "contact",
+        "hash": "request"
+      },
+      {
+        "label": "Energy & industry",
+        "page": "sector-electrical"
+      },
+      {
+        "label": "Construction & engineering",
+        "page": "sector-construction"
+      },
+      {
+        "label": "Nurses",
+        "page": "sector-nursing"
+      },
+      {
+        "label": "How placement works",
+        "page": "how"
+      },
+      {
+        "label": "I'm looking for a job myself",
+        "page": "professionals"
+      }
+    ],
+    "more": "Not here? The other Higherd sites:",
+    "elsewhere": [
+      {
+        "label": "Project delivery in DACH – higherd.de",
+        "link": "dach_projects"
+      },
+      {
+        "label": "Technology & use cases – hi-gherd.com",
+        "link": "technology"
+      }
+    ]
+  }
 }
