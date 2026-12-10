@@ -246,11 +246,26 @@ def r_hero(s, ctx):
         pic = f'''<aside class="hero__panel">{eyebrow(s["panel"]["eyebrow"])}<ul class="ticks">{items}</ul>
   <p class="small">{s["panel"].get("note", "")}</p></aside>'''
     ctas = link(s.get("primary"), "btn btn--primary") + link(s.get("secondary"), "btn btn--soft")
+    ask = ""
+    if s.get("dropi_ask") and ctx.get("dropi"):
+        # phones only (site.css): Dropi, faded behind, "writes" the question and the visitor answers it.
+        # Whatever they send opens the Dropi chat in the corner (dropi.js); nothing opens by itself.
+        # Without JS the form just goes to the enquiry; the field has no name, so the text stays out of the URL.
+        a = s["dropi_ask"]
+        ask = f'''<div class="hero-ask" data-hero-ask>
+      <img class="hero-ask__dropi" src="/static/img/dropi.webp" alt="" width="64" height="81">
+      <p class="hero-ask__bubble" id="hero-ask-q"><span class="sr-only">{esc(ctx["dropi"]["name"])}: {esc(a["ask"])}</span><span class="hero-ask__text" aria-hidden="true" data-hero-ask-text>{esc(a["ask"])}</span></p>
+      <form class="hero-ask__form" action="{esc(a["fallback"])}" data-hero-ask-form>
+        <input class="hero-ask__input" type="text" maxlength="300" autocomplete="off" enterkeyhint="send" aria-labelledby="hero-ask-q" placeholder="{esc(a["placeholder"])}">
+        <button class="hero-ask__send" type="submit" aria-label="{esc(a["send"])}"><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h13M13 6l6 6-6 6"/></svg></button>
+      </form>
+    </div>'''
     inner = f'''{eyebrow(s.get("eyebrow"), "hero__eyebrow")}{h1}
 <div class="hero {'hero--text' if not pic else ''}">
   <div class="hero__copy">
     {f'<p class="strong">{s["note"]}</p>' if s.get("note") else ""}
     <p class="lead">{s.get("lead", "")}</p>
+    {ask}
     <div class="ctas">{ctas}</div>
     {f'<p class="small">{s["foot"]}</p>' if s.get("foot") else ""}
   </div>{pic}
@@ -597,7 +612,8 @@ def dropi_html(ctx, page):
     img = '<img src="/static/img/dropi.webp" alt="" width="{w}" height="{h}">'
     tip = d["tips"].get(page["id"], d["default_tip"])
     routes = "".join(
-        f'<li><a href="{pages[r["page"]]["path"]}{"#" + r["hash"] if r.get("hash") else ""}" data-dropi-route="{r["page"]}">{esc(r["label"])}</a></li>'
+        f'<li><a href="{pages[r["page"]]["path"]}{"#" + r["hash"] if r.get("hash") else ""}" data-dropi-route="{r["page"]}"'
+        f'{(" data-keys=" + chr(34) + esc("|".join(r["keys"])) + chr(34)) if r.get("keys") else ""}>{esc(r["label"])}</a></li>'
         for r in d["routes"] if r["page"] in pages)
     other = "".join(
         f'<li><a href="{esc(with_utm(links[e["link"]], "dropi"))}" target="_blank" rel="noopener" data-dropi-route="{e["link"]}">{esc(e["label"])}</a></li>'
@@ -607,6 +623,10 @@ def dropi_html(ctx, page):
     <button class="dropi__x" type="button" data-dropi-close aria-label="{d["close"]}">×</button>
     <div class="dropi__head">{img.format(w=38, h=48)}<p class="dropi__title" id="dropi-title">{esc(d["hello"])}</p></div>
     <p class="dropi__text">{esc(tip)}</p>
+    <div class="dropi__chat" data-reply="{esc(d.get("reply", ""))}" data-reply-match="{esc(d.get("reply_match", ""))}" aria-live="polite" hidden>
+      <p class="dropi__me"><b>{esc(d.get("you", ""))}</b><span></span></p>
+      <p class="dropi__reply"></p>
+    </div>
     <ul class="dropi__routes">{routes}</ul>
     <p class="dropi__more">{esc(d["more"])}</p>
     <ul class="dropi__else">{other}</ul>

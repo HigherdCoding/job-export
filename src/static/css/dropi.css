@@ -121,10 +121,20 @@
 .dropi__routes a::after { content: "→"; color: var(--dropi-accent); }
 .dropi__routes a:hover { background: var(--dropi-accent); color: #fff; }
 .dropi__routes a:hover::after { color: #fff; }
+/* the chat after a visitor answered Dropi's inline question */
+.dropi__chat { display: grid; gap: 8px; margin: 12px 0; }
+.dropi__me { justify-self: end; max-width: 85%; margin: 0; padding: 9px 13px; border-radius: 16px 16px 4px 16px;
+  background: var(--dropi-accent); color: #fff; font-size: 15px; overflow-wrap: anywhere; }
+.dropi__me b { display: block; font-size: 12px; font-weight: 600; opacity: .75; }
+.dropi__reply { justify-self: start; max-width: 92%; margin: 0; padding: 9px 13px; border-radius: 16px 16px 16px 4px;
+  background: var(--dropi-accent-soft); font-size: 15px; }
+.dropi__routes a.is-match { box-shadow: inset 0 0 0 2px var(--dropi-accent); }
 .dropi__more { margin: 14px 0 6px; font-size: 13px; font-weight: 600; color: var(--dropi-muted); }
 .dropi__else a { color: var(--dropi-accent); font-size: 14px; text-decoration: underline; text-underline-offset: 2px; }
 
 .dropi--away { visibility: hidden; }
+/* the page shows Dropi inline (its hero question), so the floating one waits until that is gone */
+.dropi--aside { visibility: hidden; }
 
 @media (max-width: 560px) {
   .dropi { right: 12px; bottom: 12px; }

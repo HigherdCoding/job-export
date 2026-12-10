@@ -17,8 +17,8 @@
 <meta property="og:locale" content="de_DE">
 <link rel="icon" href="/job-export/static/img/favicon.svg" type="image/svg+xml">
 <link rel="preload" href="/job-export/static/fonts/inter-latin.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="stylesheet" href="/job-export/static/css/site.css?v=202612091354">
-<link rel="stylesheet" href="/job-export/static/css/dropi.css?v=202612091354">
+<link rel="stylesheet" href="/job-export/static/css/site.css?v=202612100917">
+<link rel="stylesheet" href="/job-export/static/css/dropi.css?v=202612100917">
 </head>
 <body data-page="home">
 <a class="skip" href="#main">Zum Inhalt springen</a>
@@ -52,6 +52,14 @@
   <div class="hero__copy">
     <p class="strong">Keine endlose CV-Liste. Wir besprechen Ihren Bedarf und stellen nachvollziehbar dar, was eine Fachkraft mitbringt – und was noch geprüft werden muss.</p>
     <p class="lead">Ob Baustelle, Industrieanlage oder Pflegeeinrichtung: Wir suchen Fachkräfte für konkrete Aufgaben. Sie sagen uns, wen Sie brauchen. Wir sprechen passende Menschen persönlich an und klären ihre Qualifikationen, bevor wir ein Profil empfehlen.</p>
+    <div class="hero-ask" data-hero-ask>
+      <img class="hero-ask__dropi" src="/job-export/static/img/dropi.webp" alt="" width="64" height="81">
+      <p class="hero-ask__bubble" id="hero-ask-q"><span class="sr-only">Dropi: Welche Stelle möchten Sie besetzen?</span><span class="hero-ask__text" aria-hidden="true" data-hero-ask-text>Welche Stelle möchten Sie besetzen?</span></p>
+      <form class="hero-ask__form" action="/job-export/de/kontakt/#anfrage" data-hero-ask-form>
+        <input class="hero-ask__input" type="text" maxlength="300" autocomplete="off" enterkeyhint="send" aria-labelledby="hero-ask-q" placeholder="Stelle kurz beschreiben …">
+        <button class="hero-ask__send" type="submit" aria-label="An Dropi senden"><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h13M13 6l6 6-6 6"/></svg></button>
+      </form>
+    </div>
     <div class="ctas"><a class="btn btn--primary" href="/job-export/de/kontakt/#anfrage">Fachkräfte anfragen</a><a class="btn btn--soft" href="/job-export/de/so-funktioniert-die-vermittlung/">So läuft die Suche ab</a></div>
     <p class="small">Für Arbeitgeber in Deutschland. Technische Rollen in den USA auf Anfrage.</p>
   </div><div class="hero__visual hero__visual--photo"><div class="hero__photo"><img class="" src="/job-export/static/img/site-team.webp" alt="Zwei Fachleute in Warnkleidung vermessen eine Baustelle" width="1380" height="920" decoding="async"></div><figure class="sheet" aria-label="Beispiel eines Stellenprofils: 2 Anforderungen geprüft, 2 offen">
@@ -232,7 +240,11 @@
     <button class="dropi__x" type="button" data-dropi-close aria-label="Schließen">×</button>
     <div class="dropi__head"><img src="/job-export/static/img/dropi.webp" alt="" width="38" height="48"><p class="dropi__title" id="dropi-title">Hallo, ich bin Dropi.</p></div>
     <p class="dropi__text">Sie haben eine offene Stelle? Ich zeige Ihnen den kürzesten Weg zur Anfrage.</p>
-    <ul class="dropi__routes"><li><a href="/job-export/de/kontakt/#anfrage" data-dropi-route="contact">Fachkräfte anfragen</a></li><li><a href="/job-export/de/fachkraefte/elektrotechnik/" data-dropi-route="sector-electrical">Energie &amp; Industrie</a></li><li><a href="/job-export/de/fachkraefte/bau-ingenieurwesen/" data-dropi-route="sector-construction">Bau &amp; Ingenieurwesen</a></li><li><a href="/job-export/de/fachkraefte/pflege/" data-dropi-route="sector-nursing">Pflegefachkräfte</a></li><li><a href="/job-export/de/so-funktioniert-die-vermittlung/" data-dropi-route="how">So läuft die Vermittlung</a></li><li><a href="/job-export/de/fuer-fachkraefte/" data-dropi-route="professionals">Ich suche selbst eine Stelle</a></li></ul>
+    <div class="dropi__chat" data-reply="Danke! Damit wir passende Fachkräfte persönlich ansprechen können, schicken Sie uns die Stelle über die Anfrage. Hier geht es weiter:" data-reply-match="Danke! Das passt zu „{route}“. Dort sehen Sie, wie wir suchen – oder Sie fragen direkt an:" aria-live="polite" hidden>
+      <p class="dropi__me"><b>Sie</b><span></span></p>
+      <p class="dropi__reply"></p>
+    </div>
+    <ul class="dropi__routes"><li><a href="/job-export/de/kontakt/#anfrage" data-dropi-route="contact">Fachkräfte anfragen</a></li><li><a href="/job-export/de/fachkraefte/elektrotechnik/" data-dropi-route="sector-electrical" data-keys="elektr|energie|schutz|umspann|inbetrieb|industrie|anlage|netz|kv|mechatron|automatis|sps">Energie &amp; Industrie</a></li><li><a href="/job-export/de/fachkraefte/bau-ingenieurwesen/" data-dropi-route="sector-construction" data-keys="bau|ingenieur|statik|polier|architekt|vermess|bahn|gleis|tragwerk|kalkul">Bau &amp; Ingenieurwesen</a></li><li><a href="/job-export/de/fachkraefte/pflege/" data-dropi-route="sector-nursing" data-keys="pflege|kranken|klinik|intensiv|altenheim|station|senioren|op-">Pflegefachkräfte</a></li><li><a href="/job-export/de/so-funktioniert-die-vermittlung/" data-dropi-route="how">So läuft die Vermittlung</a></li><li><a href="/job-export/de/fuer-fachkraefte/" data-dropi-route="professionals" data-keys="suche arbeit|suche einen job|suche eine neue|für mich|bewerb|meinen lebenslauf">Ich suche selbst eine Stelle</a></li></ul>
     <p class="dropi__more">Nicht dabei? Die anderen Higherd-Bereiche:</p>
     <ul class="dropi__else"><li><a href="https://www.higherd.de/?utm_source=job-export&amp;utm_medium=referral&amp;utm_campaign=dropi" target="_blank" rel="noopener" data-dropi-route="dach_projects">Projektumsetzung in DACH – higherd.de</a></li><li><a href="https://hi-gherd.com/site/?utm_source=job-export&amp;utm_medium=referral&amp;utm_campaign=dropi" target="_blank" rel="noopener" data-dropi-route="technology_de">Technologie &amp; Use Cases – hi-gherd.com</a></li></ul>
   </div>
@@ -242,7 +254,7 @@
   </div>
   <button class="dropi__btn" type="button" aria-controls="dropi-panel" aria-expanded="false" aria-label="Dropi öffnen – Wegweiser"><img src="/job-export/static/img/dropi.webp" alt="" width="64" height="81"></button>
 </div>
-<script src="/job-export/static/js/site.js?v=202612091354" defer></script>
-<script src="/job-export/static/js/dropi.js?v=202612091354" defer></script>
+<script src="/job-export/static/js/site.js?v=202612100917" defer></script>
+<script src="/job-export/static/js/dropi.js?v=202612100917" defer></script>
 </body>
 </html>

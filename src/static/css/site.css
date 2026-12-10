@@ -472,3 +472,27 @@ fieldset[disabled] .btn { cursor: not-allowed; }
 .profile-card__status .pill { border-radius: 10px; line-height: 1.4; padding: 4px 10px 4px 22px; }
 .profile-card__status .pill::before { top: calc(4px + .7em); }
 .sheet__head { flex-wrap: wrap; row-gap: 2px; }
+
+/* ---------------------------------------------------------------- hero: Dropi asks (phones only)
+   Vitena 2026-12-10: on phones Dropi sits faded beside the hero and "writes" the question; the
+   visitor answers in the field and sending opens the Dropi chat (dropi.js). It replaces the two
+   hero buttons there and the floating tip. */
+.hero-ask { display: none; }
+@media (max-width: 560px) {
+  .hero-ask { display: grid; grid-template-columns: 58px 1fr; column-gap: 10px; row-gap: 12px; align-items: center; margin: 26px 0 6px; }
+  .hero-ask + .ctas { display: none; }
+  .hero-ask__dropi { grid-row: 1; width: 58px; height: auto; opacity: .5; filter: saturate(.8); }
+  .hero-ask__bubble { grid-row: 1; margin: 0; padding: 11px 15px; position: relative; background: rgba(255, 255, 255, .72);
+    border: 1px solid rgba(69, 0, 168, .10); border-radius: 18px 18px 18px 5px; color: var(--ink, #18223d); font-weight: 650; font-size: 1.02rem; line-height: 1.35; }
+  .hero-ask__form { grid-column: 2; display: flex; align-items: center; gap: 6px; padding: 5px 5px 5px 16px; background: #fff;
+    border: 1.5px solid #4500a8; border-radius: 999px; box-shadow: 0 8px 22px rgba(69, 0, 168, .16); }
+  .hero-ask__form:focus-within { box-shadow: 0 0 0 4px rgba(69, 0, 168, .18), 0 8px 22px rgba(69, 0, 168, .16); }
+  .hero-ask__input { flex: 1; min-width: 0; border: 0; padding: 8px 0; background: none; font: inherit; font-size: 16px; color: var(--ink); outline: none; }
+  .hero-ask__input::placeholder { color: #6b5a8e; }
+  .hero-ask__send { flex: none; display: grid; place-items: center; width: 40px; height: 40px; border: 0; border-radius: 50%;
+    background: #4500a8; color: #fff; cursor: pointer; }
+  .hero-ask__send:focus-visible { outline: 3px solid #4500a8; outline-offset: 2px; }
+  .hero-ask__rest { visibility: hidden; }
+  .hero-ask__caret { display: inline-block; width: 2px; height: 1.05em; margin: 0 1px -2px; background: #4500a8; animation: hero-ask-blink .9s steps(1) infinite; }
+}
+@keyframes hero-ask-blink { 50% { opacity: 0; } }

@@ -161,6 +161,12 @@
                 "open"
               ]
             ]
+          },
+          "dropi_ask": {
+            "ask": "Welche Stelle möchten Sie besetzen?",
+            "placeholder": "Stelle kurz beschreiben …",
+            "send": "An Dropi senden",
+            "fallback": "/de/kontakt/#anfrage"
           }
         },
         {
@@ -1854,15 +1860,51 @@
       },
       {
         "label": "Energie & Industrie",
-        "page": "sector-electrical"
+        "page": "sector-electrical",
+        "keys": [
+          "elektr",
+          "energie",
+          "schutz",
+          "umspann",
+          "inbetrieb",
+          "industrie",
+          "anlage",
+          "netz",
+          "kv",
+          "mechatron",
+          "automatis",
+          "sps"
+        ]
       },
       {
         "label": "Bau & Ingenieurwesen",
-        "page": "sector-construction"
+        "page": "sector-construction",
+        "keys": [
+          "bau",
+          "ingenieur",
+          "statik",
+          "polier",
+          "architekt",
+          "vermess",
+          "bahn",
+          "gleis",
+          "tragwerk",
+          "kalkul"
+        ]
       },
       {
         "label": "Pflegefachkräfte",
-        "page": "sector-nursing"
+        "page": "sector-nursing",
+        "keys": [
+          "pflege",
+          "kranken",
+          "klinik",
+          "intensiv",
+          "altenheim",
+          "station",
+          "senioren",
+          "op-"
+        ]
       },
       {
         "label": "So läuft die Vermittlung",
@@ -1870,7 +1912,15 @@
       },
       {
         "label": "Ich suche selbst eine Stelle",
-        "page": "professionals"
+        "page": "professionals",
+        "keys": [
+          "suche arbeit",
+          "suche einen job",
+          "suche eine neue",
+          "für mich",
+          "bewerb",
+          "meinen lebenslauf"
+        ]
       }
     ],
     "more": "Nicht dabei? Die anderen Higherd-Bereiche:",
@@ -1883,6 +1933,9 @@
         "label": "Technologie & Use Cases – hi-gherd.com",
         "link": "technology_de"
       }
-    ]
+    ],
+    "you": "Sie",
+    "reply": "Danke! Damit wir passende Fachkräfte persönlich ansprechen können, schicken Sie uns die Stelle über die Anfrage. Hier geht es weiter:",
+    "reply_match": "Danke! Das passt zu „{route}“. Dort sehen Sie, wie wir suchen – oder Sie fragen direkt an:"
   }
 }

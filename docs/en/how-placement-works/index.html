@@ -17,8 +17,8 @@
 <meta property="og:locale" content="en">
 <link rel="icon" href="/job-export/static/img/favicon.svg" type="image/svg+xml">
 <link rel="preload" href="/job-export/static/fonts/inter-latin.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="stylesheet" href="/job-export/static/css/site.css?v=202612091354">
-<link rel="stylesheet" href="/job-export/static/css/dropi.css?v=202612091354">
+<link rel="stylesheet" href="/job-export/static/css/site.css?v=202612100917">
+<link rel="stylesheet" href="/job-export/static/css/dropi.css?v=202612100917">
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://www.job-export.com/en/"}, {"@type": "ListItem", "position": 2, "name": "How placement works", "item": "https://www.job-export.com/en/how-placement-works/"}]}</script>
 </head>
 <body data-page="how">
@@ -53,6 +53,7 @@
   <div class="hero__copy">
     
     <p class="lead">You describe the work. We search, approach people personally and – with their consent – check what they bring. You get a reasoned shortlist and decide whom to meet.</p>
+    
     <div class="ctas"><a class="btn btn--primary" href="/job-export/en/contact/#request">Request specialists</a><a class="btn btn--soft" href="/job-export/en/how-placement-works/matching-analytics/">View the matching report</a></div>
     
   </div>
@@ -164,7 +165,11 @@
     <button class="dropi__x" type="button" data-dropi-close aria-label="Close">×</button>
     <div class="dropi__head"><img src="/job-export/static/img/dropi.webp" alt="" width="38" height="48"><p class="dropi__title" id="dropi-title">Hi, I&#x27;m Dropi.</p></div>
     <p class="dropi__text">How we check specialists before you see a profile: step by step on this page.</p>
-    <ul class="dropi__routes"><li><a href="/job-export/en/contact/#request" data-dropi-route="contact">Request specialists</a></li><li><a href="/job-export/en/specialists/electrical-engineering/" data-dropi-route="sector-electrical">Energy &amp; industry</a></li><li><a href="/job-export/en/specialists/construction-engineering/" data-dropi-route="sector-construction">Construction &amp; engineering</a></li><li><a href="/job-export/en/specialists/nursing/" data-dropi-route="sector-nursing">Nurses</a></li><li><a href="/job-export/en/how-placement-works/" data-dropi-route="how">How placement works</a></li><li><a href="/job-export/en/for-professionals/" data-dropi-route="professionals">I&#x27;m looking for a job myself</a></li></ul>
+    <div class="dropi__chat" data-reply="Thank you! So we can approach the right people personally, send us the role through the request. Here&#x27;s the way:" data-reply-match="Thank you! That fits “{route}”. See how we search there – or send a request right away:" aria-live="polite" hidden>
+      <p class="dropi__me"><b>You</b><span></span></p>
+      <p class="dropi__reply"></p>
+    </div>
+    <ul class="dropi__routes"><li><a href="/job-export/en/contact/#request" data-dropi-route="contact">Request specialists</a></li><li><a href="/job-export/en/specialists/electrical-engineering/" data-dropi-route="sector-electrical" data-keys="electr|energy|protection|substation|commission|industr|plant|grid|kv|automation|plc">Energy &amp; industry</a></li><li><a href="/job-export/en/specialists/construction-engineering/" data-dropi-route="sector-construction" data-keys="construct|engineer|civil|structural|site manager|survey|rail|track|foreman">Construction &amp; engineering</a></li><li><a href="/job-export/en/specialists/nursing/" data-dropi-route="sector-nursing" data-keys="nurs|care|clinic|hospital|intensive|ward|carer">Nurses</a></li><li><a href="/job-export/en/how-placement-works/" data-dropi-route="how">How placement works</a></li><li><a href="/job-export/en/for-professionals/" data-dropi-route="professionals" data-keys="looking for a job|looking for work|for myself|i want to apply|my cv|my resume">I&#x27;m looking for a job myself</a></li></ul>
     <p class="dropi__more">Not here? The other Higherd sites:</p>
     <ul class="dropi__else"><li><a href="https://www.higherd.de/?utm_source=job-export&amp;utm_medium=referral&amp;utm_campaign=dropi" target="_blank" rel="noopener" data-dropi-route="dach_projects">Project delivery in DACH – higherd.de</a></li><li><a href="https://hi-gherd.com/site/en/?utm_source=job-export&amp;utm_medium=referral&amp;utm_campaign=dropi" target="_blank" rel="noopener" data-dropi-route="technology">Technology &amp; use cases – hi-gherd.com</a></li></ul>
   </div>
@@ -174,7 +179,7 @@
   </div>
   <button class="dropi__btn" type="button" aria-controls="dropi-panel" aria-expanded="false" aria-label="Open Dropi – guide"><img src="/job-export/static/img/dropi.webp" alt="" width="64" height="81"></button>
 </div>
-<script src="/job-export/static/js/site.js?v=202612091354" defer></script>
-<script src="/job-export/static/js/dropi.js?v=202612091354" defer></script>
+<script src="/job-export/static/js/site.js?v=202612100917" defer></script>
+<script src="/job-export/static/js/dropi.js?v=202612100917" defer></script>
 </body>
 </html>

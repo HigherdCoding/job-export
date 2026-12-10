@@ -161,6 +161,12 @@
                 "open"
               ]
             ]
+          },
+          "dropi_ask": {
+            "ask": "Which role do you need to fill?",
+            "placeholder": "Describe the role briefly …",
+            "send": "Send to Dropi",
+            "fallback": "/en/contact/#request"
           }
         },
         {
@@ -1844,15 +1850,48 @@
       },
       {
         "label": "Energy & industry",
-        "page": "sector-electrical"
+        "page": "sector-electrical",
+        "keys": [
+          "electr",
+          "energy",
+          "protection",
+          "substation",
+          "commission",
+          "industr",
+          "plant",
+          "grid",
+          "kv",
+          "automation",
+          "plc"
+        ]
       },
       {
         "label": "Construction & engineering",
-        "page": "sector-construction"
+        "page": "sector-construction",
+        "keys": [
+          "construct",
+          "engineer",
+          "civil",
+          "structural",
+          "site manager",
+          "survey",
+          "rail",
+          "track",
+          "foreman"
+        ]
       },
       {
         "label": "Nurses",
-        "page": "sector-nursing"
+        "page": "sector-nursing",
+        "keys": [
+          "nurs",
+          "care",
+          "clinic",
+          "hospital",
+          "intensive",
+          "ward",
+          "carer"
+        ]
       },
       {
         "label": "How placement works",
@@ -1860,7 +1899,15 @@
       },
       {
         "label": "I'm looking for a job myself",
-        "page": "professionals"
+        "page": "professionals",
+        "keys": [
+          "looking for a job",
+          "looking for work",
+          "for myself",
+          "i want to apply",
+          "my cv",
+          "my resume"
+        ]
       }
     ],
     "more": "Not here? The other Higherd sites:",
@@ -1873,6 +1920,9 @@
         "label": "Technology & use cases – hi-gherd.com",
         "link": "technology"
       }
-    ]
+    ],
+    "you": "You",
+    "reply": "Thank you! So we can approach the right people personally, send us the role through the request. Here's the way:",
+    "reply_match": "Thank you! That fits “{route}”. See how we search there – or send a request right away:"
   }
 }

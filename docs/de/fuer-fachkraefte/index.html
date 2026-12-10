@@ -17,8 +17,8 @@
 <meta property="og:locale" content="de_DE">
 <link rel="icon" href="/job-export/static/img/favicon.svg" type="image/svg+xml">
 <link rel="preload" href="/job-export/static/fonts/inter-latin.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="stylesheet" href="/job-export/static/css/site.css?v=202612091354">
-<link rel="stylesheet" href="/job-export/static/css/dropi.css?v=202612091354">
+<link rel="stylesheet" href="/job-export/static/css/site.css?v=202612100917">
+<link rel="stylesheet" href="/job-export/static/css/dropi.css?v=202612100917">
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Start", "item": "https://www.job-export.com/de/"}, {"@type": "ListItem", "position": 2, "name": "Für Fachkräfte", "item": "https://www.job-export.com/de/fuer-fachkraefte/"}]}</script>
 </head>
 <body data-page="professionals">
@@ -53,6 +53,7 @@
   <div class="hero__copy">
     
     <p class="lead">Chosen heißt: Wir finden erfahrene Fachleute, sprechen sie direkt an und prüfen ihre Kenntnisse mit Menschen vom Fach. Wenn eine Aufgabe zu Ihnen passt, melden wir uns – und Sie entscheiden, ob Sie weitermachen.</p>
+    
     <div class="ctas"><a class="btn btn--primary" href="#ablauf">So läuft Chosen ab</a></div>
     
   </div><figure class="frame"><img class="hero__img" src="/job-export/static/img/site-team.webp" alt="Zwei Fachleute in Warnkleidung bei Vermessungsarbeiten auf einer Baustelle" width="1380" height="920" decoding="async"><figcaption>Projektfoto aus dem Higherd-Portfolio<br><span class="chip">Projektfoto</span></figcaption></figure>
@@ -141,7 +142,11 @@
     <button class="dropi__x" type="button" data-dropi-close aria-label="Schließen">×</button>
     <div class="dropi__head"><img src="/job-export/static/img/dropi.webp" alt="" width="38" height="48"><p class="dropi__title" id="dropi-title">Hallo, ich bin Dropi.</p></div>
     <p class="dropi__text">Sie suchen selbst eine neue Aufgabe? Hier sehen Sie, wie wir Sie ansprechen.</p>
-    <ul class="dropi__routes"><li><a href="/job-export/de/kontakt/#anfrage" data-dropi-route="contact">Fachkräfte anfragen</a></li><li><a href="/job-export/de/fachkraefte/elektrotechnik/" data-dropi-route="sector-electrical">Energie &amp; Industrie</a></li><li><a href="/job-export/de/fachkraefte/bau-ingenieurwesen/" data-dropi-route="sector-construction">Bau &amp; Ingenieurwesen</a></li><li><a href="/job-export/de/fachkraefte/pflege/" data-dropi-route="sector-nursing">Pflegefachkräfte</a></li><li><a href="/job-export/de/so-funktioniert-die-vermittlung/" data-dropi-route="how">So läuft die Vermittlung</a></li><li><a href="/job-export/de/fuer-fachkraefte/" data-dropi-route="professionals">Ich suche selbst eine Stelle</a></li></ul>
+    <div class="dropi__chat" data-reply="Danke! Damit wir passende Fachkräfte persönlich ansprechen können, schicken Sie uns die Stelle über die Anfrage. Hier geht es weiter:" data-reply-match="Danke! Das passt zu „{route}“. Dort sehen Sie, wie wir suchen – oder Sie fragen direkt an:" aria-live="polite" hidden>
+      <p class="dropi__me"><b>Sie</b><span></span></p>
+      <p class="dropi__reply"></p>
+    </div>
+    <ul class="dropi__routes"><li><a href="/job-export/de/kontakt/#anfrage" data-dropi-route="contact">Fachkräfte anfragen</a></li><li><a href="/job-export/de/fachkraefte/elektrotechnik/" data-dropi-route="sector-electrical" data-keys="elektr|energie|schutz|umspann|inbetrieb|industrie|anlage|netz|kv|mechatron|automatis|sps">Energie &amp; Industrie</a></li><li><a href="/job-export/de/fachkraefte/bau-ingenieurwesen/" data-dropi-route="sector-construction" data-keys="bau|ingenieur|statik|polier|architekt|vermess|bahn|gleis|tragwerk|kalkul">Bau &amp; Ingenieurwesen</a></li><li><a href="/job-export/de/fachkraefte/pflege/" data-dropi-route="sector-nursing" data-keys="pflege|kranken|klinik|intensiv|altenheim|station|senioren|op-">Pflegefachkräfte</a></li><li><a href="/job-export/de/so-funktioniert-die-vermittlung/" data-dropi-route="how">So läuft die Vermittlung</a></li><li><a href="/job-export/de/fuer-fachkraefte/" data-dropi-route="professionals" data-keys="suche arbeit|suche einen job|suche eine neue|für mich|bewerb|meinen lebenslauf">Ich suche selbst eine Stelle</a></li></ul>
     <p class="dropi__more">Nicht dabei? Die anderen Higherd-Bereiche:</p>
     <ul class="dropi__else"><li><a href="https://www.higherd.de/?utm_source=job-export&amp;utm_medium=referral&amp;utm_campaign=dropi" target="_blank" rel="noopener" data-dropi-route="dach_projects">Projektumsetzung in DACH – higherd.de</a></li><li><a href="https://hi-gherd.com/site/?utm_source=job-export&amp;utm_medium=referral&amp;utm_campaign=dropi" target="_blank" rel="noopener" data-dropi-route="technology_de">Technologie &amp; Use Cases – hi-gherd.com</a></li></ul>
   </div>
@@ -151,7 +156,7 @@
   </div>
   <button class="dropi__btn" type="button" aria-controls="dropi-panel" aria-expanded="false" aria-label="Dropi öffnen – Wegweiser"><img src="/job-export/static/img/dropi.webp" alt="" width="64" height="81"></button>
 </div>
-<script src="/job-export/static/js/site.js?v=202612091354" defer></script>
-<script src="/job-export/static/js/dropi.js?v=202612091354" defer></script>
+<script src="/job-export/static/js/site.js?v=202612100917" defer></script>
+<script src="/job-export/static/js/dropi.js?v=202612100917" defer></script>
 </body>
 </html>
