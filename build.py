@@ -581,6 +581,25 @@ def talent_card(t, ctx):
 # Layout
 # --------------------------------------------------------------------------
 
+SITES = {
+    "de": dict(label="Higherd Websites", workforce="Workforce Software", wf="https://hi-gherd.com/site/", projects="Projekte",
+               pr="https://www.higherd.de/", people="Menschen und Jobs", here="Sie sind hier", login="Anmelden", demo="Demo buchen"),
+    "en": dict(label="Higherd sites", workforce="Workforce software", wf="https://hi-gherd.com/site/en/", projects="Projects",
+               pr="https://www.higherd.de/en/", people="People and jobs", here="You are here", login="Log in", demo="Book a demo"),
+}
+
+
+def sites_menu(ctx, loc):
+    """The Higherd sites menu, the same one hi-gherd.com and higherd.de show."""
+    t = SITES["de" if loc == "de" else "en"]
+    chev = '<svg class="hg-menu__chev" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg>'
+    return (f'<details class="hg-menu"><summary>{t["label"]}{chev}</summary><div class="hg-menu__panel"><ul class="hg-menu__list">'
+            f'<li><a class="hg-menu__item" href="{t["wf"]}"><b>{t["workforce"]}</b><small>hi-gherd.com</small></a></li>'
+            f'<li><a class="hg-menu__item" href="{t["pr"]}"><b>{t["projects"]}</b><small>higherd.de</small></a></li>'
+            f'<li><a class="hg-menu__item" href="{ctx["home"][loc]}" aria-current="true"><b>{t["people"]}</b><small>job-export.com · {t["here"]}</small></a></li></ul>'
+            f'<div class="hg-menu__acts"><a href="{t["wf"]}login/">{t["login"]}</a><a class="hg-menu__demo" href="{t["wf"]}demo/">{t["demo"]}</a></div></div></details>')
+
+
 def nav_html(ctx, current):
     ui, pages = ctx["ui"], ctx["pages_by_id"]
 
@@ -695,6 +714,7 @@ def layout(ctx, page, body, alternates, jsonld=None):
     <button class="menu-btn" type="button" aria-expanded="false" aria-controls="site-nav">{ui["menu"]}</button>
     <div class="header__nav" id="site-nav">
       {nav_html(ctx, page["id"])}
+      {sites_menu(ctx, loc)}
       <div class="lang" aria-label="{ui["language"]}">{" · ".join(lang_links)}</div>
       <a class="btn btn--primary btn--sm" href="{pages["contact"]["path"]}#{"anfrage" if loc == "de" else "request"}">{ui["cta_employer"]}</a>
     </div>

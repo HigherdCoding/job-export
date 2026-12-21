@@ -108,3 +108,11 @@
     show(0);
   });
 })();
+
+/* Higherd sites menu: close on Escape and on a click outside (it opens without JavaScript) */
+(function () {
+  Array.prototype.forEach.call(document.querySelectorAll("details.hg-menu"), function (m) {
+    document.addEventListener("click", function (e) { if (m.open && !m.contains(e.target)) m.open = false; });
+    document.addEventListener("keydown", function (e) { if (e.key === "Escape" && m.open) { m.open = false; m.querySelector("summary").focus(); } });
+  });
+})();
