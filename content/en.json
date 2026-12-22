@@ -10,7 +10,7 @@
     "footer_claim": "You know the job. We help find the person.",
     "footer_recruiting": "Recruitment",
     "footer_optional": "Optional Higherd services",
-    "footer_tech": "Higherd Technology → hi-gherd.com",
+    "footer_tech": "Higherd workforce software → hi-gherd.com",
     "footer_dach": "Higherd DACH Project Services → higherd.de",
     "footer_legal": "Legal notice & privacy: publication approval required",
     "footer_base": "STAGING · NOT LIVE · © 2026 Job Export. No live candidate database or form processing.",
@@ -1552,7 +1552,7 @@
           "links": [
             {
               "label": "Want to compare staffing effects on team goals? Explore Higherd Workforce Intelligence",
-              "href": "https://hi-gherd.com/site/en/solution-category/hwi/?utm_source=job-export&utm_medium=referral&utm_campaign=hwi",
+              "href": "https://hi-gherd.com/solution-category/hwi/?utm_source=job-export&utm_medium=referral&utm_campaign=hwi",
               "external": true,
               "event": "case_demo_open",
               "event_label": "hwi"
@@ -1917,7 +1917,7 @@
         "link": "dach_projects"
       },
       {
-        "label": "Technology & use cases – hi-gherd.com",
+        "label": "Workforce software – hi-gherd.com",
         "link": "technology"
       }
     ],

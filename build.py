@@ -582,9 +582,9 @@ def talent_card(t, ctx):
 # --------------------------------------------------------------------------
 
 SITES = {
-    "de": dict(label="Higherd Websites", workforce="Workforce Software", wf="https://hi-gherd.com/site/", projects="Projekte",
+    "de": dict(label="Higherd Websites", workforce="Workforce Software", wf="https://hi-gherd.com/de/", projects="Projekte",
                pr="https://www.higherd.de/", people="Menschen und Jobs", here="Sie sind hier", login="Anmelden", demo="Demo buchen"),
-    "en": dict(label="Higherd sites", workforce="Workforce software", wf="https://hi-gherd.com/site/en/", projects="Projects",
+    "en": dict(label="Higherd sites", workforce="Workforce software", wf="https://hi-gherd.com/", projects="Projects",
                pr="https://www.higherd.de/en/", people="People and jobs", here="You are here", login="Log in", demo="Book a demo"),
 }
 
