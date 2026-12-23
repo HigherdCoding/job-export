@@ -1,9 +1,11 @@
 {
   "brand": "Job Export",
   "base_url": "https://www.job-export.com",
-  "staging": true,
-  "base_path": "/job-export",
-  "_base_path_note": "GitHub Pages staging serves the site under /job-export/. Set to \"\" once job-export.com points at the site.",
+  "staging": false,
+  "index": false,
+  "_index_note": "Set to true once the site may appear in search engines. Pages stay noindex until then.",
+  "base_path": "",
+  "_base_path_note": "Served at the root of www.job-export.com (docs/CNAME).",
   "default_locale": "de",
   "locales": {
     "de": { "lang": "de-DE", "hreflang": "de", "enabled": true },

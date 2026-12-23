@@ -664,7 +664,7 @@ def layout(ctx, page, body, alternates, jsonld=None):
     path = page["path"]
     canonical = CFG["base_url"] + path
     robots = seo.get("robots", "index,follow")
-    if CFG["staging"]:
+    if hidden():
         robots = "noindex,nofollow"
     alt_links = ""
     if seo.get("robots", "index,follow").startswith("index"):
@@ -914,6 +914,11 @@ def write(out, path, content):
         f.write(content)
 
 
+def hidden():
+    """Closed to search engines: on staging, and on the real domain until indexing is approved."""
+    return CFG["staging"] or not CFG.get("index", False)
+
+
 def build(root=ROOT, out=None, data_dir=None, base_path=None):
     global CFG, BASE
     WARNINGS.clear()
@@ -1009,7 +1014,7 @@ def build(root=ROOT, out=None, data_dir=None, base_path=None):
 
     # root: language entry
     write(out, "/", f'''<!DOCTYPE html><html lang="de"><head><meta charset="utf-8"><title>Job Export</title>
-<meta name="robots" content="{"noindex,nofollow" if CFG["staging"] else "noindex,follow"}">
+<meta name="robots" content="{"noindex,nofollow" if hidden() else "noindex,follow"}">
 <link rel="canonical" href="{CFG["base_url"]}{home["de"]}">
 <meta http-equiv="refresh" content="0; url={home["de"]}"></head>
 <body><p><a href="{home["de"]}">Deutsch</a> · <a href="{home["en"]}">English</a></p></body></html>''')
@@ -1029,8 +1034,8 @@ def build(root=ROOT, out=None, data_dir=None, base_path=None):
         lm = f"\n    <lastmod>{lastmod}</lastmod>" if lastmod else ""
         urls.append(f"  <url>\n    <loc>{CFG['base_url']}{path}</loc>{lm}{alt}\n  </url>")
     write(out, "/sitemap.xml", '<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">\n' + "\n".join(urls) + "\n</urlset>\n")
-    if CFG["staging"]:
-        robots = "# STAGING: nothing may be crawled\nUser-agent: *\nDisallow: /\n"
+    if hidden():
+        robots = "# Not open to search engines yet\nUser-agent: *\nDisallow: /\n"
     else:
         robots = "User-agent: *\nDisallow: /*?*sort=\nDisallow: /*?*filter=\nDisallow: /*?*ref=\n" + f"\nSitemap: {CFG['base_url']}/sitemap.xml\n"
     write(out, "/robots.txt", robots)
@@ -1086,7 +1091,7 @@ def selftest():
     check(sector is not None and "fx-101" in sector and "fx-102" not in sector, "sector page links live job, not closed job")
     home = read("/de/")
     check('hreflang="en"' in home and 'rel="canonical"' in home, "home has canonical and hreflang")
-    check(all("noindex,nofollow" in open(f, encoding="utf-8").read() for f in files) == CFG["staging"], "staging flag sets noindex on every page")
+    check(all("noindex,nofollow" in open(f, encoding="utf-8").read() for f in files) == hidden(), "staging flag or index=false sets noindex on every page")
     forms = [f for f in files if 'data-form=' in open(f, encoding="utf-8").read()]
     check(all("<fieldset disabled>" in open(f, encoding="utf-8").read() for f in forms), "forms without endpoint are disabled")
     shutil.rmtree(tmp)

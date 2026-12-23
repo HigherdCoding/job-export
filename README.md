@@ -2,7 +2,7 @@
 
 Recruiting and placement site for Job Export, built on the R6 Higherd-family Figma design with the R7 structure from the 8 Dec 2026 handover.
 
-**STAGING.** `site.json` → `"staging": true` puts `noindex,nofollow` on every page, a `Disallow: /` robots.txt and a staging banner. Forms stay disabled until `forms.*.endpoint` is set.
+**Search engines.** `site.json` → `"index": false` keeps `noindex,nofollow` on every page and a `Disallow: /` robots.txt until indexing is approved. `"staging": true` adds the staging banner. Forms stay disabled until `forms.*.endpoint` is set.
 
 ## Build and preview
 
@@ -13,7 +13,7 @@ python -m http.server 5540 --directory .preview  # local preview at http://local
 python build.py --selftest                       # builds tests/fixtures into a temp folder and checks the SEO/privacy gates
 ```
 
-No dependencies beyond Python 3.10+. `docs/` is published by GitHub Pages (main branch, /docs) at https://higherdcoding.github.io/job-export/ while `staging` is true. When job-export.com points here: set `base_path` to `""`, add `docs/CNAME`, rebuild.
+No dependencies beyond Python 3.10+. `docs/` is published by GitHub Pages (main branch, /docs) at https://www.job-export.com (`docs/CNAME`).
 
 ## Layout
 
